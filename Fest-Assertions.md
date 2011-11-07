@@ -18,6 +18,14 @@ Currently, this module provides assertions for the following data types:
 * BigDecimal
 * Date (new in Fest 2.0)
 
-It can be downloaded [here](http://code.google.com/p/fest/downloads/list). For Maven 2 users, details about the project's repository can be found at here.
+It can be downloaded [here](http://code.google.com/p/fest/downloads/list). 
+For Maven 2 users, just add the following xml snippet to your pom.
+```
+<dependency>`
+    <groupId>org.easytesting</groupId>`
+    <artifactId>fest-assert</artifactId>
+    <version>1.4</version>
+</dependency>
+```
 
 We have written a migration guide to easily replace JUnit assertions with Fest assertions. Note that FEST & JUnit assertions can coexist together, you don't have to migrate all in one time.
