@@ -1,8 +1,8 @@
-Welcome to the Fest Assertions wiki!
+Welcome to the **Fest Assertions** wiki!
 
 FEST-Assert is a Java library that provides a fluent interface for writing assertions. Its main goal is to improve test code readability and make maintenance of tests easier.
 
-FEST-Assert requires Java SE 5.0 or later and can be used with either JUnit or TestNG.
+FEST-Assert requires Java SE 5.0 or later and can be used with either [JUnit](http://junit.org/) or [TestNG](http://testng.org/doc/index.html).
 
 Currently, this module provides assertions for the following data types:
 * Object
