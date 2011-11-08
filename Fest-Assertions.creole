@@ -23,9 +23,29 @@ FEST's assertions are incredibly easy to write: just type **assertThat** followe
 
 Here are some examples:
 ```java
+// common assertions
+assertThat(yoda).isInstanceOf(Jedi.class);
+assertThat(frodo.getName()).isEqualTo("Frodo");
+assertThat(frodo).isNotEqualTo(sauron);
+assertThat(frodo).isIn(fellowshipOfTheRing);
+assertThat(sauron).isNotIn(fellowshipOfTheRing);
+
+// String specific assertions
+assertThat(frodo.getName()).startsWith("Fro").endsWith("do")
+                           .isEqualToIgnoringCase("frodo");
+
+// collection specific assertions
 assertThat(fellowshipOfTheRing).hasSize(9)
                                .contains(frodo, sam)
                                .excludes(sauron);
+// throwable specific assertions
+try {
+  fellowshipOfTheRing.get(9); // argggl !
+} catch (Exception e) {
+  assertThat(e).isInstanceOf(IndexOutOfBoundsException.class)
+               .hasMessage("Index: 9, Size: 9")
+               .hasNoCause();
+}
 ```
 
 Fest Assertions can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
