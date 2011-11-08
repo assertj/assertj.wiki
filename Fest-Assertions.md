@@ -5,8 +5,10 @@ FEST-Assert is a Java library that provides a fluent interface for writing asser
 FEST-Assert requires Java SE 5.0 or later and can be used with either [JUnit](http://junit.org/) or [TestNG](http://testng.org/doc/index.html).
 
 Currently, this module provides assertions for the following data types:
+
 * Object
 * String
+* Date (new in Fest 2.0)
 * Collection
 * Map
 * Primitives (boolean, int, char, etc.)
@@ -16,9 +18,8 @@ Currently, this module provides assertions for the following data types:
 * Throwable
 * File
 * BigDecimal
-* Date (new in Fest 2.0)
 
-It can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
+Fest Assertions can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
 For Maven 2 users, just add the following xml snippet to your pom :
 ```
 <dependency>
