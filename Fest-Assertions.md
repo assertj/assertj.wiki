@@ -9,15 +9,15 @@ Currently, this module provides assertions for the following data types:
 * Object
 * String
 * Date (new in Fest 2.0)
-* Collection
-* Map
 * Primitives (boolean, int, char, etc.)
+* BigDecimal
+* Collection
 * Arrays of Object
 * Arrays of primitives
-* BufferedImage
+* Map
 * Throwable
 * File
-* BigDecimal
+* BufferedImage
 
 Fest Assertions can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
 For Maven 2 users, just add the following xml snippet to your pom :
