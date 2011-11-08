@@ -23,6 +23,9 @@ FEST's assertions are incredibly easy to write: just type **assertThat** followe
 
 Here are some examples:
 ```java
+import static org.fest.assertions.Assertions.assertThat;
+import static org.fest.assertions.MapAssert.entry;
+
 // common assertions
 assertThat(yoda).isInstanceOf(Jedi.class);
 assertThat(frodo.getName()).isEqualTo("Frodo");
@@ -46,6 +49,12 @@ try {
                .hasMessage("Index: 9, Size: 9")
                .hasNoCause();
 }
+
+// map specific assertions (One ring and elves ring bearers initialized before)
+assertThat(ringBearers).hasSize(4)
+                       .includes(entry(Ring.oneRing, frodo), entry(Ring.nenya, galadriel))
+                       .excludes(entry(Ring.oneRing, aragorn));
+
 ```
 
 Fest Assertions can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
