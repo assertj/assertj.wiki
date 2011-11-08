@@ -19,6 +19,15 @@ Currently, this module provides assertions for the following data types:
 * File
 * BufferedImage
 
+FEST's assertions are incredibly easy to write: just type **assertThat** followed the actual value and a dot, and any Java IDE will show you all the assertions available for the type of the given object to verify. No more confusion about the order of the "expected" and "actual" values. Our assertions are very readable as well: they read very close to plain English, making it easier for non-technical people to read test code.
+
+Here are some examples:
+```
+assertThat(fellowshipOfTheRing).hasSize(9)
+                               .contains(frodo, sam)
+                               .excludes(sauron);
+```
+
 Fest Assertions can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
 For Maven 2 users, just add the following xml snippet to your pom :
 ```
