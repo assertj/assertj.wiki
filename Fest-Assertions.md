@@ -68,3 +68,6 @@ For Maven 2 users, just add the following xml snippet to your pom :
 ```
 
 We have written a migration guide to easily replace JUnit assertions with Fest assertions. Note that FEST & JUnit assertions can coexist together, you don't have to migrate all in one time.
+
+For developpers, you can grab Eclipse formatting preferences here : 
+http://svn.codehaus.org/fest/trunk/eclipse/formatter.xml
