@@ -4,10 +4,6 @@
 >
 > Fest Assertions requires Java SE 5.0 or later and can be used with either [JUnit](http://junit.org/) or [TestNG](http://testng.org/doc/index.html).
 
-## About
-
-1. Fest Assertions 2.0 is a rich assertions library aiming at being developer-friendly
-
 ## Getting started 
 
 1. [[Installing Fest Assertions 2.0 | Installing]]
