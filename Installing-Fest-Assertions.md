@@ -1,4 +1,8 @@
+# Direct download
+
 Fest Assertions can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
+
+# Maven
 
 For Maven 2 users, just add the following xml snippet to your pom :
 ```
