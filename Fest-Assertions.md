@@ -4,6 +4,33 @@
 >
 > Fest Assertions requires Java SE 5.0 or later and can be used with either [JUnit](http://junit.org/) or [TestNG](http://testng.org/doc/index.html).
 
+## About
+
+1. Fest Assertions 2.0 is a rich assertions library aiming at being developer-friendly
+
+## Getting started 
+
+1. [[Installing Fest Assertions 2.0 | Installing]]
+
+## Working with Fest Assertions 2.0
+
+1. [[Using Fest Assertions | UsingFestAssertions]]
+1. [[Extending Fest Assertions | ExtendingFestAssertions]]
+    1. [[Using condition | UsingCondition]]
+    1. [[Creating its own assertion | CreatingSpecificAssertion]]
+
+## Tips and tricks
+
+1. [[Tips and tricks | Tips]]
+1. [[Migrating from Fest assert 1.4.x | FestAssertion1.4Migration]]
+
+## Contributing to Fest Assertions 2.0
+
+1. [[Building Fest Assertions 2.0 from source | BuildingFromSource]]
+1. [[Repositories | Repositories]]
+1. [[Issue tracker | Issues]]
+1. [[Pull requests | PullRequests]]
+1. [[Contributor guidelines | Guidelines]]
 
 Currently, this module provides assertions for the following data types:
 
