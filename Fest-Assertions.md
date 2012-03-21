@@ -10,7 +10,7 @@
 
 ## Working with Fest Assertions 2.0
 
-1. [[Using Fest Assertions | UsingFestAssertions]]
+1. [[Using Fest Assertions | Using-Fest-Assertions]]
 1. [[Extending Fest Assertions | ExtendingFestAssertions]]
     1. [[Using condition | UsingCondition]]
     1. [[Creating its own assertion | CreatingSpecificAssertion]]
