@@ -6,7 +6,7 @@
 
 ## Getting started 
 
-1. [[Installing Fest Assertions 2.0 | Installing]]
+1. [[Installing Fest Assertions 2.0 | Installing-Fest-Assertions]]
 
 ## Working with Fest Assertions 2.0
 
