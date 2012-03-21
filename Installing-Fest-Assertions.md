@@ -1,10 +1,10 @@
 # Installing Fest Assertions
 
-Fest assertions are available from Maven central repository.
+Fest assertions are available from Maven central repository, you can download it manually or use Maven.
 
 ## Direct download
 
-Fest Assertions can be downloaded [here](http://code.google.com/p/fest/downloads/list).   
+Fest Assertions can be downloaded from Maven central repository [here](http://search.maven.org/#search|ga|1|fest).   
 
 ## Maven
 
