@@ -1,23 +1,23 @@
 ### Getting started 
 
-- [[Installing Fest Assertions 2.0 | Installing-Fest-Assertions]]
+- [[One minute quick start guide | fest-assertions-quick-start]]
+- [[Installing Fest Assertions 2.0 | installing-fest-assertions]]
 
-### Working with Fest Assertions 2.0
+### Fest Assertions 2.0
 
-- [[Using Fest Assertions | Using-Fest-Assertions]]
-- [[Extending Fest Assertions | ExtendingFestAssertions]]
--- [[Using condition | UsingCondition]]
--- [[Creating its own assertion | CreatingSpecificAssertion]]
+- [[Using Fest Assertions | using-fest-assertions]]
+- [[Extending Fest Assertions | extending-fest-assertions]]
+- [[Creating custom condition | creating-custom-condition]]
+- [[Creating your own assertion | creating-specific-assertion]]
 
 ### Tips and tricks
 
-- [[Tips and tricks | Tips]]
-- [[Migrating from Fest assert -4.x | FestAssertion-4Migration]]
+- [[Tips and tricks | tips-and-tricks]]
+- [[Migrating from Fest assert 1.4.x | migrating-from-1.4-to-2.0]]
 
-### Contributing to Fest Assertions 2.0
+### Contributing 
 
-- [[Building Fest Assertions 2.0 from source | BuildingFromSource]]
-- [[Repositories | Repositories]]
-- [[Issue tracker | Issues]]
-- [[Pull requests | PullRequests]]
-- [[Contributor guidelines | Guidelines]]
+- [[Issue tracker | issue-tracker]]
+- [[Contributor guidelines | contributor-guidelines]]
+- [[Pull requests | pull-requests]]
+- [[Building Fest Assertions 2.0 from source | building-from-source]]
