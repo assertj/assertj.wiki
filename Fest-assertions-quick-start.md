@@ -1,4 +1,5 @@
 Download Fest assertions :
+
 * zip file : extract it in your classpath
 * use fest from Maven central repository
 
