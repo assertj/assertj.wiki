@@ -8,7 +8,7 @@
 
 ## Getting started 
 
-1. [[Installing Fest Assertions 2.0 | Installing-Fest-Assertions]]
+Just have a look at our [[One minute starting guide | One-minute-starting-guide]] !
 
 ## Working with Fest Assertions 2.0
 
