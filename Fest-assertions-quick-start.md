@@ -21,6 +21,8 @@ import static org.fest.assertions.Assertions.assertThat;
 
 Just type **assertThat** followed the actual value and a dot, and any Java IDE will show you all the assertions available.
 
+That's all !
+
 Here are some examples:
 ```java
 import static org.fest.assertions.Assertions.assertThat;
