@@ -1,4 +1,4 @@
-Download Fest assertions :
+1 - Download Fest assertions
 
 * zip file : extract it in your classpath
 * use fest from Maven central repository
@@ -11,15 +11,13 @@ Download Fest assertions :
 </dependency>
 ```
 
-FEST's assertions are incredibly easy to write: 
-
-Add Assertions.assertThat static import
+2 - Add Assertions.assertThat static import
 
 ```java
 import static org.fest.assertions.Assertions.assertThat;
 ```
 
-Just type **assertThat** followed the actual value and a dot, and any Java IDE will show you all the assertions available.
+3 - Type **assertThat** followed by the actual value and a dot, and any Java IDE will show you all the assertions available.
 
 That's all !
 
@@ -58,3 +56,12 @@ assertThat(ringBearers).hasSize(4)
                        .excludes(entry(Ring.oneRing, aragorn));
 
 ```
+
+----
+
+4 - Want more examples ?
+
+Have a look at : 
+https://github.com/joel-costigliola/fest-examples/tree/master/src/main/java/org/fest/assertions/examples
+
+Or even better clone it https://github.com/joel-costigliola/fest-examples
