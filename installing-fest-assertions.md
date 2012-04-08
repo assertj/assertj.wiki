@@ -2,7 +2,7 @@
 
 Fest assertions are available from Maven central repository, you can download it manually or use Maven.
 
-## Direct download
+## Manual download
 
 Fest Assertions can be downloaded from Maven central repository [here](http://search.maven.org/#search|ga|1|fest).   
 
