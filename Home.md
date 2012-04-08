@@ -6,9 +6,14 @@
 
 **WORK IN PROGRESS : FEST 2.0M1 is planned for April**
 
-## Quick start
+## Getting started
 
-Just have a look at our [[One minute starting guide | One-minute-starting-guide]] !
+**Quick start** : just have a look at our [[One minute starting guide | One-minute-starting-guide]] !
+
+Fest install : you can dezip the archive or use maven, see the [[install guide|installing-fest-assertions]].
+
+If you were already using Fest 1.4, Fest 2.0 is almost compatible (all the basic assertions are), there is only two breaking changes : the _onProperty_ feature and writing your own assertions. 
+See the details in our [[migration guide | Migrating-from-fest-assert-1.4]], it should be a no brainer !
 
 ## Working with Fest Assertions 2.0
 
