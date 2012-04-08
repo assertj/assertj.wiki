@@ -14,7 +14,4 @@
 
 ### Contributing 
 
-- [[Issue tracker | issue-tracker]]
-- [[Contributor guidelines | contributor-guidelines]]
-- [[Pull requests | pull-requests]]
-- [[Building from source | building-from-source]]
+- [[Contributor guidelines | Home]]
