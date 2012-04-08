@@ -62,8 +62,7 @@ assertThat(ringBearers).hasSize(4)
 
 4 - Want more examples ?
 
-Have a look at : 
-https://github.com/joel-costigliola/fest-examples/tree/master/src/main/java/org/fest/assertions/examples
+Have a direct look at [fest-examples project sources](https://github.com/joel-costigliola/fest-examples/tree/master/src/main/java/org/fest/assertions/examples), it covers what is possible with Fest Assertions. 
 
-Or even better fork it ! 
-Repo is here : https://github.com/joel-costigliola/fest-examples
+Or even better fork it and run it as JUnit tests !
+Repo is here : [fest-examples](https://github.com/joel-costigliola/fest-examples/)
