@@ -2,7 +2,7 @@
 
 - [[One minute starting guide | One-minute-starting-guide]]
 - [[Installing Fest Assertions 2.0 | installing-fest-assertions]]
-- [[Migrating from Fest assert 1.4 | migrating-from-1.4-to-2.0]]
+- [[Migrating from Fest assert 1.4 | migrating-from-Fest-assert-1.4]]
 
 ### Fest Assertions 2.0
 
