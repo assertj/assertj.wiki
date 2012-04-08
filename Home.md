@@ -6,13 +6,14 @@
 
 **WORK IN PROGRESS : FEST 2.0M1 is planned for April**
 
-## Getting started 
+## Quick start
 
 Just have a look at our [[One minute starting guide | One-minute-starting-guide]] !
 
 ## Working with Fest Assertions 2.0
 
 1. [[Using Fest Assertions | Using-Fest-Assertions]]
+1. [[Migrating from Fest assert 1.4.x | Migrating-from-fest-assert-1.4]]
 1. [[Extending Fest Assertions | ExtendingFestAssertions]]
     1. [[Using condition | UsingCondition]]
     1. [[Creating its own assertion | CreatingSpecificAssertion]]
@@ -20,7 +21,6 @@ Just have a look at our [[One minute starting guide | One-minute-starting-guide]
 ## Tips and tricks
 
 1. [[Tips and tricks | Tips]]
-1. [[Migrating from Fest assert 1.4.x | FestAssertion1.4Migration]]
 
 ## Contributing to Fest Assertions 2.0
 
