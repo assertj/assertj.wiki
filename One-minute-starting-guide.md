@@ -17,7 +17,9 @@
 import static org.fest.assertions.Assertions.*;
 ```
 
-### 3 - Type **assertThat** followed by the actual value and a dot, and any Java IDE will show you all the assertions available.
+### 3 - Type **assertThat** followed by the actual value and a dot ... 
+
+... and any Java IDE code completion will show you all the assertions available.
 
 That's all !
 
