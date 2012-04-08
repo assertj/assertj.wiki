@@ -22,6 +22,7 @@ See the details in our [[migration guide | Migrating-from-fest-assert-1.4]], it 
     1. [[Using condition | UsingCondition]]
     1. [[Creating your own specific assertion | CreatingSpecificAssertion]]
 1. [[Tips and tricks | Tips]]
+1. [[Learn by examples | Assertions-examples]]
 
 ## Contributing to Fest Assertions 2.0
 
