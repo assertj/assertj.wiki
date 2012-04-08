@@ -17,11 +17,11 @@ See the details in our [[migration guide | Migrating-from-fest-assert-1.4]], it 
 
 ## Working with Fest Assertions 2.0
 
-1. [[Using Fest Assertions | Using-Fest-Assertions]]
-1. [[Extending Fest Assertions | Extending-fest-assertions]]
-    1. [[Using custom conditions | Using-conditions]]
-    1. [[Creating your own specific assertion | Creating-specific-assertions]]
-1. [[Tips and tricks | Tips-and-tricks]]
+1. [[Using Fest Assertions | Using-Fest-Assertions]] (work in progress)
+1. [[Extending Fest Assertions | Extending-fest-assertions]] (work in progress)
+    1. [[Using custom conditions | Using-conditions]] (work in progress)
+    1. [[Creating your own specific assertion | Creating-specific-assertions]] (work in progress)
+1. [[Tips and tricks | Tips-and-tricks]] (work in progress)
 1. [[Learn by examples | Assertions-examples]]
 
 ## Contributing to Fest Assertions 2.0
