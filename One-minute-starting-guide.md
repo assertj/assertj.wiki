@@ -1,13 +1,13 @@
 ### 1 - Download Fest assertions
 
 * zip file : extract it in your classpath
-* use fest from Maven central repository
+* use Fest artifacts from Maven central repository
 
 ```xml
 <dependency>
     <groupId>org.easytesting</groupId>
     <artifactId>fest-assert-core</artifactId>
-    <version>2.0</version>
+    <version>2.0M1</version>
 </dependency>
 ```
 
