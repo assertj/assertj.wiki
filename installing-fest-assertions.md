@@ -9,7 +9,8 @@ Fest Assertions can be downloaded from Maven central repository [here](http://se
 ## Maven
 
 For Maven 2 users, just add the following xml snippet to your pom :
-```
+
+```xml
 <dependency>
     <groupId>org.easytesting</groupId>
     <artifactId>fest-assert</artifactId>
