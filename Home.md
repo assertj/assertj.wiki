@@ -25,13 +25,11 @@ See the details in our [[migration guide | Migrating-from-fest-assert-1.4]], it 
 
 ## Contributing to Fest Assertions 2.0
 
-1. [[Building Fest Assertions 2.0 from source | BuildingFromSource]]
-1. [[Repositories | Repositories]]
-1. [[Issue tracker | Issues]]
-1. [[Pull requests | PullRequests]]
-1. [[Contributor guidelines | Guidelines]]
+You are very welcome to contribute, we really want to offer the richer and easy to use assertions API, so ideas from our users are very appreciated.
 
-We have written a migration guide to easily replace JUnit assertions with Fest assertions. 
-Note that FEST & JUnit assertions can coexist together, you don't have to migrate all in one time.
+Create a Jira ticket in http://jira.codehaus.org/browse/FEST with Assert component selected.
 
-For developers, please grab [Eclipse formatting preferences](http://svn.codehaus.org/fest/trunk/eclipse/formatter.xml).
+If you feel it, you can address the ticket, just fork & hack in a branch named with the Jira issue (FEST-XXX).
+Please, use the [Eclipse formatting preferences](http://svn.codehaus.org/fest/trunk/eclipse/formatter.xml), it will be easier for us to review your work (Idea formatting preferences will be available soon).
+
+Send a pull request, we will try to comment it in a short delay.
