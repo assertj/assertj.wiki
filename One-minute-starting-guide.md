@@ -3,7 +3,7 @@
 * zip file : extract it in your classpath
 * use fest from Maven central repository
 
-```
+```xml
 <dependency>
     <groupId>org.easytesting</groupId>
     <artifactId>fest-assert-core</artifactId>
@@ -55,14 +55,12 @@ try {
 assertThat(ringBearers).hasSize(4)
                        .includes(entry(Ring.oneRing, frodo), entry(Ring.nenya, galadriel))
                        .excludes(entry(Ring.oneRing, aragorn));
-
 ```
 
 ----
 
 4 - Want more examples ?
 
-Have a direct look at [fest-examples project sources](https://github.com/joel-costigliola/fest-examples/tree/master/src/main/java/org/fest/assertions/examples), it covers what is possible with Fest Assertions. 
-
+Have a direct look at [fest-examples project sources](https://github.com/joel-costigliola/fest-examples/tree/master/src/main/java/org/fest/assertions/examples), it covers what is possible with Fest Assertions.
 Or even better fork it and run it as JUnit tests !
 Repo is here : [fest-examples](https://github.com/joel-costigliola/fest-examples/)
