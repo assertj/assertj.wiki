@@ -2,6 +2,7 @@
 
 - [[One minute starting guide | fest-assertions-quick-start]]
 - [[Installing Fest Assertions 2.0 | installing-fest-assertions]]
+- [[Migrating from Fest assert 1.4 | migrating-from-1.4-to-2.0]]
 
 ### Fest Assertions 2.0
 
@@ -13,7 +14,6 @@
 ### Tips and tricks
 
 - [[Tips and tricks | tips-and-tricks]]
-- [[Migrating from Fest assert 1.4 | migrating-from-1.4-to-2.0]]
 
 ### Contributing 
 
