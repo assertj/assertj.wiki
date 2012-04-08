@@ -14,7 +14,7 @@
 2 - Add Assertions.assertThat static import
 
 ```java
-import static org.fest.assertions.Assertions.assertThat;
+import static org.fest.assertions.Assertions.*;
 ```
 
 3 - Type **assertThat** followed by the actual value and a dot, and any Java IDE will show you all the assertions available.
@@ -22,6 +22,7 @@ import static org.fest.assertions.Assertions.assertThat;
 That's all !
 
 Here are some examples:
+
 ```java
 import static org.fest.assertions.Assertions.assertThat;
 import static org.fest.assertions.MapAssert.entry;
