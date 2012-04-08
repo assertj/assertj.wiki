@@ -1,5 +1,4 @@
-
-**WIP**
+**Work In Progress**
 
 Currently, this module provides assertions for the following data types:
 
