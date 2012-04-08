@@ -14,4 +14,4 @@
 
 ### Contributing 
 
-- [[Contributor guidelines | Home#Contributing to Fest Assertions 2.0]]
+- [[Contributor guidelines | contributor-guidelines]]
