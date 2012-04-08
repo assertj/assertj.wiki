@@ -7,9 +7,9 @@
 ### Fest Assertions 2.0
 
 - [[Using Fest Assertions | using-fest-assertions]]
-- [[Extending Fest Assertions | extending-fest-assertions]]
-- [[Creating custom condition | creating-custom-condition]]
-- [[Creating your own assertions | creating-specific-assertion]]
+- [[Extending Fest Assertions | Extending-fest-assertions]]
+- [[Using custom conditions | Using-conditions]]
+- [[Creating your own assertions | Creating-specific-assertions]]
 - [[Tips and tricks | tips-and-tricks]]
 - [[Learn by examples | Assertions-examples]]
 
