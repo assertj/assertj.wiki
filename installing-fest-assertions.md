@@ -14,7 +14,7 @@ For Maven 2 users, just add the following xml snippet to your pom :
 <dependency>
     <groupId>org.easytesting</groupId>
     <artifactId>fest-assert</artifactId>
-    <version>2.0</version>
+    <version>2.0M1</version>
 </dependency>
 ```
 
