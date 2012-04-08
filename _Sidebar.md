@@ -10,9 +10,6 @@
 - [[Extending Fest Assertions | extending-fest-assertions]]
 - [[Creating custom condition | creating-custom-condition]]
 - [[Creating your own assertions | creating-specific-assertion]]
-
-### Tips and tricks
-
 - [[Tips and tricks | tips-and-tricks]]
 
 ### Contributing 
