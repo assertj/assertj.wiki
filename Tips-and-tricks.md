@@ -1,1 +1,27 @@
-**Work In Progress**
+### handy collection/array assertions
+
+When you are persisting objects, your persistent objects usually have persistent ids.
+You are writing a DAO/repository tests querying the datastore and you only want to check that the returned objects have the expected ids.
+
+Without you would write something like 
+
+```java
+List<TolkienCharacter> fellowshipOfTheRing = tolkienDao.findHeroes();
+
+// extract the ids ...
+List<Long> ids = new ArrayList<Long>();
+for (TolkienCharacter tolkienCharacter : fellowshipOfTheRing) {
+  ids.add(tolkienCharacter.hashCode());
+}
+// ... and finally assert something
+assertThat(ids).contains(1L, 2L, 3L);
+````
+
+It is killing to have to extract ids, so we have made this scenario much easier to write, we take for you to extract the properties, look below :
+
+```java
+List<TolkienCharacter> fellowshipOfTheRing = tolkienDao.findHeroes();
+// no more manual ids extraction 
+assertThat(extractProperty("id").from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
+````
+
