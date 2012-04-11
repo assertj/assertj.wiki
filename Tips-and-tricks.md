@@ -1,5 +1,8 @@
-Here's some tips we are using to make writing tests easier and more elegant.
+
+Here's some tips we are using to make writing tests easier and more elegant.  
 **Please share your tips with us, this page can be edited by everybody !**
+
+## Tips 
 
 * [Assertions on extracted properties of a collection/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
