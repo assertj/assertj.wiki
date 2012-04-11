@@ -1,6 +1,7 @@
-* [assertions on extracted properties of a collection/array](#properties)
+* [Assertions on extracted properties of a collection/array](#extracted-properties-assertion)
+* [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 
-### <a name="wiki-properties"/>handy collection/array assertions
+### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of a collection/array
 
 When you are persisting objects, your persistent objects usually have persistent ids.
 You are writing a DAO/repository tests querying the datastore and you only want to check that the returned objects have the expected ids.
@@ -32,3 +33,5 @@ You can even extract nested properties using the dot notation, for example :
 assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
 ````
 See more examples in test [collection_assertions_on_extracted_property_values_example](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
+
+### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
