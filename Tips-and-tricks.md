@@ -34,4 +34,4 @@ assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hob
 ````
 
 
-assertions<a id="wiki-properties"/>
+<a name="wiki-properties">assertions</a>
