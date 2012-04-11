@@ -1,4 +1,7 @@
+* [assertions on extracted properties of a collection/array](#properties)
+
 ### handy collection/array assertions
+
 
 When you are persisting objects, your persistent objects usually have persistent ids.
 You are writing a DAO/repository tests querying the datastore and you only want to check that the returned objects have the expected ids.
@@ -29,3 +32,6 @@ You can even extract nested properties using the dot notation, for example :
 ```java
 assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
 ````
+
+
+assertions<a id="properties"/>
