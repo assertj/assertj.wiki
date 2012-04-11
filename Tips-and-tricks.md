@@ -24,4 +24,8 @@ List<TolkienCharacter> fellowshipOfTheRing = tolkienDao.findHeroes();
 // no more manual ids extraction 
 assertThat(extractProperty("id").from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
 ````
+You can even extract nested properties using the dot notation, for example :
 
+```java
+assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
+````
