@@ -1,4 +1,3 @@
-
 Here's some tips we are using to make writing tests easier and more elegant.  
 **Please share your tips with us, this page can be edited by everybody !**
 
@@ -41,3 +40,5 @@ assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hob
 See more examples in test [collection_assertions_on_extracted_property_values_example](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
 
 ### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
+
+TO BE COMPLETED ...
