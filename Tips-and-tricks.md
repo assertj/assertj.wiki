@@ -2,7 +2,6 @@
 
 ### <a name="wiki-properties"/>handy collection/array assertions
 
-
 When you are persisting objects, your persistent objects usually have persistent ids.
 You are writing a DAO/repository tests querying the datastore and you only want to check that the returned objects have the expected ids.
 
@@ -32,5 +31,4 @@ You can even extract nested properties using the dot notation, for example :
 ```java
 assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
 ````
-
-See more examples here : https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/CollectionAssertionsExamples.java
+See more examples [here](#https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples) in [fest-examples](#https://github.com/joel-costigliola/fest-examples/) project.
