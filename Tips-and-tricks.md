@@ -31,4 +31,4 @@ You can even extract nested properties using the dot notation, for example :
 ```java
 assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
 ````
-See more examples [here](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples) in [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
+See more examples in test [collection_assertions_on_extracted_property_values_example](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
