@@ -1,6 +1,6 @@
 * [assertions on extracted properties of a collection/array](#properties)
 
-### handy collection/array assertions
+### <a name="wiki-properties"/>handy collection/array assertions
 
 
 When you are persisting objects, your persistent objects usually have persistent ids.
@@ -32,6 +32,3 @@ You can even extract nested properties using the dot notation, for example :
 ```java
 assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
 ````
-
-
-<a name="wiki-properties">assertions</a>
