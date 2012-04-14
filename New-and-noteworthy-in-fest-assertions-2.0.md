@@ -1,5 +1,4 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
-
 ### Main features :
 
 * _Date_ assertions : 28 assertions !
