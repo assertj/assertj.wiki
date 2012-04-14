@@ -1,5 +1,7 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
-### Main features :
+## Main features
+
+### Features available in Fest Assertions 2.0M1
 
 * _Date_ assertions : 28 assertions !
 * Using a custom comparator instead of _equals()_ to compare objects in assertions
@@ -15,3 +17,9 @@
 * fail API learned _failBecauseExceptionWasNotThrown(exception class)_
 * New collection/array assertions : _containsNull_, _doesNotContainNull_
 * New collection assertions : _isSubsetOf_ 
+
+### Features to come in Fest Assertions 2.0
+
+* Filter API on collection/array 
+* Assertion generator for custom classes
+
