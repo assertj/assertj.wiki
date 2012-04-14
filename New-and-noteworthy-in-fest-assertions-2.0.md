@@ -1,6 +1,6 @@
 Main features :
 
-* Date assertions : 28 assertions !
+* _Date_ assertions : 28 assertions !
 * Using a custom comparator instead of _equals()_ to compare objects in assertions
 * Single entry point for all assertions features from Assertions class : _assertThat_, _fail_ API, _entry_ for Map assertions and _anyOf_ condition
 * Richer conditions : _anyOf_, _has_, _are_, _areAtLeast_, _areAtMost_, ...
