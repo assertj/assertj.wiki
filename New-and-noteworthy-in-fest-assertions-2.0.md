@@ -1,16 +1,16 @@
 Main features :
 
 * Date assertions : 28 assertions !
-* Using a custom comparator instead of equals() to compare objects in assertions
-* Single entry point for all assertions features from Assertions class : assertThat, fail API, entry for Map assertions and anyOf condition
-* Richer conditions : anyOf, has, are, areAtLeast, areAtMost, ...
-* Iterable assertions
-* InputStream assertions
-* 3 new exception assertions : hasMessageStartingWith, hasMessageContaining, hasMessageEndingWith 
+* Using a custom comparator instead of _equals()_ to compare objects in assertions
+* Single entry point for all assertions features from Assertions class : _assertThat_, _fail_ API, _entry_ for Map assertions and _anyOf_ condition
+* Richer conditions : _anyOf_, _has_, _are_, _areAtLeast_, _areAtMost_, ...
+* _Iterable_ assertions
+* _InputStream_ assertions
+* 3 new exception assertions : _hasMessageStartingWith_, _hasMessageContaining_, _hasMessageEndingWith_ 
 * When an assertion, the exception stack is filtered to avoid showing fest stack trace elements
-* New List and array assertion : isSorted 
-* isGreaterThan, isLessThan, isGreaterThanOrEqualTo and isLessThanOrEqualTo works now with primitive wrappers
-* fail API : fail() method removed
-* fail API learned failBecauseExceptionWasNotThrown(exception class) 
-* New collection/array assertions : containsNull, doesNotContainNull
-* New collection assertions : isSubsetOf 
+* New List and array assertion : _isSorted_ 
+* _isGreaterThan_, _isLessThan_, _isGreaterThanOrEqualTo_ and _isLessThanOrEqualTo_ work now with primitive wrappers
+* fail API : _fail()_ method removed
+* fail API learned _failBecauseExceptionWasNotThrown(exception class)_
+* New collection/array assertions : _containsNull_, _doesNotContainNull_
+* New collection assertions : _isSubsetOf_ 
