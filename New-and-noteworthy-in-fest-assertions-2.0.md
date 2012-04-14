@@ -2,7 +2,7 @@ Main features :
 
 * Date assertions : 28 assertions !
 * Using a custom comparator instead of equals() to compare objects in assertions
-* Single entry point for all assertions feature 
+* Single entry point for all assertions features from Assertions class : assertThat, fail API, entry for Map assertions and anyOf condition
 * Richer conditions : anyOf, has, are, areAtLeast, areAtMost, ...
 * Iterable assertions
 * Input stream assertions
@@ -13,5 +13,3 @@ Main features :
 * fail API learned failBecauseExceptionWasNotThrown(exception class) 
 * New collection/array assertions : containsNull, doesNotContainNull
 * New collection assertions : isSubsetOf 
-
-(Assertions class now offers fail methods)
