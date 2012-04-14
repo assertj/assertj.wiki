@@ -11,7 +11,7 @@
 * _Iterable_ assertions
 * _InputStream_ assertions
 * 3 new exception assertions : _hasMessageStartingWith_, _hasMessageContaining_, _hasMessageEndingWith_ 
-* When an assertion, the exception stack is filtered to avoid showing fest stack trace elements
+* When an assertion fails, the exception stack is filtered to avoid showing fest stack trace elements
 * New List and array assertion : _isSorted_ 
 * _isGreaterThan_, _isLessThan_, _isGreaterThanOrEqualTo_ and _isLessThanOrEqualTo_ work now with primitive wrappers
 * fail API : _fail()_ method removed
