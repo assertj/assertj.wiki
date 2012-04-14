@@ -7,6 +7,7 @@
 * Using a custom comparator instead of _equals()_ to compare objects in assertions
 * Single entry point for all assertions features from Assertions class : _assertThat_, _fail_ API, _entry_ for Map assertions and _anyOf_ condition
 * Richer conditions : _anyOf_, _has_, _are_, _areAtLeast_, _areAtMost_, ...
+* When expected and actual differs and but not their description, Fest now uses a differentiating description
 * _Iterable_ assertions
 * _InputStream_ assertions
 * 3 new exception assertions : _hasMessageStartingWith_, _hasMessageContaining_, _hasMessageEndingWith_ 
