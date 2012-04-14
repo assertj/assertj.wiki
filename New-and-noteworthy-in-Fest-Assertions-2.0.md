@@ -14,8 +14,8 @@
 * When an assertion fails, the exception stack is filtered to avoid showing fest stack trace elements
 * New List and array assertion : _isSorted_ 
 * _isGreaterThan_, _isLessThan_, _isGreaterThanOrEqualTo_ and _isLessThanOrEqualTo_ work now with primitive wrappers
-* fail API : _fail()_ method removed
-* fail API learned _failBecauseExceptionWasNotThrown(exception class)_
+* Fail API : _fail()_ method removed
+* Fail API learned _failBecauseExceptionWasNotThrown(exception class)_
 * New collection/array assertions : _containsNull_, _doesNotContainNull_
 * New collection assertions : _isSubsetOf_ 
 
