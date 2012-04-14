@@ -12,10 +12,11 @@ It is simple, instead of inheriting from **GenericAssert** you must inherit from
 
 ### fail() method replaced by failBecauseExceptionWasNotThrown(exception class)
 
-We think that when using fail in a test, one should always set a meaningful failure message, that's why wa have removed no arg fail() method.
-Since fail is used when expecting an exception is expected, we have added failBecauseExceptionWasNotThrown(Exception class).
+We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of fail() method.  
 
-if executed, failBecauseExceptionWasNotThrown(FileNotFoundException.class) will trigger an AssertionError with message "Expected FileNotFoundException to be thrown"
+Since fail is mainly used when expecting an exception, we have added failBecauseExceptionWasNotThrown(Exception class).
+
+If executed, failBecauseExceptionWasNotThrown(FileNotFoundException.class) will trigger an AssertionError with message "Expected FileNotFoundException to be thrown"
 
 ### Migrating _**onProperty**_ usage to _**extractProperty**_ followed by _**from**_
 
