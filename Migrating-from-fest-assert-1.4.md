@@ -1,7 +1,7 @@
 Fest is mostly compatible with Fest Assert 1.4 at the exception of :
 
 * the class you must inherit from when writing your own assertion class.
-* fail() method replaced by failBecauseExceptionWasNotThrown(exception class).
+* _fail()_ method replaced by _failBecauseExceptionWasNotThrown(exception class)_.
 * _**onProperty**_ feature 
 
 Let's see that in details.
@@ -10,7 +10,7 @@ Let's see that in details.
 
 It is simple, instead of inheriting from **GenericAssert** you must inherit from **AbstractAssert**.
 
-### fail() method replaced by failBecauseExceptionWasNotThrown(exception class)
+### _fail()_ method replaced by _failBecauseExceptionWasNotThrown(exception class)_
 
 We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of fail() method.  
 
