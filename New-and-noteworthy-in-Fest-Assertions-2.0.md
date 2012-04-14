@@ -20,8 +20,10 @@
 * New collection/array assertions : _containsNull_, _doesNotContainNull_
 * New collection assertions : _isSubsetOf_ 
 
-### Features to come in Fest Assertions 2.0
+### Features planned in Fest Assertions 2.0 (or later)
 
 * Filter API on collection/array 
 * Assertion generator for custom classes
-
+* Xml assertions
+* Lenient equals assertion
+* Array and Collection new assertion : hasSameSizeAs
