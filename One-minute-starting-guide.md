@@ -1,6 +1,6 @@
 ### 1 - Download Fest assertions
 
-Use the [zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive to get Fest Assertions 2.0M1 jar and its dependencies, put them in your classpath.
+Get the [Fest Assertions 2.0M1 zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive, then extract the jars to your classpath.
 
 For Maven user, Fest artifacts are in Maven central repository
 
