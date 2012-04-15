@@ -51,6 +51,9 @@ assertThat(fellowshipOfTheRing).hasSize(9)
 // throwable specific assertions
 try {
   fellowshipOfTheRing.get(9); // argggl !
+  // if IndexOutOfBoundsException was not thrown, test would fail with message : 
+  // "Expected IndexOutOfBoundsException to be thrown"
+  failBecauseExceptionWasNotThrown(IndexOutOfBoundsException.class);
 } catch (Exception e) {
   assertThat(e).isInstanceOf(IndexOutOfBoundsException.class)
                .hasMessage("Index: 9, Size: 9")
