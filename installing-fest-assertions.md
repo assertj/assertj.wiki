@@ -12,9 +12,9 @@ For Maven 2 users, just add the following xml snippet to your pom :
 
 ```xml
 <dependency>
-    <groupId>org.easytesting</groupId>
-    <artifactId>fest-assert</artifactId>
-    <version>2.0M1</version>
+   <groupId>org.easytesting</groupId>
+   <artifactId>fest-assert-core</artifactId>
+   <version>2.0M1</version>
 </dependency>
 ```
 
