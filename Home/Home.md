@@ -4,9 +4,7 @@ Fest Assertions 2.0 is a Java library that provides a fluent interface for writi
 
 Fest Assertions requires Java SE 5.0 or later and can be used with either [JUnit](http://junit.org/) or [TestNG](http://testng.org/doc/index.html).
 
-----
 **FEST 2.0M1 HAS BEEN RELEASED !**
-
 
 ## Getting started
 
