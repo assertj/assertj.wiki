@@ -6,7 +6,7 @@ Fest Assertions requires Java SE 5.0 or later and can be used with either [JUnit
 
 ## Latest news
 
-**FEST 2.0M1 HAS BEEN RELEASED !**
+**FEST 2.0M1 has been released !** (2012-04-14)
 
 ## Getting started
 
