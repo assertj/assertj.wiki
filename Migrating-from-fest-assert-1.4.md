@@ -37,8 +37,5 @@ assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Boromir"
 ```
 We think it was more fluent and easier to read.
 
-You can use search/replace with the following regexp :
-
-assertThat\ (\\( .*)\ ).onProperty\\((.\*)\)
-
-replace by : `assertThat(extractProperty(\2).from(\1))`
+You can use search/replace with the regexp mentioned in [that gist](git://gist.github.com/2393444.git).  
+(It was impossible to write this regexp in Markdown, no way to escape the characters properly)
