@@ -1,5 +1,4 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
-## Main features
 
 ### Features available in Fest Assertions 2.0M1
 
