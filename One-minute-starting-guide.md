@@ -1,13 +1,15 @@
 ### 1 - Download Fest assertions
 
-* zip file : extract it in your classpath
+Use the [zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive to get Fest Assertions 2.0M1 jar and its dependencies.
+
+* [zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive : extract all jars to your classpath
 * use Fest artifacts from Maven central repository
 
 ```xml
 <dependency>
-    <groupId>org.easytesting</groupId>
-    <artifactId>fest-assert-core</artifactId>
-    <version>2.0M1</version>
+   <groupId>org.easytesting</groupId>
+   <artifactId>fest-assert-core</artifactId>
+   <version>2.0M1</version>
 </dependency>
 ```
 
