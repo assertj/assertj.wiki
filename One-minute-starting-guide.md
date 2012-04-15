@@ -2,7 +2,7 @@
 
 Use the [zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive to get Fest Assertions 2.0M1 jar and its dependencies, put them in your classpath.
 
-Use Fest artifacts from Maven central repository
+For Maven user, Fest artifacts are in Maven central repository
 
 ```xml
 <dependency>
@@ -11,6 +11,7 @@ Use Fest artifacts from Maven central repository
    <version>2.0M1</version>
 </dependency>
 ```
+Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://search.maven.org/#artifactdetails|org.easytesting|fest-assert-core|2.0M1|jar).
 
 ### 2 - Add Assertions.assertThat static import
 
