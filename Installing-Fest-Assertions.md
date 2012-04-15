@@ -9,7 +9,7 @@ Use the [zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fes
 
 ## Maven
 
-For Maven 2 users, just add the following xml snippet to your pom :
+For Maven users, just add the following xml snippet to your pom :
 
 ```xml
 <dependency>
@@ -19,3 +19,6 @@ For Maven 2 users, just add the following xml snippet to your pom :
 </dependency>
 ```
 
+## Others build tools
+
+Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://search.maven.org/#artifactdetails|org.easytesting|fest-assert-core|2.0M1|jar).
