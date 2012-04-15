@@ -36,6 +36,9 @@ import static org.fest.assertions.api.Assertions.*;
 assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Boromir", "Gandalf", "Frodo", "Legolas")
 ```
 We think it was more fluent and easier to read.
-                                                               
 
+You can use search/replace with the following regexp :
 
+assertThat\ (\\( .*)\ ).onProperty\\((.\*)\)
+
+replace by : `assertThat(extractProperty(\2).from(\1))`
