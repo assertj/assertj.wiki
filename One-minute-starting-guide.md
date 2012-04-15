@@ -1,3 +1,5 @@
+([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
+
 ### 1 - Download Fest assertions
 
 Get the [Fest Assertions 2.0M1 zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive, then extract the jars to your classpath.

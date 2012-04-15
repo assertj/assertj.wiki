@@ -1,3 +1,5 @@
+([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
+
 Fest is mostly compatible with Fest Assert 1.4 at the exception of :
 
 * the class you must inherit from when writing your own assertion class.
@@ -12,11 +14,11 @@ It is simple, instead of inheriting from **GenericAssert** you must inherit from
 
 ### _fail()_ method replaced by _failBecauseExceptionWasNotThrown(exception class)_
 
-We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of fail() method.  
+We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of no arg fail() method.  
 
 Since fail is mainly used when expecting an exception, we have added failBecauseExceptionWasNotThrown(Exception class).
 
-If executed, failBecauseExceptionWasNotThrown(FileNotFoundException.class) will trigger an AssertionError with message "Expected FileNotFoundException to be thrown"
+When executed, failBecauseExceptionWasNotThrown(FileNotFoundException.class) will trigger an AssertionError with message "Expected FileNotFoundException to be thrown"
 
 ### Migrating _**onProperty**_ usage to _**extractProperty**_ followed by _**from**_
 
