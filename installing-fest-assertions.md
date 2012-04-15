@@ -5,7 +5,7 @@ Fest assertions are available from Maven central repository, you can download it
 ## Manual download
 
 Fest Assertions can be downloaded from Maven central repository [here](http://search.maven.org/#search|ga|1|fest-assert-core).  
-Use the [zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive to get Fest Assertions jar and its dependencies.
+Use the [zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M1/fest-assert-core-2.0M1.zip) archive to get Fest Assertions 2.0M1 jar and its dependencies.
 
 ## Maven
 
