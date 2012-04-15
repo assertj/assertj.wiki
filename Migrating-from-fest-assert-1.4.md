@@ -37,7 +37,7 @@ assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Boromir"
 ```
 We think it was more fluent and easier to read.
 
-You can use search/replace with the regexp mentioned in [that gist](https://gist.github.com/2393444/e637cecd38bb1bbccc21708955b6cac1cd9a0345).  
+You can use search/replace with the regexp mentioned in [that gist](https://gist.github.com/2393444/30e0e854c943357a7a858121696e35cfe2823016).  
 (It was impossible to write this regexp in Markdown, no way to escape the characters properly)
 
 
