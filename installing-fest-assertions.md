@@ -1,7 +1,5 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
 
-# Installing Fest Assertions
-
 Fest assertions are available from Maven central repository, you can download it manually or use Maven.
 
 ## Manual download
