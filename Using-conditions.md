@@ -5,6 +5,8 @@ You only have to implement `org.fest.assertions.core.Condition` which has a uniq
 
 Then you can use it with methods : `is(myCondition)` or `has(myCondition)`, both methods verify that the condition is met - just choose the one that makes your code the most readable.
 
+Note the examples below comes from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically [UsingConditionExamples.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/UsingConditionExamples.java).
+
 Let's define _jedi_ and _jediPower_ conditions (actually the same but with different name to show is/has condition usage) :
 
 ```java
@@ -50,6 +52,7 @@ try {
 ####Verifying condition on collection elements
 
 ```java
+// import static org.fest.util.Collections.set;
 assertThat(set("Luke", "Yoda")).are(jedi);
 assertThat(set("Leia", "Solo")).areNot(jedi);
 
@@ -57,14 +60,33 @@ assertThat(set("Luke", "Yoda")).have(jediPower);
 assertThat(set("Leia", "Solo")).doNotHave(jediPower);
 
 assertThat(set("Luke", "Yoda", "Leia")).areAtLeast(2, jedi);
-
 assertThat(set("Luke", "Yoda", "Leia")).haveAtLeast(2, jediPower);
 
 assertThat(set("Luke", "Yoda", "Leia")).areAtMost(2, jedi);
-
 assertThat(set("Luke", "Yoda", "Leia")).haveAtMost(2, jediPower);
 
 assertThat(set("Luke", "Yoda", "Leia")).areExactly(2, jedi);
-
 assertThat(set("Luke", "Yoda", "Leia")).haveExactly(2, jediPower);
 ```
+
+####Combining conditions
+
+```java
+assertThat("Vader").is(anyOf(jedi, sith));
+assertThat("Solo").is(allOf(not(jedi), not(sith)));
+```
+
+where _sith_ condition is defined as :
+
+```java
+private final Condition<String> sith = new Condition<String>("sith") {
+  private final Set<String> siths = set("Sidious", "Vader", "Plagueis");
+  @Override
+  public boolean matches(String value) {
+    return siths.contains(value);
+  }
+};
+```
+
+
+
