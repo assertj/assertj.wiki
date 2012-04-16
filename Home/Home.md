@@ -20,7 +20,7 @@ See the details in our [[migration guide | Migrating-from-fest-assert-1.4]], it 
 ## Working with Fest Assertions 2.0
 
 1. [[New and noteworthy in Fest Assertions 2.0 | New-and-noteworthy-in-fest-assertions-2.0]]
-1. [[Using Fest Assertions | Using-Fest-Assertions]] (work in progress)
+1. [[Using Fest Assertions | Using-Fest-Assertions]]
 1. [[Extending Fest Assertions | Extending-fest-assertions]] (work in progress)
     1. [[Using custom conditions | Using-conditions]] (work in progress)
     1. [[Creating your own specific assertion | Creating-specific-assertions]] (work in progress)
