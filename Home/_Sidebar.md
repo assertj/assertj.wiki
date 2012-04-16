@@ -8,7 +8,6 @@
 
 - [[New and noteworthy | New-and-noteworthy-in-fest-assertions-2.0]]
 - [[Using Fest Assertions | using-fest-assertions]]
-- [[Extending Fest Assertions | Extending-fest-assertions]]
 - [[Using custom conditions | Using-conditions]]
 - [[Creating your own assertions | Creating-specific-assertions]]
 - [[Tips and tricks | Tips-and-tricks]]
