@@ -1,32 +1,70 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
 
-Assertions classes provided by FEST-Assert can be extended by using custom conditions (instances of org.fest.assertions.core.Condition).  
-Condition has only one method to implement : matches
+Assertions classes provided by FEST-Assert can be extended by using custom conditions. (instances of org.fest.assertions.core.Condition).  
+You only have to implement `org.fest.assertions.core.Condition` which has a unique method  : `matches`.
 
 Then you can use it with methods : `is(myCondition)` or `has(myCondition)`, both methods verify that the condition is met - just choose the one that makes your code the most readable.
 
-For example, the following condition verifies that the characters in a String are in uppercase:
+Let's define _jedi_ and _jediPower_ conditions (actually the same but with different name to show is/has condition usage) :
 
 ```java
-private final Condition<String> upperCase = new Condition<String>("upperCase") {
+private final Condition<String> jedi = new Condition<String>("jedi") {
+  private final Set<String> jedis = set("Luke", "Yoda", "Obiwan");
   @Override
   public boolean matches(String value) {
-    if (value == null) return false;
-    return value.equals(value.toUpperCase());
+    return jedis.contains(value);
   }
+};
+
+private final Condition<String> jediPower = new Condition<String>("jedi power") {
+  // same implementation as jedi condition ... 
 };
 ```
 
-And use it this way :
+#### is(Condition) usage
 
 ```java
-// condition verified
-assertThat("HELLO").is(upperCase);
+assertThat("Yoda").is(jedi);
+assertThat("Vader").isNot(jedi);
 try {
   // condition not verified to show the clean error message 
-  assertThat("hello").is(upperCase);
+  assertThat("Vader").is(jedi);
 } catch (AssertionError e) {
-  assertThat(e).hasMessage("expecting:<'hello'> to be:<Uppercase>");
+  assertThat(e).hasMessage("expecting:<'Vader'> to be:<jedi>");
 }
 ```  
 
+#### has(Condition) usage
+
+```java
+assertThat("Yoda").has(jediPower);
+assertThat("Solo").doesNotHave(jediPower);
+try {
+  // condition not verified to show the clean error message 
+  assertThat("Vader").has(jediPower);
+} catch (AssertionError e) {
+  assertThat(e).hasMessage("expecting:<'Vader'> to have:<jedi power>");
+}
+```
+
+####Verifying condition on collection elements
+
+```java
+assertThat(set("Luke", "Yoda")).are(jedi);
+assertThat(set("Leia", "Solo")).areNot(jedi);
+
+assertThat(set("Luke", "Yoda")).have(jediPower);
+assertThat(set("Leia", "Solo")).doNotHave(jediPower);
+
+assertThat(set("Luke", "Yoda", "Leia")).areAtLeast(2, jedi);
+
+assertThat(set("Luke", "Yoda", "Leia")).haveAtLeast(2, jediPower);
+
+assertThat(set("Luke", "Yoda", "Leia")).areAtMost(2, jedi);
+
+assertThat(set("Luke", "Yoda", "Leia")).haveAtMost(2, jediPower);
+
+assertThat(set("Luke", "Yoda", "Leia")).areExactly(2, jedi);
+
+assertThat(set("Luke", "Yoda", "Leia")).haveExactly(2, jediPower);
+```
