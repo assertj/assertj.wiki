@@ -7,7 +7,7 @@ Then you can use it with methods : `is(myCondition)` or `has(myCondition)`, both
 
 Note the examples below comes from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically [UsingConditionExamples.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/UsingConditionExamples.java).
 
-Let's define _jedi_ and _jediPower_ conditions (actually the same but with different name to show is/has condition usage) :
+Let's define _**jedi**_ and _**jediPower**_ conditions (actually the same but with different name to show is/has condition usage) :
 
 ```java
 private final Condition<String> jedi = new Condition<String>("jedi") {
