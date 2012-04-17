@@ -3,6 +3,8 @@
 Creating its own assertions is simple : create a class inheriting from `AbstractAssert` and add your custom assertions method.  
 To be easy to use, you should also add a static method `assertThat` to provide an handy entry point to your new assertion class.
 
+Note that we plan to write an [assertion generator](http://jira.codehaus.org/browse/FEST-407) that would take a class and generate the corresponding specific assertion class (stay tuned).
+
 ## Creating your own assertion class
 
 Let's see how to do that on an example !
