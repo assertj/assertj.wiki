@@ -10,7 +10,7 @@ The example is taken from [fest-examples](https://github.com/joel-costigliola/fe
 The class we want to make assertion on is `TolkienCharacter` :
 
 ```java
-// getter/setter not shown for brievety
+// getter/setter not shown for brevity
 public class TolkienCharacter {
   private String name;
   private Race race;
@@ -20,6 +20,7 @@ public class TolkienCharacter {
 We define `TolkienCharacterAssert` by inheriting from `AbstractAssert` and specifying the generic parameters, first is the class itself (needed for assertion chaining) and second is the class we want to make assert on : `TolkienCharacter`.
 
 ```java
+// javadoc omitted for brevity
 // 1 - inherits from AbstractAssert !
 public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAssert, TolkienCharacter> {
 
@@ -34,12 +35,6 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
   }
 
   // 4 - a specific assertion !
-  /**
-   * Verifies that the actual TolkienCharacter's name is equal to the given one.
-   * @param name the given name to compare the actual TolkienCharacter's name to.
-   * @return this assertion object.
-   * @throws AssertionError - if the actual TolkienCharacter's name is not equal to the given one.
-   */
   public TolkienCharacterAssert hasName(String name) {
     // check that actual TolkienCharacter we want to make assertions on is not null.
     isNotNull();
@@ -50,17 +45,10 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
     // raw assertion : no WritableAssertionInfo usage - simpler but not friendly with custom comparison strategy (i.e. usingComparator method)
     if (!actual.getName().equals(name)) { throw new AssertionError(errorMessage); }
 
-    // return the current assertion for method chaining
-    return this;
+    return this; // return the current assertion for method chaining
   }
 
   // 4 - another specific assertion !
-  /**
-   * Verifies that the actual TolkienCharacter's age is equal to the given one.
-   * @param age the given age to compare the actual TolkienCharacter's age to.
-   * @return this assertion object.
-   * @throws AssertionError - if the actual TolkienCharacter's age is not equal to the given one.
-   */
   public TolkienCharacterAssert hasAge(int age) {
     // check that actual TolkienCharacter we want to make assertions on is not null.
     isNotNull();
@@ -69,9 +57,8 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
     WritableAssertionInfo info = new WritableAssertionInfo();
     info.overridingErrorMessage(format("Expected character's age to be <%s> but was <%s>", age, actual.getAge()));
     Objects.instance().assertEqual(info, actual.getAge(), age);
-
-    // return the current assertion for method chaining
-    return this;
+    
+    return this; // return the current assertion for method chaining
   }
 }
 ```
