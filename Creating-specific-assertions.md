@@ -3,7 +3,7 @@
 Creating its own assertions is simple : create a class inheriting from `AbstractAssert` and add your custom assertions method.  
 To be easy to use, you should also add a static method `assertThat` to provide an handy entry point to your new assertion class.
 
-### Creating its own assertion class
+## Creating your own assertion class
 
 Let's see how to do that on an example !
 
@@ -67,6 +67,6 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
 }
 ```
 
-### Providing a single entry for all assertions : yours + fest ones
+## Providing a single entry for all assertions : yours + fest ones
 
 WIP ...
