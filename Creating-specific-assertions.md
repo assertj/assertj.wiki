@@ -17,16 +17,6 @@ public class TolkienCharacter {
   private int age;
 }
 ```
-
-A `TolkienCharacter` has `Race`, which is a simple class having only a name and an immortal attribute :
-
-```java
-public class Race {
-  private final String name;
-  private final boolean immortal;
-}
-```
-
 We define `TolkienCharacterAssert` by inheriting from `AbstractAssert` and specifying the generic parameters, first is the class itself (needed for assertion chaining) and second is the class we want to make assert on : `TolkienCharacter`.
 
 ```java
