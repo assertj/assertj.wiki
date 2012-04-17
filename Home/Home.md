@@ -14,7 +14,7 @@ Fest Assertions requires Java SE 5.0 or later and can be used with either [JUnit
 
 **Fest install** : you can dezip the archive or use maven, see the [[install guide|installing-fest-assertions]].
 
-If you were already using Fest 1.4, Fest 2.0 is almost compatible (all the basic assertions are), there is only few breaking changes : the _onProperty_ feature, writing your own assertions and fail() method removed.  
+If you were already using Fest 1.4, Fest 2.0 is almost compatible (all the basic assertions are), there is only few breaking changes : the _onProperty_ feature, writing your own assertions and _fail()_ method removed.  
 See the details in our [[migration guide | Migrating-from-fest-assert-1.4]], it should be really easy.
 
 ## Working with Fest Assertions 2.0
