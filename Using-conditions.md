@@ -5,7 +5,7 @@ You only have to implement `org.fest.assertions.core.Condition` which has a uniq
 
 Then you can use it with methods : `is(myCondition)` or `has(myCondition)`, both methods verify that the condition is met - just choose the one that makes your code the most readable.
 
-Note the examples below comes from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically [UsingConditionExamples.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/UsingConditionExamples.java).
+The examples below comes from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically [UsingConditionExamples.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/UsingConditionExamples.java).
 
 Let's define _**jedi**_ and _**jediPower**_ conditions (actually the same but with different name to show is/has condition usage) :
 
