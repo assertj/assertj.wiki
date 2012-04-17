@@ -3,6 +3,8 @@
 Creating its own assertions is simple : create a class inheriting from `AbstractAssert` and add your custom assertions method.  
 To be easy to use, you should also add a static method `assertThat` to provide an handy entry point to your new assertion class.
 
+### Creating its own assertion class
+
 Let's see how to do that on an example !
 
 The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically [TolkienCharacterAssert.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/TolkienCharacterAssert.java).
@@ -18,6 +20,8 @@ public class TolkienCharacter {
 }
 ```
 We define `TolkienCharacterAssert` by inheriting from `AbstractAssert` and specifying the generic parameters, first is the class itself (needed for assertion chaining) and second is the class we want to make assert on : `TolkienCharacter`.
+
+Inherits from AbstractAssert will provide you all the basic assertions (isEqualTo, isNull, ...).
 
 ```java
 // javadoc omitted for brevity
@@ -62,3 +66,7 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
   }
 }
 ```
+
+### Providing a single entry for all assertions : yours + fest ones
+
+WIP ...
