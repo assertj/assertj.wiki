@@ -20,28 +20,15 @@ public class TolkienCharacter {
 We define `TolkienCharacterAssert` by inheriting from `AbstractAssert` and specifying the generic parameters, first is the class itself (needed for assertion chaining) and second is the class we want to make assert on : `TolkienCharacter`.
 
 ```java
-// 1 - Remember to inherits from AbstractAssert !
+// 1 - inherits from AbstractAssert !
 public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAssert, TolkienCharacter> {
 
   // 2 - Write a constructor to build your assertion class from the object you want make assertions on.
-  /**
-   * Creates a new </code>{@link TolkienCharacterAssert}</code> to make assertions on actual TolkienCharacter.
-   * @param actual the TolkienCharacter we want to make assertions on.
-   */
   public TolkienCharacterAssert(TolkienCharacter actual) {
     super(actual, TolkienCharacterAssert.class);
   }
 
-  // 3 - A fluent entry point to your specific assertion class
-  // the other option here is to gather all your specific assertions entry point to a class inehriting from Assertions
-  // thus this class will be your oonly entry poiny to all Fest assertions and YOURS.
-  // see MyProjectAssertions for an example.
-  /**
-   * An entry point for TolkienCharacterAssert to follow Fest standard <code>assertThat()</code> statements.<br>
-   * With a static import, one's can write directly : <code>assertThat(frodo).hasName("Frodo");</code>
-   * @param actual the TolkienCharacter we want to make assertions on.
-   * @return a new </code>{@link TolkienCharacterAssert}</code>
-   */
+  // 3 - A fluent entry point to your specific assertion class, use it with static import.
   public static TolkienCharacterAssert assertThat(TolkienCharacter actual) {
     return new TolkienCharacterAssert(actual);
   }
@@ -57,17 +44,11 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
     // check that actual TolkienCharacter we want to make assertions on is not null.
     isNotNull();
 
-    // TODO : EASE WRITING NEW ASSERTIONS
     // we overrides the default error message with a more explicit one
     String errorMessage = format("Expected character's name to be <%s> but was <%s>", name, actual.getName());
 
-    // option 1 : raw assertion
+    // raw assertion : no WritableAssertionInfo usage - simpler but not friendly with custom comparison strategy (i.e. usingComparator method)
     if (!actual.getName().equals(name)) { throw new AssertionError(errorMessage); }
-
-    // option 2 : use of other Fest assertions (integrate better with custom comparator triggered by usingComparator)
-    WritableAssertionInfo info = new WritableAssertionInfo();
-    info.overridingErrorMessage(errorMessage);
-    Objects.instance().assertEqual(info, actual.getName(), name);
 
     // return the current assertion for method chaining
     return this;
@@ -84,7 +65,7 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
     // check that actual TolkienCharacter we want to make assertions on is not null.
     isNotNull();
 
-    // we overrides the default error message with a more explicit one
+    // option 2 : more complex but integrate better with custom comparison strategy (i.e. usingComparator method)
     WritableAssertionInfo info = new WritableAssertionInfo();
     info.overridingErrorMessage(format("Expected character's age to be <%s> but was <%s>", age, actual.getAge()));
     Objects.instance().assertEqual(info, actual.getAge(), age);
