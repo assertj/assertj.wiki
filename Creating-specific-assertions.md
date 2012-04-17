@@ -7,7 +7,7 @@ To be easy to use, you should also add a static method `assertThat` to provide a
 
 Let's see how to do that on an example !
 
-The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically [TolkienCharacterAssert.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/TolkienCharacterAssert.java).
+The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically have a look in [advanced package](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced).
 
 The class we want to make assertion on is `TolkienCharacter` :
 
