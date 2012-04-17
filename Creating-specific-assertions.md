@@ -53,7 +53,7 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
     // check that actual TolkienCharacter we want to make assertions on is not null.
     isNotNull();
 
-    // option 2 : more complex but integrate better with custom comparison strategy (i.e. usingComparator method)
+    // more complex than previous assertion but integrate better with custom comparison strategy (i.e. usingComparator method)
     WritableAssertionInfo info = new WritableAssertionInfo();
     info.overridingErrorMessage(format("Expected character's age to be <%s> but was <%s>", age, actual.getAge()));
     Objects.instance().assertEqual(info, actual.getAge(), age);
