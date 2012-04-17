@@ -7,7 +7,7 @@ To be easy to use, you should also add a static method `assertThat` to provide a
 
 Let's see how to do that on an example !
 
-The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically have a look in [advanced package](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced).
+The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically in [TolkienCharacterAssert.java.](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/TolkienCharacterAssert.java.).
 
 The class we want to make assertion on is `TolkienCharacter` :
 
@@ -69,4 +69,20 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
 
 ## Providing a single entry for all assertions : yours + fest ones
 
-WIP ...
+It's easy : 
+
+1. Create a class inheriting from `org.fest.assertions.api.Assertions`.
+1. Add `assertThat` static method proivding entry point to your own assertion :
+
+Example taken from [MyProjectAssertions.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/MyProjectAssertions.java) in [fest-examples](https://github.com/joel-costigliola/fest-examples/) : 
+
+```java
+// extending make all standard Fest assertions available.
+public class MyProjectAssertions extends Assertions { 
+
+  // add the custom assertions related to MyProject  
+  public static TolkienCharacterAssert assertThat(TolkienCharacter actual) {
+    return new TolkienCharacterAssert(actual);
+  }
+}
+```
