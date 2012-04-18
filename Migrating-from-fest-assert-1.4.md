@@ -2,6 +2,10 @@
 
 Fest is mostly compatible with Fest Assert 1.4 at the exception of :
 
+some breaking changes : 
+
+* the package change, API is now in `org.fest.assertions.api`
+* _satisfies()_ method has been replaced by is() or has() - pick the one you prefer
 * the class you must inherit from when writing your own assertion class.
 * _fail()_ method replaced by _failBecauseExceptionWasNotThrown(exception class)_.
 * _**onProperty**_ feature 
