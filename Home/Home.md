@@ -17,7 +17,7 @@ Fest Assertions requires Java SE 5.0 or later and can be used with either [JUnit
 If you were already using Fest 1.4, Fest 2.0 is almost compatible (all the basic assertions are), there are some breaking changes : 
 
 * the package change, API is now in `org.fest.assertions.api`
-* _satifies()_ method has been replaced by is() or has() - pick the one you prefer
+* _satisfies()_ method has been replaced by is() or has() - pick the one you prefer
 * the _onProperty_ feature, 
 * writing your own assertions 
 * _fail()_ method removed
