@@ -6,8 +6,9 @@ some breaking changes :
 
 * the package change, API is now in `org.fest.assertions.api`
 * _satisfies()_ method has been replaced by is() or has() - pick the one you prefer
-* the class you must inherit from when writing your own assertion class.
+* description() in 1.4 becomes descriptionText() in 2.0
 * _fail()_ method replaced by _failBecauseExceptionWasNotThrown(exception class)_.
+* the class you must inherit from when writing your own assertion class.
 * _**onProperty**_ feature 
 
 Let's see that in details.
