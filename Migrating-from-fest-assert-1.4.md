@@ -32,7 +32,7 @@ In Fest 1.x, you write :
 ```java
 assertThat(fellowshipOfTheRing).onProperty("name").contains("Boromir", "Gandalf", "Frodo", "Legolas");
 ```
-But in Fest 2.0 it becomes :
+In Fest 2.0 it becomes :
 
 ```java
 // static import of assertThat and extractProperty
