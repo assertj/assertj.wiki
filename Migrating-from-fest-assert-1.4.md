@@ -10,7 +10,7 @@ some breaking changes :
 * _delta()_ in 1.4 becomes _offset()_ in 2.0
 * _fail()_ method replaced by _failBecauseExceptionWasNotThrown(exception class)_.
 * the class you must inherit from when writing your own assertion class is now _AbstractAssert_
-* _**onProperty**_ feature 
+* _onProperty_ feature is now _extractProperty_ followed by _from_
 
 Let's see that in details.
 
