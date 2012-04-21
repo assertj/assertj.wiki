@@ -1,6 +1,6 @@
 # Fest Assertions 2.0 documentation
 
-[[/images/fest-header-image.png]]
+[[/images/fest-header-image-black-text.png]]
 
 Fest Assertions 2.0 is a Java library that provides a fluent interface for writing assertions. Its main goal is to improve test code readability and make maintenance of tests easier.
 
