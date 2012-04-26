@@ -51,6 +51,8 @@ become
 Fail.fail(String.format("expecting %s value not to be null", objectName));
 ```
 
+`description()` in 1.4 becomes `descriptionText()` in 2.0
+
 ### _fail()_ method removed
 
 We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of no arg `fail()` method.  
