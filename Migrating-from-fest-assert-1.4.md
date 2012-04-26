@@ -41,6 +41,16 @@ public DateTimeAssert(DateTime actual) {
 }
 ```
 
+`failure(String message)` method has been replaced by `fail(String message)`  :
+
+```java
+throw failure(concat("expecting ", objectName, " value not to be null"));
+```
+become 
+```java
+Fail.fail(String.format("expecting %s value not to be null", objectName));
+```
+
 ### _fail()_ method removed
 
 We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of no arg `fail()` method.  
