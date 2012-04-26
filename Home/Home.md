@@ -8,7 +8,10 @@ Fest Assertions requires Java SE 5.0 or later and can be used with either [JUnit
 
 ## Latest news
 
-**FEST 2.0M1 has been released !** (2012-04-14)
+2012-04-19 : **FEST 2.0M2 release**  
+2012-04-14 : **FEST 2.0M1 release**
+
+See [[New and noteworthy in Fest Assertions 2.0 | New-and-noteworthy-in-fest-assertions-2.0]] for details or directly [release-notes.txt](https://github.com/alexruiz/fest-assert-2.x/blob/master/release-notes.txt)
 
 ## Getting started
 
