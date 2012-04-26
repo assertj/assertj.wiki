@@ -13,7 +13,7 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 
 * _description()_ in 1.4 becomes _descriptionText()_
 * _satisfies()_ method has been replaced by _is()_ or _has()_ - pick the one you prefer
-* the class you must inherit from when writing your own assertion class is now _AbstractAssert_ and the constructor parameters are inverted
+* when writing your own assertion, inherit from _AbstractAssert_ and invert super constructor parameters 
 * _delta()_ in 1.4 becomes _offset()_ in 2.0 (`Offset` class)
 * _fail()_ method has been removed (hint you can _failBecauseExceptionWasNotThrown(exception class)_ instead (`Assertions` or `Fail` class).
 
