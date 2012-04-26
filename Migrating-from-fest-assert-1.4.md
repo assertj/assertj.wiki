@@ -2,6 +2,8 @@
 
 Fest is not compatible with Fest Assert 1.4, most breaking changes are minor ones thus the migration should not be difficult (maybe a little bit long).
 
+## Breaking changes
+
 ### Major changes
 
 * the package change, API is now in `org.fest.assertions.api`
@@ -15,13 +17,30 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 * _delta()_ in 1.4 becomes _offset()_ in 2.0 (`Offset` class)
 * _fail()_ method has been removed (hint you can _failBecauseExceptionWasNotThrown(exception class)_ instead (`Assertions` or `Fail` class).
 
-Let's see that in details.
+## Migration detailed steps
 
-## Migrating your own assertions
+### Migrating your own assertions
 
 It is simple, instead of inheriting from **GenericAssert** you must inherit from **AbstractAssert**.
 
-### _fail()_ method replaced by _failBecauseExceptionWasNotThrown(exception class)_
+The parameters order in constructor is inverted :
+
+in 1.4 :
+
+```java
+public DateTimeAssert(DateTime actual) {
+    super(DateTimeAssert.class, actual);
+}
+```
+in 2.0 :
+
+```java
+public DateTimeAssert(DateTime actual) {
+    super(actual, DateTimeAssert.class);
+}
+```
+
+### _fail()_ method removed
 
 We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of no arg fail() method.  
 
