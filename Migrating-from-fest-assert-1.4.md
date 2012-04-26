@@ -15,7 +15,7 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 * _satisfies()_ method has been replaced by _is()_ or _has()_ - pick the one you prefer
 * when writing your own assertion, inherit from _AbstractAssert_ and invert super constructor parameters 
 * _delta()_ in 1.4 becomes _offset()_ in 2.0 (`Offset` class)
-* _fail()_ method has been removed (use _failBecauseExceptionWasNotThrown(exception class)_ instead.
+* _fail()_ method has been removed - use _failBecauseExceptionWasNotThrown(exception class)_ instead.
 
 ## Migration detailed steps
 
