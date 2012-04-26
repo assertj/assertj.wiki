@@ -1,20 +1,5 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
 
-Fest provides assertions for the following data types:
-
-* Object
-* String
-* Date
-* Primitives (boolean, int, char, etc.)
-* BigDecimal
-* Collection and Iterable
-* Arrays of Object
-* Arrays of primitives
-* Map
-* Throwable
-* File and InputStream
-* BufferedImage
-
 FEST's assertions are incredibly easy to write: just type **assertThat** followed the actual value and a dot, and any Java IDE will show you all the assertions available for the type of the given object to verify. No more confusion about the order of the "expected" and "actual" values.  
 Our assertions are very readable as well: they read very close to plain English, making it easier for non-technical people to read test code.
 
@@ -53,3 +38,19 @@ assertThat(ringBearers).hasSize(4)
                        .excludes(entry(Ring.oneRing, aragorn));
 
 ```
+
+Fest provides assertions for the following data types:
+
+* Object
+* String
+* Date
+* Primitives (boolean, int, char, etc.)
+* BigDecimal
+* Collection and Iterable
+* Arrays of Object
+* Arrays of primitives
+* Map
+* Throwable
+* File and InputStream
+* BufferedImage
+
