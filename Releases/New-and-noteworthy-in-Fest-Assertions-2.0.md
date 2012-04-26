@@ -1,6 +1,10 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
 
-### Features available in Fest Assertions 2.0M1
+### New in Fest Assertions 2.0M2
+
+* github#9 : Allow custom assertions to have access to their description using descriptionText()
+
+### New in Fest Assertions 2.0M1
 
 * `Date` assertions : 28 assertions !
 * Using a custom comparator instead of `equals()` to compare objects in assertions
