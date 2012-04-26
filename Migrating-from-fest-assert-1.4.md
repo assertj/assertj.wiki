@@ -42,11 +42,16 @@ public DateTimeAssert(DateTime actual) {
 
 ### _fail()_ method removed
 
-We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of no arg fail() method.  
+We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of no arg `fail()` method.  
 
-Since fail is mainly used when expecting an exception, we have added failBecauseExceptionWasNotThrown(Exception class).
+Since `fail()` was mainly used when expecting an exception, you can replace it by `failBecauseExceptionWasNotThrown(Exception class)`.
 
-When executed, failBecauseExceptionWasNotThrown(FileNotFoundException.class) will trigger an AssertionError with message "Expected FileNotFoundException to be thrown"
+Executing :
+
+```java
+failBecauseExceptionWasNotThrown(FileNotFoundException.class)
+```
+will throw an `AssertionError` with message "Expected FileNotFoundException to be thrown"
 
 ### Migrating _**onProperty**_ usage to _**extractProperty**_ followed by _**from**_
 
