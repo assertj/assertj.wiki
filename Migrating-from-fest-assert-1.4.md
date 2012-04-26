@@ -11,19 +11,19 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 
 ### Minor changes
 
-* _description()_ in 1.4 becomes _descriptionText()_
-* _satisfies()_ method has been replaced by _is()_ or _has()_ - pick the one you prefer
-* when writing your own assertion, inherit from _AbstractAssert_ and invert super constructor parameters 
-* _delta()_ in 1.4 becomes _offset()_ in 2.0 (`Offset` class)
-* _fail()_ method has been removed - use _failBecauseExceptionWasNotThrown(exception class)_ instead.
+* `description()` in 1.4 becomes `descriptionText()` in 2.0
+* `satisfies()` method has been replaced by `is()` or `has()` - pick the more readable
+* when writing your own assertion, inherit from `AbstractAssert` and invert super constructor parameters 
+* `Delta.delta()` in 1.4 becomes `offset()` in 2.0 (`Offset` class)
+* `fail()` method has been removed - prefer `failBecauseExceptionWasNotThrown(exception class)`.
 
 ## Migration detailed steps
 
 ### Migrating your own assertions
 
-It is simple, instead of inheriting from **GenericAssert** you must inherit from **AbstractAssert**.
+It is simple, instead of inheriting from `GenericAssert` you must inherit from `AbstractAssert`.
 
-The parameters order in constructor is inverted :
+The parameters order in constructor is inverted, for example :
 
 in 1.4 :
 
