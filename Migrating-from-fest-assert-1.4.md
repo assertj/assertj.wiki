@@ -12,11 +12,11 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 ### Minor changes
 
 * `IteratorAssert` has been replaced by `IterableAssert`
-* `description()` in 1.4 becomes `descriptionText()` in 2.0
 * `satisfies()` method has been replaced by `is()` or `has()` - pick the more readable
-* when writing your own assertion inherit from `AbstractAssert` (more details below)
 * `Delta.delta()` in 1.4 becomes `offset()` in 2.0 (`Offset` class)
 * `fail()` method has been removed - prefer `failBecauseExceptionWasNotThrown(exception class)`.
+* make your own assertion inheriting from `AbstractAssert` (more details below)
+* `description()` in 1.4 becomes `descriptionText()` in 2.0
 
 ## Migration detailed steps
 
