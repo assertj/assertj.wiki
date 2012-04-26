@@ -2,7 +2,7 @@
 
 ### New in Fest Assertions 2.0M2
 
-* github#9 : Allow custom assertions to have access to their description using descriptionText()
+* #9 : Allow custom assertions to have access to their description using descriptionText()
 
 ### New in Fest Assertions 2.0M1
 
