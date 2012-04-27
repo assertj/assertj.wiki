@@ -8,6 +8,7 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 
 * the package change, API is now in `org.fest.assertions.api`
 * _onProperty_ feature is now _extractProperty_ followed by _from_
+* overridingErrorMessage has been removed
 
 ### Minor changes
 
