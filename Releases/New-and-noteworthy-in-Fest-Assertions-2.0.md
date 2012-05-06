@@ -6,7 +6,7 @@
 * Lenient Equals (allows specifying on which properties equality should be performed)
 * Increase API flexibility : ComparableAssert and AbstractAssert
 * Lenient equals assertion
-* Array and Collection new assertion : hasSameSizeAs
+* Array and Iterable new assertion : hasSameSizeAs
 
 ### New in Fest Assertions 2.0M2
 
