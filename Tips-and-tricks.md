@@ -48,6 +48,12 @@ TO BE COMPLETED ...
 
 ### <a name="filters"/>Filtering a group of objects before making assertions
 
+Filtering can be done on arrays or iterables, filters criteria are expressed by :
+* a Condition 
+* some operation on property of array/iterable elements
+
+Let's see both options on some examples.
+
 ```java
 // with(property).equalsTo(someValue) works by instrospection on specified property
 assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(HOBBIT).get()).containsOnly(sam, frodo, pippin, merry);
