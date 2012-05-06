@@ -6,7 +6,7 @@
 * Lenient Equals (allows specifying on which properties equality should be performed)
 * Array and Iterable new assertion : _hasSameSizeAs_
 * Increase API flexibility : ComparableAssert and AbstractAssert
-* Assert.isIn() and isNotIn() should take Iterable<?> instead of Collection<?>
+* isIn() and isNotIn() assertions should take Iterable<?> instead of Collection<?>
 
 ### New in Fest Assertions 2.0M2
 
