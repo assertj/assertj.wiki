@@ -52,7 +52,9 @@ Filtering can be done on arrays or iterables, filters criteria are expressed by 
 * a Condition 
 * some operation on property of array/iterable elements
 
-Let's see both options on some examples.
+Let's see both options on some examples taken from [FilterExamples](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/FilterExamples.java) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
+
+** Filtering on extracted properties values **
 
 ```java
 // with(property).equalsTo(someValue) works by instrospection on specified property
@@ -73,7 +75,9 @@ assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(MAN).and("name").no
 }
 ```
 
-Filtering with Condition comes with two methods : ```being(Condition)``` and ```having(Condition)```, they do the same verification, just pick the one that makes your code the more readable !
+** Filtering with Condition **
+
+Two methods are available : ```being(Condition)``` and ```having(Condition)```, they do the same job - just pick the one that makes your code the more readable !
 
 ```java
 // having(condition) example
