@@ -58,20 +58,28 @@ Let's see both options on some examples taken from [FilterExamples](https://gith
 
 ```java
 // with(property).equalsTo(someValue) works by instrospection on specified property
-assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(HOBBIT).get()).containsOnly(sam, frodo, pippin, merry);
+assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(HOBBIT).get())
+          .containsOnly(sam, frodo, pippin, merry);
 // same thing - shorter way
-assertThat(filter(fellowshipOfTheRing).with("race", HOBBIT).get()).containsOnly(sam, frodo, pippin, merry);
+assertThat(filter(fellowshipOfTheRing).with("race", HOBBIT).get())
+          .containsOnly(sam, frodo, pippin, merry);
 
 // nested property are supported
-assertThat(filter(fellowshipOfTheRing).with("race.name").equalsTo("Man").get()).containsOnly(aragorn, boromir);
+assertThat(filter(fellowshipOfTheRing).with("race.name").equalsTo("Man").get())
+          .containsOnly(aragorn, boromir);
 
 // you can apply different comparison
-assertThat(filter(fellowshipOfTheRing).with("race").notIn(HOBBIT, MAN).get()).containsOnly(gandalf, gimli, legolas);
-assertThat(filter(fellowshipOfTheRing).with("race").in(MAIA, MAN).get()).containsOnly(gandalf, boromir, aragorn);
-assertThat(filter(fellowshipOfTheRing).with("race").notEqualsTo(HOBBIT).get()).contains(gandalf, boromir, aragorn, gimli,
-                                                                                        legolas);
+assertThat(filter(fellowshipOfTheRing).with("race").notIn(HOBBIT, MAN).get())
+          .containsOnly(gandalf, gimli, legolas);
+assertThat(filter(fellowshipOfTheRing).with("race").in(MAIA, MAN).get())
+          .containsOnly(gandalf, boromir, aragorn);
+assertThat(filter(fellowshipOfTheRing).with("race").notEqualsTo(HOBBIT).get())
+          .contains(gandalf, boromir, gimli,aragorn, legolas);
+
 // you can chain multiple filter criteria 
-assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(MAN).and("name").notEqualsTo("Boromir").get()).contains(aragorn);
+assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(MAN)
+                                      .and("name").notEqualsTo("Boromir").get())
+                                      .contains(aragorn);
 }
 ```
 
