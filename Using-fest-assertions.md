@@ -46,7 +46,7 @@ Fest provides assertions for the following data types:
 * Date
 * Primitives (boolean, int, char, etc.)
 * BigDecimal
-* Collection and Iterable
+* Iterable
 * Arrays of Object
 * Arrays of primitives
 * Map
