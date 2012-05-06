@@ -5,8 +5,9 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 ## Tips 
 
-* [Assertions on extracted properties of a collection/array](#extracted-properties-assertion)
+* [Assertions on extracted properties of an iterable/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
+* [filtering a group of objects before making assertions](#filters)
 
 ### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of a collection/array
 
@@ -25,7 +26,7 @@ for (TolkienCharacter tolkienCharacter : fellowshipOfTheRing) {
 }
 // ... and finally assert something
 assertThat(ids).contains(1L, 2L, 3L);
-````
+```
 
 It is killing to have to extract ids, so we have made this scenario much easier to write, we take for you to extract the properties, look below :
 
@@ -38,9 +39,47 @@ You can even extract nested properties using the dot notation, for example :
 
 ```java
 assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
-````
+```
 See more examples in test [collection_assertions_on_extracted_property_values_example](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
 
 ### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
 
 TO BE COMPLETED ...
+
+### <a name="filters"/>Filtering a group of objects before making assertions
+
+```java
+// with(property).equalsTo(someValue) works by instrospection on specified property
+assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(HOBBIT).get()).containsOnly(sam, frodo, pippin, merry);
+// same thing - shorter way
+assertThat(filter(fellowshipOfTheRing).with("race", HOBBIT).get()).containsOnly(sam, frodo, pippin, merry);
+
+// nested property are supported
+assertThat(filter(fellowshipOfTheRing).with("race.name").equalsTo("Man").get()).containsOnly(aragorn, boromir);
+
+// you can apply different comparison
+assertThat(filter(fellowshipOfTheRing).with("race").notIn(HOBBIT, MAN).get()).containsOnly(gandalf, gimli, legolas);
+assertThat(filter(fellowshipOfTheRing).with("race").in(MAIA, MAN).get()).containsOnly(gandalf, boromir, aragorn);
+assertThat(filter(fellowshipOfTheRing).with("race").notEqualsTo(HOBBIT).get()).contains(gandalf, boromir, aragorn, gimli,
+                                                                                        legolas);
+// you can chain multiple filter criteria 
+assertThat(filter(fellowshipOfTheRing).with("race").equalsTo(MAN).and("name").notEqualsTo("Boromir").get()).contains(aragorn);
+}
+```
+
+Filtering with Condition comes with two methods : ```being(Condition)``` and ```having(Condition)```, they do the same verification, just pick the one that makes your code the more readable !
+
+```java
+// having(condition) example
+Condition<Player> mvpStats= new Condition<Player>() {
+  @Override
+  public boolean matches(Player player) {
+    return player.getPointsPerGame() > 20 && (player.getAssistsPerGame() >= 8 || player.getReboundsPerGame() >= 8);
+  }
+};
+assertThat(filter(players).having(mvpStats).get()).containsOnly(rose, james);
+
+// being(condition) example : same condition can be applied but is renamed to be more readable
+Condition<Player> potentialMvp= mvpStats;
+assertThat(filter(players).being(potentialMvp).get()).containsOnly(rose, james);
+```
