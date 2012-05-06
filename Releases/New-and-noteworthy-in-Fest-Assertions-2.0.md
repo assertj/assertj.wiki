@@ -2,7 +2,9 @@
 
 ### New in Fest Assertions 2.0M3
 
-* Filter API on collection/array 
+* [Filter API on iterable/array](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks#wiki-filters)
+* Lenient Equals (allows specifying on which properties equality should be performed)
+* Increase API flexibility : ComparableAssert and AbstractAssert
 * Lenient equals assertion
 * Array and Collection new assertion : hasSameSizeAs
 
