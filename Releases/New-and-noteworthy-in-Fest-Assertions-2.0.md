@@ -1,5 +1,7 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
 
+The most up to date source for release notes is [release-notes.txt](https://github.com/alexruiz/fest-assert-2.x/blob/master/release-notes.txt), it contains a summary by version and the issues fixed for the next one.
+
 ### New in Fest Assertions 2.0M3
 
 * [Filter API on iterable/array](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks#wiki-filters)
