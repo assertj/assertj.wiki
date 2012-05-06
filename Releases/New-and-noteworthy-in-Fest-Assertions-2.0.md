@@ -1,5 +1,11 @@
 ([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
 
+### New in Fest Assertions 2.0M3
+
+* Filter API on collection/array 
+* Lenient equals assertion
+* Array and Collection new assertion : hasSameSizeAs
+
 ### New in Fest Assertions 2.0M2
 
 * github#9 : Allow custom assertions to have access to their description using descriptionText()
@@ -25,8 +31,5 @@
 
 ### Features planned in Fest Assertions 2.0 (or later)
 
-* Filter API on collection/array 
 * Assertion generator for custom classes
 * Xml assertions
-* Lenient equals assertion
-* Array and Collection new assertion : hasSameSizeAs
