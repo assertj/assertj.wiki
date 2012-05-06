@@ -4,7 +4,7 @@
 
 * [Filter API on iterable/array](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks#wiki-filters)
 * Lenient Equals (allows specifying on which properties equality should be performed)
-* Array and Iterable new assertion : hasSameSizeAs
+* Array and Iterable new assertion : _hasSameSizeAs_
 * Increase API flexibility : ComparableAssert and AbstractAssert
 * Assert.isIn() and isNotIn() should take Iterable<?> instead of Collection<?>
 
