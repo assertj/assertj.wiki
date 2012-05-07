@@ -9,7 +9,7 @@ Here's some tips we are using to make writing tests easier and more elegant.
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 * [filtering a group of objects before making assertions](#filters)
 
-### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of a collection/array
+### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of an iterable/array
 
 When you are persisting objects, your persistent objects usually have persistent ids.
 You are writing a DAO/repository tests querying the datastore and you only want to check that the returned objects have the expected ids.
@@ -44,7 +44,9 @@ See more examples in test [collection_assertions_on_extracted_property_values_ex
 
 ### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
 
-TO BE COMPLETED ...
+```java
+// TO BE COMPLETED ...
+```
 
 ### <a name="filters"/>Filtering a group of objects before making assertions
 
