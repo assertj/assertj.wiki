@@ -9,6 +9,7 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 * Array and Iterable new assertion : _hasSameSizeAs_
 * Increase API flexibility : ComparableAssert and AbstractAssert
 * isIn() and isNotIn() assertions should take Iterable<?> instead of Collection<?>
+* Improvements of error messages related to group of objects assertions
 
 ### New in Fest Assertions 2.0M2
 
