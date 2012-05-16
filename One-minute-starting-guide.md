@@ -18,7 +18,7 @@ Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://sea
 ### 2 - Add Assertions.assertThat static import
 
 ```java
-import static org.fest.assertions.Assertions.*;
+import org.fest.assertions.api.Assertions.*;
 ```
 
 ### 3 - Type **assertThat** followed by the actual value and a dot ... 
@@ -30,8 +30,7 @@ That's all !
 Here are some examples:
 
 ```java
-import static org.fest.assertions.Assertions.assertThat;
-import static org.fest.assertions.MapAssert.entry;
+import org.fest.assertions.api.Assertions.*;
 
 // common assertions
 assertThat(yoda).isInstanceOf(Jedi.class);
