@@ -21,7 +21,7 @@ Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://sea
 import org.fest.assertions.api.Assertions.*;
 ```
 
-This static import will give you access to asserThat, fail, delta and entry methods (all with clean javadoc).
+This static import will give you access to `asserThat`, `fail`, `delta` and `entry` methods (all with clean javadoc).
 
 ### 3 - Type **assertThat** followed by the actual value and a dot ... 
 
