@@ -15,11 +15,13 @@ For Maven user, Fest artifacts are in Maven central repository
 ```
 Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://search.maven.org/#artifactdetails|org.easytesting|fest-assert-core|2.0M2|jar).
 
-### 2 - Add Assertions.assertThat static import
+### 2 - Add Assertions.* static import
 
 ```java
 import org.fest.assertions.api.Assertions.*;
 ```
+
+This static import will give you access to asserThat, fail, delta and entry methods (all with clean javadoc).
 
 ### 3 - Type **assertThat** followed by the actual value and a dot ... 
 
