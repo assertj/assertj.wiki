@@ -6,7 +6,7 @@ Our assertions are very readable as well: they read very close to plain English,
 Here are some examples:
 
 ```java
-import static org.fest.assertions.Assertions.*;
+import static org.fest.assertions.api.Assertions.*;
 
 // common assertions
 assertThat(yoda).isInstanceOf(Jedi.class);
