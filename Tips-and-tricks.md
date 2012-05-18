@@ -113,7 +113,7 @@ Two methods are available : ```being(Condition)``` and ```having(Condition)```, 
 Condition<Player> mvpStats= new Condition<Player>() {
   @Override
   public boolean matches(Player player) {
-    return player.getPointsPerGame() > 20 && (player.getAssistsPerGame() >= 8 || player.getReboundsPerGame() >= 8);
+    return player.pointsPerGame() > 20 && (player.assistsPerGame() >= 8 || player.reboundsPerGame() >= 8);
   }
 };
 assertThat(filter(players).having(mvpStats).get()).containsOnly(rose, james);
