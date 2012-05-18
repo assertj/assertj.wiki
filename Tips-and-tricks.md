@@ -11,13 +11,13 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 ### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of an iterable/array
 
-When you are persisting objects, your persistent objects usually have persistent ids.
-You are writing a DAO/repository tests querying the datastore and you only want to check that the returned objects have the expected ids.
+When you are persisting objects, your persistent objects usually have ids.
+When writing a DAO/repository tests querying datastore, you only want to check that the returned objects have the expected ids.
 
-Without you would write something like 
+You would write something like :
 
 ```java
-List<TolkienCharacter> fellowshipOfTheRing = tolkienDao.findHeroes();
+List<TolkienCharacter> fellowshipOfTheRing = tolkienDao.findHeroes();  // frodo, sam, aragorn ... 
 
 // extract the ids ...
 List<Long> ids = new ArrayList<Long>();
@@ -28,12 +28,13 @@ for (TolkienCharacter tolkienCharacter : fellowshipOfTheRing) {
 assertThat(ids).contains(1L, 2L, 3L);
 ```
 
-It is killing to have to extract ids, so we have made this scenario much easier to write, we take for you to extract the properties, look below :
+It is too much work to have to extract ids, so we have made this scenario much easier by taking care for you of extracting the properties, see below :
 
 ```java
-List<TolkienCharacter> fellowshipOfTheRing = tolkienDao.findHeroes();
-// no more manual ids extraction 
-assertThat(extractProperty("id").from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
+// no more manual ids extraction !
+assertThat(extractProperty("id", Long.class).from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
+// to be more type safe, you can define the property type with extractProperty second parameter
+assertThat(extractProperty("id", Long.class).from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
 ```
 You can even extract nested properties using the dot notation, for example :
 
@@ -44,8 +45,25 @@ See more examples in test [collection_assertions_on_extracted_property_values_ex
 
 ### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
 
+Sometime you want to compare objects with another strategy than `equals` methods, this is now possible in Fest thanks to two methods :
+* `usingComparator(Comparator)` : concerns object under assertion
+* `usingElementComparator(Comparator)` : concerns elements of iterable/array under assertion
+
+**usingComparator(Comparator)** example :
+
 ```java
-// TO BE COMPLETED ...
+// frodo and sam are instances of Character with Hobbit race (obviously :).
+// raceComparator implements Comparator&lt;Character&gt; 
+assertThat(frodo).usingComparator(raceComparator).isEqualTo(sam); 
+```
+**usingElementComparator(Comparator)** example :
+
+```java
+// standard comparison : the fellowshipOfTheRing includes Gandalf but not Sauron (believe me) ...
+assertThat(fellowshipOfTheRing).contains(gandalf)
+                               .doesNotContain(sauron);
+// ... but if we compare only races, Sauron is in fellowshipOfTheRing since he's a Maia like Gandalf.
+assertThat(fellowshipOfTheRing).usingElementComparator(raceComparator).contains(sauron);
 ```
 
 ### <a name="filters"/>Filtering a group of objects before making assertions
