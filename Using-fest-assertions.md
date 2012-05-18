@@ -54,3 +54,4 @@ Fest provides assertions for the following data types:
 * File and InputStream
 * BufferedImage
 
+See our [Tips and tricks page](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks) for best practices !
