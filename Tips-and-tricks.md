@@ -45,7 +45,7 @@ See more examples in test [collection_assertions_on_extracted_property_values_ex
 
 ### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
 
-Sometime you want to compare objects with another strategy than `equals` methods, this is now possible in Fest thanks to two methods :
+Sometime you want to compare objects with another strategy than `equals` method, this is possible in Fest thanks to two methods :
 * `usingComparator(Comparator)` : concerns object under assertion
 * `usingElementComparator(Comparator)` : concerns elements of iterable/array under assertion
 
