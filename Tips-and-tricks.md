@@ -5,9 +5,14 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 ## Tips 
 
+* [Exception assertion best practices](#exception-assertion)
 * [Assertions on extracted properties of an iterable/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 * [filtering a group of objects before making assertions](#filters)
+
+### <a name="exception-assertion"/>Exception assertion best practices
+
+TODO ... 
 
 ### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of an iterable/array
 
