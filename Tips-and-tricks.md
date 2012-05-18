@@ -60,8 +60,7 @@ assertThat(frodo).usingComparator(raceComparator).isEqualTo(sam);
 
 ```java
 // standard comparison : the fellowshipOfTheRing includes Gandalf but not Sauron (believe me) ...
-assertThat(fellowshipOfTheRing).contains(gandalf)
-                               .doesNotContain(sauron);
+assertThat(fellowshipOfTheRing).contains(gandalf).doesNotContain(sauron);
 // ... but if we compare only races, Sauron is in fellowshipOfTheRing since he's a Maia like Gandalf.
 assertThat(fellowshipOfTheRing).usingElementComparator(raceComparator).contains(sauron);
 ```
