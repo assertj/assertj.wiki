@@ -52,8 +52,9 @@ Sometime you want to compare objects with another strategy than `equals` methods
 **usingComparator(Comparator)** example :
 
 ```java
-// frodo and sam are instances of Character with Hobbit race (obviously :).
-// raceComparator implements Comparator&lt;Character&gt; 
+// frodo and sam are instances of Character with Hobbit race (obviously :), they are not equal ... 
+assertThat(frodo).isNotEqualTo(sam); 
+// ... but if we compare race only, they are (raceComparator implements Comparator<Character>) 
 assertThat(frodo).usingComparator(raceComparator).isEqualTo(sam); 
 ```
 **usingElementComparator(Comparator)** example :
@@ -62,7 +63,7 @@ assertThat(frodo).usingComparator(raceComparator).isEqualTo(sam);
 // standard comparison : the fellowshipOfTheRing includes Gandalf but not Sauron (believe me) ...
 assertThat(fellowshipOfTheRing).contains(gandalf).doesNotContain(sauron);
 
-// ... but if we compare by race, Sauron is in fellowshipOfTheRing since he's a Maia like Gandalf
+// ... but if we compare race only, Sauron is in fellowshipOfTheRing (he's a Maia like Gandalf)
 assertThat(fellowshipOfTheRing).usingElementComparator(raceComparator).contains(sauron);
 ```
 
