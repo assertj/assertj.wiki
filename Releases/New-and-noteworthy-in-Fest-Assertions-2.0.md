@@ -2,7 +2,7 @@
 
 The most up to date source for release notes is [release-notes.txt](https://github.com/alexruiz/fest-assert-2.x/blob/master/release-notes.txt), it contains a summary by version and the issues fixed for the next one.
 
-### New in Fest Assertions 2.0M3
+### New in Fest Assertions 2.0M4
 
 * Improve type safety
 * Refactor custom comparators : introducing custom Comparator specific to group elements
