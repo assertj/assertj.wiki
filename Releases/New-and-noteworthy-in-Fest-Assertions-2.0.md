@@ -4,6 +4,13 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 
 ### New in Fest Assertions 2.0M3
 
+* Improve type safety
+* Refactor custom comparators : introducing custom Comparator specific to group elements
+* github#20 : new group assertions : containsAll(Iterable)
+* github#16 : new BigDecimalAssert assertions : isEqualTo(String) and isEqualByComparingTo(String)
+
+### New in Fest Assertions 2.0M3
+
 * [Filter API on iterable/array](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks#wiki-filters)
 * Lenient Equals (allows specifying on which properties equality should be performed)
 * Array and Iterable new assertion : _hasSameSizeAs_
