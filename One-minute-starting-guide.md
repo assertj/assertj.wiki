@@ -18,7 +18,7 @@ Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://sea
 ### 2 - Add Assertions.* static import
 
 ```java
-import org.fest.assertions.api.Assertions.*;
+import static org.fest.assertions.api.Assertions.*;
 ```
 
 This static import will give you access to `asserThat`, `fail`, `delta` and `entry` methods (all with clean javadoc).
@@ -32,7 +32,7 @@ That's all !
 Here are some examples:
 
 ```java
-import org.fest.assertions.api.Assertions.*;
+import static org.fest.assertions.api.Assertions.*;
 
 // common assertions
 assertThat(yoda).isInstanceOf(Jedi.class);
