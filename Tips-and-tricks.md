@@ -20,7 +20,7 @@ The goal here is to assert that an exception has been thrown and that exception 
 
 `fail` method can statically imported from Assertions class
 
-Example :
+Example taken from [FailUsageExamples](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/FailUsageExamples.java) in [fest-example](https://github.com/joel-costigliola/fest-examples) project :
 
 ```java
 import static org.fest.assertions.api.Assertions.assertThat;
