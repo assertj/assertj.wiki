@@ -11,7 +11,7 @@ Here's some tips we are using to make writing tests easier and more elegant.
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 * [filtering a group of objects before making assertions](#filters)
 
-### <a name="ide-automatic-static-import"/>How to configure your IDE directly get `asserThat` in code completion ?
+### <a name="ide-automatic-static-import"/>How to configure your IDE to directly get `asserThat` with code completion ?
 
 The idea is to start typing _asser_ and let code completion suggest you _asserThat_ from Fest (and not the one from Hamcrest !).
 
