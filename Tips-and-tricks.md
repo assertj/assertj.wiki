@@ -90,6 +90,8 @@ assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hob
 ```
 See more examples in test [collection_assertions_on_extracted_property_values_example](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
 
+***
+
 ### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
 
 Sometime you want to compare objects with another strategy than `equals` method, this is possible in Fest thanks to two methods :
@@ -113,6 +115,8 @@ assertThat(fellowshipOfTheRing).contains(gandalf).doesNotContain(sauron);
 // ... but if we compare race only, Sauron is in fellowshipOfTheRing (he's a Maia like Gandalf)
 assertThat(fellowshipOfTheRing).usingElementComparator(raceComparator).contains(sauron);
 ```
+
+***
 
 ### <a name="filters"/>Filtering a group of objects before making assertions
 
