@@ -18,7 +18,7 @@ The goal here is to assert that an exception has been thrown and that exception 
 1. Call a `fail` method immediately after the code that should throw an exception, so that if exception is not thrown, the test will fail.
 1. Make assertions on the caught exception
 
-`fail` method can statically imported from Assertions class
+Note that `fail` method can statically imported from Assertions class
 
 Example taken from [FailUsageExamples](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/FailUsageExamples.java) in [fest-example](https://github.com/joel-costigliola/fest-examples) project :
 
@@ -53,6 +53,8 @@ try {
   assertThat(e).hasMessage("Index: 9, Size: 9");
 }
 ```
+
+***
 
 ### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of an iterable/array
 
