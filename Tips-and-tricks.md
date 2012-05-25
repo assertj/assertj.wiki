@@ -5,14 +5,54 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 ## Tips 
 
-* [Exception assertion best practices](#exception-assertion)
+* [Exception assertions best practices](#exception-assertion)
 * [Assertions on extracted properties of an iterable/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 * [filtering a group of objects before making assertions](#filters)
 
-### <a name="exception-assertion"/>Exception assertion best practices
+### <a name="exception-assertion"/>Exception assertions best practices
 
-TODO ... 
+The goal here is to assert that an exception has been thrown and that exception is the one expected.
+
+1. Put the code to should throw in a try-catch.
+1. Call a `fail` method immediately after the code that should throw an exception, so that if exception is not thrown, the test will fail.
+1. Make assertions on the caught exception
+
+`fail` method can statically imported from Assertions class
+
+Example :
+
+```java
+import static org.fest.assertions.api.Assertions.assertThat;
+import static org.fest.assertions.api.Assertions.fail;
+import static org.fest.assertions.api.Assertions.failBecauseExceptionWasNotThrown;
+
+...
+
+assertThat(fellowshipOfTheRing).hasSize(9);
+
+// here's the typical pattern to use Fail :
+try {
+  fellowshipOfTheRing.get(9); // argggl !
+  // we should not arrive here => use fail to expresses that
+  // if IndexOutOfBoundsException was not thrown, test would fail the specified message 
+  fail("IndexOutOfBoundsException expected because fellowshipOfTheRing has only 9 elements");
+} catch (IndexOutOfBoundsException e) {
+  assertThat(e).hasMessage("Index: 9, Size: 9");
+}
+
+// Warning : don't catch Throwable in catch clause as it would also catch AssertionError thrown by fail method
+
+// another way to do the same thing 
+try {
+  fellowshipOfTheRing.get(9); // argggl !
+  // if IndexOutOfBoundsException was not thrown, test would fail with message : 
+  // "Expected IndexOutOfBoundsException to be thrown"
+  failBecauseExceptionWasNotThrown(IndexOutOfBoundsException.class);
+} catch (IndexOutOfBoundsException e) {
+  assertThat(e).hasMessage("Index: 9, Size: 9");
+}
+```
 
 ### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of an iterable/array
 
