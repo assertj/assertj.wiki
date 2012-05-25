@@ -20,8 +20,19 @@ Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://sea
 ```java
 import static org.fest.assertions.api.Assertions.*;
 ```
+or the complete list
+```java
 
-This static import will give you access to `asserThat`, `fail`, `delta` and `entry` methods (all with clean javadoc).
+import static org.fest.assertions.api.Assertions.assertThat; // main one
+import static org.fest.assertions.api.Assertions.atIndex; // for List assertion
+import static org.fest.assertions.api.Assertions.entry;  // for Map assertion
+import static org.fest.assertions.api.Assertions.extractProperty; // for Iterable/Array assertion
+import static org.fest.assertions.api.Assertions.fail; // use when making exception tests
+import static org.fest.assertions.api.Assertions.failBecauseExceptionWasNotThrown; // idem
+import static org.fest.assertions.api.Assertions.filter; // for Iterable/Array assertion
+import static org.fest.assertions.api.Assertions.offset; // for floating number assertion
+import static org.fest.assertions.api.Assertions.anyOf; // use with Condition
+```
 
 ### 3 - Type **assertThat** followed by the actual value and a dot ... 
 
