@@ -67,8 +67,10 @@ assertThat(ringBearers).hasSize(4)
                        .excludes(entry(Ring.oneRing, aragorn));
 ```
 
-### 4 - Want to see more examples ?
+### 4 - Want to see more ?
 
-Have a direct look at [fest-examples project sources](https://github.com/joel-costigliola/fest-examples/tree/master/src/main/java/org/fest/assertions/examples), it covers what is possible with Fest Assertions.  
+See our [Tips and tricks page](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks) for best practices !
+
+Have a look at [fest-examples project sources](https://github.com/joel-costigliola/fest-examples/tree/master/src/main/java/org/fest/assertions/examples), it covers what is possible with Fest Assertions.  
 Or even better fork it and run it as JUnit tests !
 Repo is here : [fest-examples](https://github.com/joel-costigliola/fest-examples/)
