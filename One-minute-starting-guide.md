@@ -34,7 +34,7 @@ import static org.fest.assertions.api.Assertions.offset; // for floating number 
 import static org.fest.assertions.api.Assertions.anyOf; // use with Condition
 ```
 
-You can even configure your IDE, so that when you type _asse_ and trigger code completion, it will suggest _assertThat_, see [this tip]. (https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks#wiki-ide-automatic-static-import).
+You can even configure your IDE, so that when you type _asse_ and trigger code completion, it will suggest _assertThat_, see [this tip](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks#wiki-ide-automatic-static-import).
 
 ### 3 - Type **assertThat** followed by the actual value and a dot ... 
 
