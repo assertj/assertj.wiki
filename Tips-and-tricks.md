@@ -15,9 +15,9 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 The idea is to start typing _asser_ and let code completion suggest you _asserThat_ from Fest (and not the one from Hamcrest !).
 
-In Eclipse, go to : preferences > Java > Editor > Content assist > Favorites > New Type  
-Enter : org.fest.assertions.api.Assertions  
-You should see : org.fest.assertions.api.Assertions.* in a the list.
+1. In Eclipse, go to : preferences > Java > Editor > Content assist > Favorites > New Type  
+1. Enter : org.fest.assertions.api.Assertions  
+1. You should see : org.fest.assertions.api.Assertions.* in a the list.
 
 For Idea, I don't know, but I'm sure it's possible ;-)
 
