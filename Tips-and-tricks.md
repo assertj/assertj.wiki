@@ -5,10 +5,23 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 ## Tips 
 
+* [IDE configuration to directly get `asserThat` in code completion](#ide-automatic-static-import)
 * [Exception assertions best practices](#exception-assertion)
 * [Assertions on extracted properties of an iterable/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 * [filtering a group of objects before making assertions](#filters)
+
+### <a name="ide-automatic-static-import"/>How to configure your IDE directly get `asserThat` in code completion ?
+
+The idea is to start typing _asser_ and let code completion suggest you _asserThat_ from Fest (and not the one from Hamcrest !).
+
+In Eclipse, go to : preferences > Java > Editor > Content assist > Favorites > New Type
+Enter : org.fest.assertions.api.Assertions
+You should see : org.fest.assertions.api.Assertions.* in a the list.
+
+For Idea, I don't know, but I'm sure it's possible ;-)
+
+***
 
 ### <a name="exception-assertion"/>Exception assertions best practices
 
