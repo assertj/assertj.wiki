@@ -11,7 +11,7 @@ The order of find/replace is important, so that you can benefit of the most rele
 `assertThat(myList.size()).isEqualTo(0)`
 
 **Converting `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()`**
-
+Find/replace Regexp : 
 ```
 assertEquals(0,(.*).size()); -> assertThat(\1).isEmpty();
 ```
@@ -19,43 +19,45 @@ assertEquals(0,(.*).size()); -> assertThat(\1).isEmpty();
 It's important to run this one before the assertEquals -> isEqualTo, to avoid ending with :  `assertThat(myList.size()).isEqualTo(0)`
 
 **Converting `assertEquals(expectedSize, myList.size())` to `assertThat(myList).hasSize(expectedSize)`**
-
+Find/replace Regexp : 
 ```
 assertEquals((.*),(*.).size()); -> assertThat(\2).hasSize(\1);
 ```
 It's important to run this one before the assertEquals -> isEqualTo, to avoid ending with : `assertThat(myList.size()).isEqualTo(expectedSize)`
 
-Converting `assertEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isEqualTo(value)`
-
+**Converting `assertEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isEqualTo(value)`**
+Find/replace Regexp : 
 ```
 assertEquals((.),(.)); -> assertThat(\2).isEqualTo(\1);`
 ```
 
 **Converting `assertNotEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isNotEqualTo(value)`**
-
+Find/replace Regexp : 
 ```
 assertNotEquals((.),(.)); -> assertThat(\2).isNotEqualTo(\1);
 ```
 
 **Converting `assertNull(objectUnderTest)` to `assertThat(objectUnderTest).isNull()`**
+Find/replace Regexp : 
 ```
 assertNull((.*)); -> assertThat(\1).isNull();
 ```
 
 **Converting `assertNotNull(objectUnderTest)` to `assertThat(objectUnderTest).isNotNull()`**
+Find/replace Regexp : 
 ```
 assertNotNull((.*)); -> assertThat(\1).isNotNull();
 ```
 
 **Converting `assertTrue(logicalCondition)` to `assertThat(logicalCondition).isTrue()`**
 
-Regexp : 
-
+Find/replace Regexp : 
 ```
 assertTrue((.*)); -> assertThat(\1).isTrue();
 ```
 
 **Converting `assertFalse(logicalCondition)` to `assertThat(logicalCondition).isFalse()`**
+Find/replace Regexp : 
 ```
 assertFalse((.*)); -> assertThat(\1).isFalse();
 ```
