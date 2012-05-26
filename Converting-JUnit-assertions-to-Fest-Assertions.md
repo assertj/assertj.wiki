@@ -19,7 +19,7 @@ assertEquals(0,(.*).size()); -> assertThat(\1).isEmpty();
 ```
 
 It's important to run this one before the assertEquals -> isEqualTo, to avoid ending with :  `assertThat(myList.size()).isEqualTo(0)`
-
+  
 ***
 
 **Converting `assertEquals(expectedSize, myList.size())` to `assertThat(myList).hasSize(expectedSize)`**  
@@ -28,7 +28,7 @@ Find/replace Regexp :
 assertEquals((.*),(*.).size()); -> assertThat(\2).hasSize(\1);
 ```
 It's important to run this one before the assertEquals -> isEqualTo, to avoid ending with : `assertThat(myList.size()).isEqualTo(expectedSize)`
-
+  
 ***
 
 **Converting `assertEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isEqualTo(value)`**  
