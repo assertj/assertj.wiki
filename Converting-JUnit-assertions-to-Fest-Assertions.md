@@ -12,7 +12,7 @@ The order of find/replace is important, so that you can benefit of the most rele
 
 ***
 
-**Converting `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()`**
+**Converting `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()`**  
 Find/replace Regexp : 
 ```
 assertEquals(0,(.*).size()); -> assertThat(\1).isEmpty();
@@ -22,7 +22,7 @@ It's important to run this one before the assertEquals -> isEqualTo, to avoid en
 
 ***
 
-**Converting `assertEquals(expectedSize, myList.size())` to `assertThat(myList).hasSize(expectedSize)`**
+**Converting `assertEquals(expectedSize, myList.size())` to `assertThat(myList).hasSize(expectedSize)`**  
 Find/replace Regexp : 
 ```
 assertEquals((.*),(*.).size()); -> assertThat(\2).hasSize(\1);
@@ -31,7 +31,7 @@ It's important to run this one before the assertEquals -> isEqualTo, to avoid en
 
 ***
 
-**Converting `assertEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isEqualTo(value)`**
+**Converting `assertEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isEqualTo(value)`**  
 Find/replace Regexp : 
 ```
 assertEquals((.),(.)); -> assertThat(\2).isEqualTo(\1);`
@@ -39,7 +39,7 @@ assertEquals((.),(.)); -> assertThat(\2).isEqualTo(\1);`
 
 ***
 
-**Converting `assertNotEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isNotEqualTo(value)`**
+**Converting `assertNotEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isNotEqualTo(value)`**  
 Find/replace Regexp : 
 ```
 assertNotEquals((.),(.)); -> assertThat(\2).isNotEqualTo(\1);
@@ -47,7 +47,7 @@ assertNotEquals((.),(.)); -> assertThat(\2).isNotEqualTo(\1);
 
 ***
 
-**Converting `assertNull(objectUnderTest)` to `assertThat(objectUnderTest).isNull()`**
+**Converting `assertNull(objectUnderTest)` to `assertThat(objectUnderTest).isNull()`**  
 Find/replace Regexp : 
 ```
 assertNull((.*)); -> assertThat(\1).isNull();
@@ -55,7 +55,7 @@ assertNull((.*)); -> assertThat(\1).isNull();
 
 ***
 
-**Converting `assertNotNull(objectUnderTest)` to `assertThat(objectUnderTest).isNotNull()`**
+**Converting `assertNotNull(objectUnderTest)` to `assertThat(objectUnderTest).isNotNull()`**  
 Find/replace Regexp : 
 ```
 assertNotNull((.*)); -> assertThat(\1).isNotNull();
@@ -63,7 +63,7 @@ assertNotNull((.*)); -> assertThat(\1).isNotNull();
 
 ***
 
-**Converting `assertTrue(logicalCondition)` to `assertThat(logicalCondition).isTrue()`**
+**Converting `assertTrue(logicalCondition)` to `assertThat(logicalCondition).isTrue()`**  
 
 Find/replace Regexp : 
 ```
@@ -72,7 +72,7 @@ assertTrue((.*)); -> assertThat(\1).isTrue();
 
 ***
 
-**Converting `assertFalse(logicalCondition)` to `assertThat(logicalCondition).isFalse()`**
+**Converting `assertFalse(logicalCondition)` to `assertThat(logicalCondition).isFalse()`**  
 Find/replace Regexp : 
 ```
 assertFalse((.*)); -> assertThat(\1).isFalse();
