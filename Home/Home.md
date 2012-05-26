@@ -21,6 +21,8 @@ See [[New and noteworthy in Fest Assertions 2.0 | New-and-noteworthy-in-fest-ass
 
 **Fest install** : you can dezip the archive or use maven, see the [[install guide|installing-fest-assertions]].
 
+We have a guide to convert JUnit assertions to Fest assertions, check [[here|Converting-JUnit-assertions-to-Fest-Assertions].
+
 If you were already using Fest 1.4, have a look at our [[migration guide | Migrating-from-fest-assert-1.4]], it describes the breaking changes, but don't worry it should be easy to migrate.
 
 ## Working with Fest Assertions 2.0
