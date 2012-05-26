@@ -10,7 +10,7 @@ If you are using IntelliJ IDEA, you can use the Structured Search and Replace (S
 The order of find/replace is important, so that you can benefit of the most relevant Fest assertions. For example you should convert `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()` instead of 
 `assertThat(myList.size()).isEqualTo(0)`
 
-### Converting `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()`
+**Converting `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()`**
 
 ```
 assertEquals(0,(.*).size()); -> assertThat(\1).isEmpty();
@@ -18,41 +18,44 @@ assertEquals(0,(.*).size()); -> assertThat(\1).isEmpty();
 
 It's important to run this one before the assertEquals -> isEqualTo, to avoid ending with :  `assertThat(myList.size()).isEqualTo(0)`
 
-### Converting `assertEquals(expectedSize, myList.size())` to `assertThat(myList).hasSize(expectedSize)`
+**Converting `assertEquals(expectedSize, myList.size())` to `assertThat(myList).hasSize(expectedSize)`**
 
 ```
 assertEquals((.*),(*.).size()); -> assertThat(\2).hasSize(\1);
 ```
 It's important to run this one before the assertEquals -> isEqualTo, to avoid ending with : `assertThat(myList.size()).isEqualTo(expectedSize)`
 
-### Converting `assertEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isEqualTo(value)`
+Converting `assertEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isEqualTo(value)`
 
 ```
 assertEquals((.),(.)); -> assertThat(\2).isEqualTo(\1);`
 ```
 
-### Converting `assertNotEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isNotEqualTo(value)`
+**Converting `assertNotEquals(value, valueUnderTest)` to `assertThat(valueUnderTest).isNotEqualTo(value)`**
 
 ```
 assertNotEquals((.),(.)); -> assertThat(\2).isNotEqualTo(\1);
 ```
 
-### Converting `assertNull(objectUnderTest)` to `assertThat(objectUnderTest).isNull()`
+**Converting `assertNull(objectUnderTest)` to `assertThat(objectUnderTest).isNull()`**
 ```
 assertNull((.*)); -> assertThat(\1).isNull();
 ```
 
-### Converting `assertNotNull(objectUnderTest) to assertThat(objectUnderTest).isNotNull()
+**Converting `assertNotNull(objectUnderTest)` to `assertThat(objectUnderTest).isNotNull()`**
 ```
 assertNotNull((.*)); -> assertThat(\1).isNotNull();
 ```
 
-### Converting `assertTrue(logicalCondition) to assertThat(logicalCondition).isTrue()
+**Converting `assertTrue(logicalCondition)` to `assertThat(logicalCondition).isTrue()`**
+
+Regexp : 
+
 ```
 assertTrue((.*)); -> assertThat(\1).isTrue();
 ```
 
-### Converting `assertFalse(logicalCondition) to assertThat(logicalCondition).isFalse()
+**Converting `assertFalse(logicalCondition)` to `assertThat(logicalCondition).isFalse()`**
 ```
 assertFalse((.*)); -> assertThat(\1).isFalse();
 ```
