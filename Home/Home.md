@@ -19,7 +19,7 @@ See [[New and noteworthy in Fest Assertions 2.0 | New-and-noteworthy-in-fest-ass
 
 **Quick start** : just have a look at our [[One minute starting guide | One-minute-starting-guide]] !
 
-**Fest install** : you can dezip the archive or use maven, see the [[install guide|installing-fest-assertions]].
+**Fest install** : you can unzip the archive or use maven, see the [[install guide|installing-fest-assertions]].
 
 **Replace JUnit assertions by Fest assertions** : we have a guide to easily convert JUnit assertions to Fest assertions, check [this page](https://github.com/alexruiz/fest-assert-2.x/wiki/Converting-JUnit-assertions-to-Fest-Assertions).  
 
