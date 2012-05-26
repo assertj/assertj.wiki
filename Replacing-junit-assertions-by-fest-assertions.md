@@ -1,3 +1,0 @@
-Replacing junit assertions by fest assertions
-
-TO COMPLETE ...
