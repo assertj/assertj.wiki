@@ -5,7 +5,7 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 ### New in Fest Assertions 2.0M5
 
 **New features :**
-* #34 : Add generic type to MapAssert (Nicolas Francois)
+* github#34 : Add generic type to MapAssert (Nicolas Francois)
 * github#22 : add base assertion isEqualsToByComparingFields (Nicolas Francois)
 * github#23 : Filters now support null value (Joel Costigliola)
 * FEST-358 : New numbers assertions : isNotPositive / isNotNegative (Nicolas Francois)
