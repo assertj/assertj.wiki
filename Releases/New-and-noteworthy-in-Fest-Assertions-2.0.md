@@ -2,6 +2,22 @@
 
 The most up to date source for release notes is [release-notes.txt](https://github.com/alexruiz/fest-assert-2.x/blob/master/release-notes.txt), it contains a summary by version and the issues fixed for the next one.
 
+### New in Fest Assertions 2.0M5
+
+**New features :**
+* github#34 : Add generic type to MapAssert (Nicolas Francois)
+* github#22 : add base assertion isEqualsToByComparingFields (Nicolas Francois)
+* github#23 : Filters now support null value (Joel Costigliola)
+* FEST-358 : New numbers assertions : isNotPositive / isNotNegative (Nicolas Francois)
+* FEST-476 : Improve error message when comparing numbers with offset (Joel Costigliola)
+
+**Improvement :**
+* Use multiline error message to ease comparing actual and expected (Joel Costigliola)
+* Make assertions more type safe (work in progress) (Mikhail Mazursky)
+
+**Bug :**
+* github#26 : fix Lenient Equals By Ignoring Fields (Nicolas Francois)
+
 ### New in Fest Assertions 2.0M4
 
 * Improve type safety
