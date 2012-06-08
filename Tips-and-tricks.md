@@ -88,7 +88,7 @@ for (TolkienCharacter tolkienCharacter : fellowshipOfTheRing) {
 assertThat(ids).contains(1L, 2L, 3L);
 ```
 
-It is too much work to have to extract ids, so we have made this scenario much easier by taking care for you of extracting the properties, see below :
+It's too much work to have to extract ids, so we have made this scenario much easier by taking care for you of extracting the properties, see below :
 
 ```java
 // no more manual ids extraction !
