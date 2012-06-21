@@ -19,6 +19,7 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 * `fail()` method has been removed - prefer `failBecauseExceptionWasNotThrown(exception class)`.
 * make your own assertion inheriting from `AbstractAssert` (more details below)
 * `description()` in 1.4 becomes `descriptionText()` in 2.0
+* `excludes()` in 1.4 becomes `doesNotContain()` in 2.0
 
 ## Migration detailed steps
 
