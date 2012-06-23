@@ -89,7 +89,7 @@ All `fail` methods are available from `Assertions` or `Fail` class.
 In Fest 1.x, you would write :
 
 ```java
-assertThat(fellowshipOfTheRing).onProperty("name").contains("Boromir", "Gandalf", "Frodo", "Legolas");
+assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", "Legolas");
 ```
 In Fest 2.0, it becomes :
 
@@ -97,7 +97,11 @@ In Fest 2.0, it becomes :
 // static import of assertThat and extractProperty
 import static org.fest.assertions.api.Assertions.*;
 
-assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Boromir", "Gandalf", "Frodo", "Legolas")
+assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas");
+
+// more type safe version
+assertThat(extractProperty("name" , String.class).from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas");
+
 ```
 We think it was more fluent and easier to read.
 
