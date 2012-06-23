@@ -2,10 +2,7 @@
 
 The most up to date source for release notes is [release-notes.txt](https://github.com/alexruiz/fest-assert-2.x/blob/master/release-notes.txt), it contains a summary by version and the issues fixed for the next one.
 
-----
-
-2.0M6 release notes 
--------------------
+## New in Fest Assertions 2.0M6 release notes 
 
 **New features :**
 * github#29 : MapAssert should have containsKey(), containsValue() and counterparts (Nicolas Francois) 
@@ -24,7 +21,8 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 
 ----
 
-### New in Fest Assertions 2.0M5
+## New in Fest Assertions 2.0M5
+
 
 **New features :**
 * github#34 : Add generic type to MapAssert (Nicolas Francois)
@@ -42,7 +40,7 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 
 ----
 
-### New in Fest Assertions 2.0M4
+## New in Fest Assertions 2.0M4
 
 * Improve type safety
 * Refactor custom comparators : introducing custom Comparator specific to group elements
@@ -51,7 +49,7 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 
 ----
 
-### New in Fest Assertions 2.0M3
+## New in Fest Assertions 2.0M3
 
 * [Filter API on iterable/array](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks#wiki-filters)
 * Lenient Equals (allows specifying on which properties equality should be performed)
@@ -62,13 +60,13 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 
 ----
 
-### New in Fest Assertions 2.0M2
+## New in Fest Assertions 2.0M2
 
 * github#9 : Allow custom assertions to have access to their description using descriptionText()
 
 ----
 
-### New in Fest Assertions 2.0M1
+## New in Fest Assertions 2.0M1
 
 * `Date` assertions : 28 assertions !
 * Using a custom comparator instead of `equals()` to compare objects in assertions
