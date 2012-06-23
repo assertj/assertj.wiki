@@ -19,10 +19,7 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 * Fix some error compilation only occuring with oracle jdk 1.7.0_05, error being having two static import with same name. 
 * github#56 : containsOnly does not handle null elements
 
-----
-
 ## New in Fest Assertions 2.0M5
-
 
 **New features :**
 * github#34 : Add generic type to MapAssert (Nicolas Francois)
@@ -38,16 +35,12 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 **Bug :**
 * github#26 : fix Lenient Equals By Ignoring Fields (Nicolas Francois)
 
-----
-
 ## New in Fest Assertions 2.0M4
 
 * Improve type safety
 * Refactor custom comparators : introducing custom Comparator specific to group elements
 * github#20 : new group assertions : containsAll(Iterable)
 * github#16 : new BigDecimalAssert assertions : isEqualTo(String) and isEqualByComparingTo(String)
-
-----
 
 ## New in Fest Assertions 2.0M3
 
@@ -58,13 +51,9 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 * isIn() and isNotIn() assertions should take Iterable<?> instead of Collection<?>
 * Improvements of error messages related to group of objects assertions
 
-----
-
 ## New in Fest Assertions 2.0M2
 
 * github#9 : Allow custom assertions to have access to their description using descriptionText()
-
-----
 
 ## New in Fest Assertions 2.0M1
 
