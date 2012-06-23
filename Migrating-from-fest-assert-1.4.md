@@ -26,6 +26,7 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 * [Migrating your own assertions](#migrating-custom-assertions)
 * [failure(String message)` replaced by `fail(String message)`](#failure-to-fail)
 * [`fail()` method removed](#fail-no-params-removed)
+* [Migrating onProperty usage to extractProperty followed by from](#onProperty-to-extractProperty)
 
 ----
 
@@ -82,7 +83,7 @@ will throw an `AssertionError` with message "Expected FileNotFoundException to b
 
 All fail methods are available form `Assertions` or `Fail` class.
 
-### Migrating _**onProperty**_ usage to _**extractProperty**_ followed by _**from**_
+### <a name="onProperty-to-extractProperty"/> Migrating `onProperty` usage to`extractProperty` followed by `from(Class)`
 
 In Fest 1.x, you write :
 
