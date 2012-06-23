@@ -99,7 +99,7 @@ import static org.fest.assertions.api.Assertions.*;
 
 assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas");
 
-// more type safe version
+// more type safe version by specifying the extracted elements type (String)
 assertThat(extractProperty("name" , String.class).from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas");
 
 ```
