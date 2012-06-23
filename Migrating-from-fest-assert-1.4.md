@@ -23,6 +23,11 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 
 ## Migration detailed steps
 
+* [Migrating your own assertions](#Migrating your own assertions)
+* [failure(String message)` replaced by `fail(String message)`](#failure(String message)` method has been replaced by `fail(String message)`  )
+
+----
+
 ### Migrating your own assertions
 
 It is simple, instead of inheriting from `GenericAssert` you must inherit from `AbstractAssert`.
@@ -43,6 +48,7 @@ public DateTimeAssert(DateTime actual) {
     super(actual, DateTimeAssert.class);
 }
 ```
+----
 
 `failure(String message)` method has been replaced by `fail(String message)`  :
 
