@@ -65,7 +65,6 @@ Fail.fail(String.format("expecting %s value not to be null", objectName));
 
 `description()` in 1.4 becomes `descriptionText()` in 2.0
 
-
 ----
 
 ### <a name="fail-no-params-removed"/> `fail()` method removed
@@ -81,16 +80,18 @@ failBecauseExceptionWasNotThrown(FileNotFoundException.class)
 ```
 will throw an `AssertionError` with message "Expected FileNotFoundException to be thrown"
 
-All fail methods are available form `Assertions` or `Fail` class.
+All `fail` methods are available from `Assertions` or `Fail` class.
+
+----
 
 ### <a name="onProperty-to-extractProperty"/> Migrating `onProperty` usage to`extractProperty` followed by `from(Class)`
 
-In Fest 1.x, you write :
+In Fest 1.x, you would write :
 
 ```java
 assertThat(fellowshipOfTheRing).onProperty("name").contains("Boromir", "Gandalf", "Frodo", "Legolas");
 ```
-In Fest 2.0 it becomes :
+In Fest 2.0, it becomes :
 
 ```java
 // static import of assertThat and extractProperty
@@ -101,6 +102,34 @@ assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Boromir"
 We think it was more fluent and easier to read.
 
 You can use search/replace with the regexp mentioned in [that gist](https://gist.github.com/2393444).  
-(It was impossible to write this regexp in Markdown, no way to escape the characters properly)
+
+Search with regexp: 
+
+```
+assertThat\((.*?)\).onProperty\((.*?)\)
+```
+
+Replace by : 
+
+```
+assertThat(extractProperty(\2).from(\1))
+```
+
+For example, it will change:
+
+```java
+assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", "Legolas"); // Fest 1.4
+```
+
+To :
+
+```java
+assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", 
+"Legolas"); // Fest 2.0
+```
+
+
+
+
 
 
