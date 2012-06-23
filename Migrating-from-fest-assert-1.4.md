@@ -101,7 +101,7 @@ assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Boromir"
 ```
 We think it was more fluent and easier to read.
 
-You can use search/replace with the regexp mentioned in [that gist](https://gist.github.com/2393444).  
+**Easy replace with regexps**
 
 Search with regexp: 
 
@@ -109,23 +109,22 @@ Search with regexp:
 assertThat\((.*?)\).onProperty\((.*?)\)
 ```
 
-Replace by : 
+... and replace by : 
 
 ```
 assertThat(extractProperty(\2).from(\1))
 ```
 
-For example, it will change:
+Example :
 
 ```java
 assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", "Legolas"); // Fest 1.4
 ```
 
-To :
+... will be changed to :
 
 ```java
-assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", 
-"Legolas"); // Fest 2.0
+assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas"); // Fest 2.0
 ```
 
 
