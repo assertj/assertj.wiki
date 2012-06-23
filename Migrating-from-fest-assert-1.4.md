@@ -25,6 +25,7 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 
 * [Migrating your own assertions](#migrating-custom-assertions)
 * [failure(String message)` replaced by `fail(String message)`](#failure-to-fail)
+* [`fail()` method removed](#fail-no-params-removed)
 
 ----
 
@@ -48,6 +49,7 @@ public DateTimeAssert(DateTime actual) {
     super(actual, DateTimeAssert.class);
 }
 ```
+
 ----
 
 ### <a name="failure-to-fail"/> `failure(String message)` method has been replaced by `fail(String message)`  :
@@ -62,7 +64,10 @@ Fail.fail(String.format("expecting %s value not to be null", objectName));
 
 `description()` in 1.4 becomes `descriptionText()` in 2.0
 
-### _fail()_ method removed
+
+----
+
+### <a name="fail-no-params-removed"/> `fail()` method removed
 
 We think that when using fail in a test, one should always set a meaningful failure message, thus the removing of no arg `fail()` method.  
 
