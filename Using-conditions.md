@@ -34,7 +34,7 @@ try {
 } catch (AssertionError e) {
   assertThat(e).hasMessage("expecting:<'Vader'> to be:<jedi>");
 }
-```  
+```
 
 #### has(Condition) usage
 
