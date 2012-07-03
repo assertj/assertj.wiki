@@ -26,7 +26,7 @@ Fest is not compatible with Fest Assert 1.4, most breaking changes are minor one
 * [Migrating your own assertions](#migrating-custom-assertions)
 * [failure(String message)` replaced by `fail(String message)`](#failure-to-fail)
 * [`fail()` method removed](#fail-no-params-removed)
-* [Migrating onProperty usage to extractProperty followed by from](#onProperty-to-extractProperty)
+* [Migrating `onProperty` usage to `extractProperty` followed by from](#onProperty-to-extractProperty)
 
 ----
 
