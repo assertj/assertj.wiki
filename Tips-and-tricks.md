@@ -92,7 +92,7 @@ It is too much work to have to extract ids, so we are taking care of that for yo
 
 ```java
 // no more manual ids extraction !
-assertThat(extractProperty("id", Long.class).from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
+assertThat(extractProperty("id").from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
 // to be more type safe, you can define the property type with extractProperty second parameter
 assertThat(extractProperty("id", Long.class).from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
 ```
