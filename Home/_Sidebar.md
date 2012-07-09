@@ -1,7 +1,6 @@
 ### Getting started 
 
 - [[One minute starting guide | One-minute-starting-guide]]
-- [[Installing Fest Assertions 2.0 | installing-fest-assertions]]
 - [[Converting JUnit assertions to Fest Assertions | Converting-JUnit-assertions-to-fest-assertions]]
 - [[Migrating from Fest assert 1.4 | Migrating-from-Fest-assert-1.4]]
 
