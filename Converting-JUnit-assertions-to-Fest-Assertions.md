@@ -10,6 +10,8 @@ If you are using IntelliJ IDEA, you can use the Structured Search and Replace (S
 The order of find/replace is important, so that you can benefit of the most relevant Fest assertions. For example you should convert `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()` instead of 
 `assertThat(myList.size()).isEqualTo(0)`
 
+Finally, we plan to create an eclipse plugin that will ease/automate the conversion task. 
+
 ***
 
 **Converting `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()`**  
