@@ -19,7 +19,7 @@ See [[New and noteworthy in Fest Assertions 2.0 | New-and-noteworthy-in-fest-ass
 
 ## Getting started
 
-**Quick start** : just have a look at our [[One minute starting guide | One-minute-starting-guide]] !
+**Quick start** : just have a look at our **[[One minute starting guide | One-minute-starting-guide]]** !
 
 **Replace JUnit assertions by Fest assertions** : we have a guide to easily convert JUnit assertions to Fest assertions, check [this page](https://github.com/alexruiz/fest-assert-2.x/wiki/Converting-JUnit-assertions-to-Fest-Assertions) (an eclipse plugin is planned to ease this convertion task).  
 
