@@ -9,7 +9,7 @@ Please, use the [eclipse formatting preferences](https://github.com/alexruiz/fes
 * Send a github pull request, we will try to review it in a short delay.
 * feel free to add an example in [fest-examples](https://github.com/joel-costigliola/fest-examples) to illustrate your work ! thanks in advance
 
-commits message should follow this template : 
+commits message should follow this template (don't omit the space before #): 
 ```
 github #<issue number> - issue short description
 long description (optional)
