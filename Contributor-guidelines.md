@@ -7,6 +7,7 @@ Thanks for your interest, contributing is easy :
 We expect **good unit tests** and **rich javadoc** (most importantly for Fest API that is directly used).  
 Please, use the [eclipse formatting preferences](https://github.com/alexruiz/fest-assert-2.x/blob/master/src/formatters/fest-eclipse-formatter.xml) or [idea formatting preferences](https://github.com/alexruiz/fest-assert-2.x/blob/master/src/formatters/fest-idea-formatter.xml), it will be easier for us to review your work. 
 * Send a github pull request, we will try to review it in a short delay.
+* feel free to add an example in [fest-examples](https://github.com/joel-costigliola/fest-examples) to illustrate your work ! thanks in advance
 
 commits message should follow this template : 
 ```
