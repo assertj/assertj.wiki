@@ -6,7 +6,7 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 
 **New features :**
 * github#43 : New File assertions : hasContent(String content) and hasBinaryContent(byte[] expected) (Olivier Michallat) 
-* github#48 : Add hasTime assertion to DateAssert (Nicolas Francois and Guilluame Girou) 
+* github#48 : Add hasTime assertion to DateAssert (Nicolas Francois and Guillaume Girou) 
 * github#71 : New File assertions : canRead(), canWrite() (Olivier Demeijer) 
 
 **Improvement :**
