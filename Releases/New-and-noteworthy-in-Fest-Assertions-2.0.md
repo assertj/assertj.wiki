@@ -2,7 +2,25 @@
 
 The most up to date source for release notes is [release-notes.txt](https://github.com/alexruiz/fest-assert-2.x/blob/master/release-notes.txt), it contains a summary by version and the issues fixed for the next one.
 
-## New in Fest Assertions 2.0M6 release notes 
+## New in Fest Assertions 2.0M7
+
+**New features :**
+* github#43 : New File assertion : hasContent(String content) and hasBinaryContent(byte[] expected) (Olivier Michallat) 
+* github#48 : Add hasTime assertion to DateAssert (Nicolas Francois and Guilluame Girou) 
+* github#71 : New File assertions : canRead(), canWrite() (Olivier Demeijer) 
+
+**Improvement :**
+* github#12 : overridingErrorMessage should be ported in 2.0
+* github#54 : ObjectArrayAssert methods should use T parameter instead of Object
+* github#70 : Properties.from should use Iterable (Florent Biville)
+* github#73 : maven build should assure that we build a java 5 compatible version 
+
+**Bug :**
+* github#75 : ShouldHaveEqualContent unexpected MissingFormatArgumentException.
+* github#85 : ShouldHaveTime_create_Test test fails because of time zone dependency.
+
+
+## New in Fest Assertions 2.0M6
 
 **New features :**
 * github#29 : MapAssert should have containsKey(), containsValue() and counterparts (Nicolas Francois) 
