@@ -45,10 +45,12 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
     // check that actual TolkienCharacter we want to make assertions on is not null.
     isNotNull();
 
-    // we overrides the default error message with a more explicit one
-    String errorMessage = format("Expected character's name to be <%s> but was <%s>", name, actual.getName());
+    // use of existing Fest assertions but replacing the error message
+    Assertions.assertThat(actual.getName())
+        .overridingErrorMessage("Expected character's name to be <%s> but was <%s>", name, actual.getName()).isEqualTo(name);
 
-    // raw assertion : no WritableAssertionInfo usage - simpler but not friendly with custom comparison strategy (i.e. usingComparator method)
+    // another option : throwing directly an assertion error if the expected condition is not met
+    String errorMessage = format("Expected character's name to be <%s> but was <%s>", name, actual.getName());
     if (!actual.getName().equals(name)) { throw new AssertionError(errorMessage); }
 
     return this; // return the current assertion for method chaining
