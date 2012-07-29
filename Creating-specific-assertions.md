@@ -47,7 +47,8 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
 
     // use of existing Fest assertions but replacing the error message
     Assertions.assertThat(actual.getName())
-        .overridingErrorMessage("Expected character's name to be <%s> but was <%s>", name, actual.getName()).isEqualTo(name);
+        .overridingErrorMessage("Expected character's name to be <%s> but was <%s>", name, actual.getName())
+        .isEqualTo(name);
 
     // another option : throwing directly an assertion error if the expected condition is not met
     String errorMessage = format("Expected character's name to be <%s> but was <%s>", name, actual.getName());
@@ -61,10 +62,10 @@ public class TolkienCharacterAssert extends AbstractAssert<TolkienCharacterAsser
     // check that actual TolkienCharacter we want to make assertions on is not null.
     isNotNull();
 
-    // more complex than previous assertion but integrate better with custom comparison strategy (i.e. usingComparator method)
-    WritableAssertionInfo info = new WritableAssertionInfo();
-    info.overridingErrorMessage(format("Expected character's age to be <%s> but was <%s>", age, actual.getAge()));
-    Objects.instance().assertEqual(info, actual.getAge(), age);
+    // we overrides the default error message with a more explicit one
+    Assertions.assertThat(actual.getAge())
+        .overridingErrorMessage("Expected character's age to be <%s> but was <%s>", age, actual.getAge())
+        .isEqualTo(age);
     
     return this; // return the current assertion for method chaining
   }
