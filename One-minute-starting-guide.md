@@ -2,7 +2,7 @@
 
 ### 1 - Download Fest assertions
 
-Get the [Fest Assertions 2.0M6 zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M6/fest-assert-core-2.0M6.zip) archive, then extract the jars to your classpath (it contains fest lib dependencies).
+Get the [Fest Assertions 2.0M7 zip](http://search.maven.org/remotecontent?filepath=org/easytesting/fest-assert-core/2.0M7/fest-assert-core-2.0M7.zip) archive, then extract the jars to your classpath (it contains fest lib dependencies).
 
 For Maven user, Fest artifacts are in Maven central repository
 
@@ -10,10 +10,10 @@ For Maven user, Fest artifacts are in Maven central repository
 <dependency>
    <groupId>org.easytesting</groupId>
    <artifactId>fest-assert-core</artifactId>
-   <version>2.0M6</version>
+   <version>2.0M7</version>
 </dependency>
 ```
-Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://search.maven.org/#artifactdetails|org.easytesting|fest-assert-core|2.0M6|jar).
+Other dependencies coordinates (Ivy, Grape, ...) are described [here](http://search.maven.org/#artifactdetails|org.easytesting|fest-assert-core|2.0M7|jar).
 
 ### 2 - Add Assertions.* static import
 
