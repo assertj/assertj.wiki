@@ -9,7 +9,7 @@ Note that we plan to write an [assertion generator](http://jira.codehaus.org/bro
 
 Let's see how to do that on an example !
 
-The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically in [TolkienCharacterAssert.java.](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/custom/TolkienCharacterAssert.java.).
+The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically in [TolkienCharacterAssert.java.](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/custom/TolkienCharacterAssert.java).
 
 The class we want to make assertion on is `TolkienCharacter` :
 
