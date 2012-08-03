@@ -9,7 +9,7 @@ Note that we plan to write an [assertion generator](http://jira.codehaus.org/bro
 
 Let's see how to do that on an example !
 
-The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically in [TolkienCharacterAssert.java.](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/TolkienCharacterAssert.java.).
+The example is taken from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically in [TolkienCharacterAssert.java.](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/custom/TolkienCharacterAssert.java.).
 
 The class we want to make assertion on is `TolkienCharacter` :
 
@@ -79,7 +79,7 @@ It's easy :
 1. Create a class inheriting from `org.fest.assertions.api.Assertions`.
 1. Add `assertThat` static method proivding entry point to your own assertion :
 
-Example taken from [MyProjectAssertions.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/advanced/MyProjectAssertions.java) in [fest-examples](https://github.com/joel-costigliola/fest-examples/) : 
+Example taken from [MyProjectAssertions.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/custom/MyProjectAssertions.java) in [fest-examples](https://github.com/joel-costigliola/fest-examples/) : 
 
 ```java
 // extending make all standard Fest assertions available.
