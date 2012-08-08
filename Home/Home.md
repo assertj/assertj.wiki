@@ -41,3 +41,10 @@ If you were already using Fest 1.4, have a look at our [[migration guide | Migra
 You are very welcome to contribute, we really want to offer the richer and easy to use assertions API, so ideas from our users are very appreciated.
 
 Contributing is easy and we try to help people contributing, have a look at the  [[contributor guidelines | Contributor-guidelines]] !
+
+## Thanks
+
+Thanks to Cloudbees for their FOSS program that allows Fest to have a Jenkins CI !
+
+[[/images/built-on-Dev@Cloud-Cloudbees.png]]
+
