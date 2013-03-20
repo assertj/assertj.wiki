@@ -1,13 +1,13 @@
-([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
+([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
-This page will help converting all your JUnit assertions to Fest Assertions.  
+This page will help converting all your JUnit assertions to AssertJ Assertions.  
 Note that FEST & JUnit assertions can coexist together, you don't have to migrate all in one time.
 
 Here's a list of find/replace based on **regexp** that allow to change JUnit assertion into FEST assertion (don't forget to check regexp mode in your editor replace window).
 
 If you are using IntelliJ IDEA, you can use the Structured Search and Replace (SSR) feature.
 
-The order of find/replace is important, so that you can benefit of the most relevant Fest assertions. For example you should convert `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()` instead of 
+The order of find/replace is important, so that you can benefit of the most relevant AssertJ assertions. For example you should convert `assertEquals(0, myList.size())` to `assertThat(myList).isEmpty()` instead of 
 `assertThat(myList.size()).isEqualTo(0)`
 
 Finally, we plan to create an eclipse plugin that will ease/automate the conversion task. 

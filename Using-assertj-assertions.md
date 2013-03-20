@@ -1,12 +1,12 @@
-([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
+([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
-FEST's assertions are incredibly easy to write: just type **assertThat** followed the actual value and a dot, and any Java IDE will show you all the assertions available for the type of the given object to verify. No more confusion about the order of the "expected" and "actual" values.  
+AssertJ's assertions are incredibly easy to write: just type **assertThat** followed the actual value and a dot, and any Java IDE will show you all the assertions available for the type of the given object to verify. No more confusion about the order of the "expected" and "actual" values.  
 Our assertions are very readable as well: they read very close to plain English, making it easier for non-technical people to read test code.
 
 Here are some examples:
 
 ```java
-import static org.fest.assertions.api.Assertions.*;
+import static org.assertj.core.api.Assertions.*;
 
 // common assertions
 assertThat(yoda).isInstanceOf(Jedi.class);
@@ -39,7 +39,7 @@ assertThat(ringBearers).hasSize(4)
 
 ```
 
-Fest provides assertions for the following data types:
+AssertJ provides assertions for the following data types:
 
 * Object
 * String
@@ -54,4 +54,4 @@ Fest provides assertions for the following data types:
 * File and InputStream
 * BufferedImage
 
-See our [Tips and tricks page](https://github.com/alexruiz/fest-assert-2.x/wiki/Tips-and-tricks) for best practices !
+See our [Tips and tricks page](https://github.com/joel-costigliola/assertj-core/wiki/Tips-and-tricks) for best practices !

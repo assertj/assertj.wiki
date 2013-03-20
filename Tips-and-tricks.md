@@ -1,4 +1,4 @@
-([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
+([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
 Here's some tips we are using to make writing tests easier and more elegant.  
 **Please share your tips with us, this page can be edited by everybody !**
@@ -10,14 +10,17 @@ Here's some tips we are using to make writing tests easier and more elegant.
 * [Assertions on extracted properties of an iterable/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 * [filtering a group of objects before making assertions](#filters)
+* [Using String assertions on the content of a file](#file-content-string-assertions)
+
+***
 
 ### <a name="ide-automatic-static-import"/>How to configure your IDE to directly get `asserThat` with code completion ?
 
-The idea is to start typing _asser_ and let code completion suggest you _asserThat_ from Fest (and not the one from Hamcrest !).
+The idea is to start typing _asser_ and let code completion suggest you _asserThat_ from AssertJ (and not the one from Hamcrest !).
 
 1. In Eclipse, go to : preferences > Java > Editor > Content assist > Favorites > New Type  
-1. Enter : org.fest.assertions.api.Assertions  
-1. You should see : org.fest.assertions.api.Assertions.* in a the list.
+1. Enter : org.assertj.core.api.Assertions  
+1. You should see : org.assertj.core.api.Assertions.* in a the list.
 
 For Idea, I don't know, but I'm sure it's possible ;-)
 
@@ -33,12 +36,12 @@ The goal here is to assert that an exception has been thrown and that exception 
 
 Note that `fail` method can statically imported from Assertions class
 
-Example taken from [FailUsageExamples](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/FailUsageExamples.java) in [fest-example](https://github.com/joel-costigliola/fest-examples) project :
+Example taken from [FailUsageExamples](https://github.com/joel-costigliola/assertj-examples/blob/master/src/test/java/org/assertj/examples/FailUsageExamples.java) in [assertj-example](https://github.com/joel-costigliola/assertj-examples) project :
 
 ```java
-import static org.fest.assertions.api.Assertions.assertThat;
-import static org.fest.assertions.api.Assertions.fail;
-import static org.fest.assertions.api.Assertions.failBecauseExceptionWasNotThrown;
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.fail;
+import static org.assertj.core.api.Assertions.failBecauseExceptionWasNotThrown;
 
 ...
 
@@ -101,13 +104,13 @@ You can even extract nested properties using the dot notation, for example :
 ```java
 assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
 ```
-See more examples in test method `iterable_assertions_on_extracted_property_values_example` in [IterableAssertionsExamples.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/IterableAssertionsExamples.java) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
+See more examples in test method `iterable_assertions_on_extracted_property_values_example` in [IterableAssertionsExamples.java](https://github.com/joel-costigliola/assertj-examples/blob/master/src/test/java/org/assertj/examples/IterableAssertionsExamples.java) from [assertj-examples](https://github.com/joel-costigliola/assertj-examples/) project.
 
 ***
 
 ### <a name="wiki-custom-comparison-strategy"/>Using a custom comparison strategy in assertions
 
-Sometime you want to compare objects with another strategy than `equals` method, this is possible in Fest thanks to two methods :
+Sometime you want to compare objects with another strategy than `equals` method, this is possible in AssertJ thanks to two methods :
 * `usingComparator(Comparator)` : concerns object under assertion
 * `usingElementComparator(Comparator)` : concerns elements of iterable/array under assertion
 
@@ -137,7 +140,7 @@ Filtering can be done on arrays or iterables, filters criteria are expressed by 
 * a Condition 
 * some operation on property of array/iterable elements
 
-Let's see both options on some examples taken from [FilterExamples](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/FilterExamples.java) from [fest-examples](https://github.com/joel-costigliola/fest-examples/) project.
+Let's see both options on some examples taken from [FilterExamples](https://github.com/joel-costigliola/assertj-examples/blob/master/src/test/java/org/assertj/examples/FilterExamples.java) from [assertj-examples](https://github.com/joel-costigliola/assertj-examples/) project.
 
 **Filtering on extracted properties values**
 
@@ -186,3 +189,19 @@ assertThat(filter(players).having(mvpStats).get()).containsOnly(rose, james);
 Condition<Player> potentialMvp= mvpStats;
 assertThat(filter(players).being(potentialMvp).get()).containsOnly(rose, james);
 ```
+
+### <a name="file-content-string-assertions"/>Using String assertions on the content of a file
+
+File assertions are rather poor when it comes to check the file content, so we had the idea to reuse AssertJ String assertions on the content of a file.
+
+See the example below : 
+
+```java
+File xFile = writeFile("xFile", "The Truth Is Out There");
+// classic File assertions
+assertThat(xFile).exists().isFile().isRelative(); 
+// String assertions on the file content : contentOf() comes from Assertions.contentOf static import
+assertThat(contentOf(xFile)).startsWith("The Truth").contains("Is Out").endsWith("There");
+```
+
+Note that it is meant to be used with **small files** since the whole content is loaded in memory.

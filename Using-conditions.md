@@ -1,11 +1,11 @@
-([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
+([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
-Assertions classes provided by FEST-Assert can be extended by using custom conditions. (instances of org.fest.assertions.core.Condition).  
-You only have to implement `org.fest.assertions.core.Condition` which has a unique method  : `matches`.
+Assertions classes provided by AssertJ can be extended by using custom conditions. (instances of org.assertj.assertions.core.Condition).  
+You only have to implement `org.assertj.assertions.core.Condition` which has a unique method  : `matches`.
 
 Then you can use it with methods : `is(myCondition)` or `has(myCondition)`, both methods verify that the condition is met - just choose the one that makes your code the most readable.
 
-The examples below comes from [fest-examples](https://github.com/joel-costigliola/fest-examples/) and more specifically [UsingConditionExamples.java](https://github.com/joel-costigliola/fest-examples/blob/master/src/main/java/org/fest/assertions/examples/condition/UsingConditionExamples.java).
+The examples below comes from [assertj-examples](https://github.com/joel-costigliola/assertj-examples/) and more specifically [UsingConditionExamples.java](https://github.com/joel-costigliola/assertj-examples/blob/master/src/test/java/org/assertj/examples/condition/UsingConditionExamples.java).
 
 Let's define _**jedi**_ and _**jediPower**_ conditions (actually the same but with different name to show is/has condition usage) :
 
@@ -52,7 +52,7 @@ try {
 ####Verifying condition on collection elements
 
 ```java
-// import static org.fest.util.Collections.set;
+// import static org.assertj.util.Collections.set;
 assertThat(set("Luke", "Yoda")).are(jedi);
 assertThat(set("Leia", "Solo")).areNot(jedi);
 

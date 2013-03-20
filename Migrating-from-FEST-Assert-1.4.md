@@ -1,23 +1,23 @@
-([to main page](https://github.com/alexruiz/fest-assert-2.x/wiki))
+([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
-Fest is not compatible with Fest Assert 1.4, most breaking changes are minor ones thus the migration should not be difficult (maybe a little bit long).
+As AssertJ is a fork of FEST Assert 2.0M10, migrating Fest Assert 1.4 should not be difficult (maybe a little bit long).
 
 ## Breaking changes
 
 ### Major changes
 
-* the package change, API is now in `org.fest.assertions.api`
+* the package change, API is now in `org.assertj.core.api`
 * _onProperty_ feature is now _extractProperty_ followed by _from_
 
 ### Minor changes
 
 * `IteratorAssert` has been replaced by `IterableAssert`
 * `satisfies()` method has been replaced by `is()` or `has()` - pick the more readable
-* `Delta.delta()` in 1.4 becomes `offset()` in 2.0 (`Offset` class)
+* `Delta.delta()` in 1.4 becomes `offset()` in AssertJ (`Offset` class)
 * `fail()` method has been removed - prefer `failBecauseExceptionWasNotThrown(exception class)`.
 * make your own assertion inheriting from `AbstractAssert` (more details below)
-* `description()` in 1.4 becomes `descriptionText()` in 2.0
-* `excludes()` in 1.4 becomes `doesNotContain()` in 2.0
+* `description()` in 1.4 becomes `descriptionText()` in AssertJ
+* `excludes()` in 1.4 becomes `doesNotContain()` in AssertJ
 
 ## Migration detailed steps
 
@@ -34,14 +34,14 @@ It is simple, instead of inheriting from `GenericAssert` you must inherit from `
 
 The parameters order in constructor is inverted, for example :
 
-in 1.4 :
+in Fest 1.x :
 
 ```java
 public DateTimeAssert(DateTime actual) {
     super(DateTimeAssert.class, actual);
 }
 ```
-in 2.0 :
+in AssertJ :
 
 ```java
 public DateTimeAssert(DateTime actual) {
@@ -84,16 +84,16 @@ All `fail` methods are available from `Assertions` or `Fail` class.
 
 ### <a name="onProperty-to-extractProperty"/> Migrating `onProperty` usage to`extractProperty` followed by `from(Class)`
 
-In Fest 1.x, you would write :
+In FEST 1.x, you would write :
 
 ```java
 assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", "Legolas");
 ```
-In Fest 2.0, it becomes :
+In AssertJ, it becomes :
 
 ```java
 // static import of assertThat and extractProperty
-import static org.fest.assertions.api.Assertions.*;
+import static org.assertj.core.api.Assertions.*;
 
 assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas");
 
@@ -120,13 +120,13 @@ assertThat(extractProperty(\2).from(\1))
 Example :
 
 ```java
-assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", "Legolas"); // Fest 1.4
+assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", "Legolas"); // AssertJ 1.4
 ```
 
 ... will be changed to :
 
 ```java
-assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas"); // Fest 2.0
+assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas"); // AssertJ 2.0
 ```
 
 
