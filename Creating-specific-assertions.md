@@ -94,13 +94,13 @@ public class MyProjectAssertions extends Assertions {
 
 ## <a name="generating-assertions"/>Generating specific assertions with assertj assertions generator
 
-We have written an [**assertion generator**](https://github.com/joel-costigliola/assertj-assertions-generator/wiki) that takes classes or packages as input and generate the corresponding specific assertion classes (for all classes in specified packages).
+We have written an [**assertion generator**](https://github.com/joel-costigliola/assertj-assertions-generator) that takes classes or packages as input and generate the corresponding specific assertion classes (for all classes in specified packages).
 For example, if you have a `Person` class with an `address` property, it will generate `hasAddress` assertion as part of `PersonAssert` assertion class. 
 
 It comes with a [**maven plugin**](https://github.com/joel-costigliola/assertj-assertions-generator-maven-plugin)  you can easily use in your maven build or in a one shot command.
 
 Once assertions classes are generated, you can move them in source control and enrich them with the assertions the generator would not have been able to guess and generate.
 
-You can also use [**eclipse assertions generator plugin**](https://github.com/joel-costigliola/assertj-eclipse-plugin), which is able generate assertions for a specific class (one at a time).
+Soon, we will provide an [**eclipse assertions generator plugin**](https://github.com/joel-costigliola/assertj-eclipse-plugin), which is able generate assertions for a specific class (one at a time).
  
 
