@@ -52,7 +52,7 @@ AssertJ is a fork of FEST Assert a great project I have contributed to during 3 
 Well the main reason is that FEST 2.0 will only provide a limited set of assertions (even less than FEST 1.x), and I felt on the contrary that it should have provided more assertions.  
 This is why I forked FEST and created **AssertJ : to provide a rich set of assertions, simple and easy to use.** 
 
-Another difference is that AssertJ will be more open than FEST regarding users demands and contributions, any resonable requests to enrich AssertJ assertions is welcome since we know it will be useful to someone.  
+Another difference is that AssertJ will be more open than FEST regarding users demands and contributions, any reasonable request to enrich AssertJ assertions is welcome since we know it will be useful to someone.  
 Said otherwise, AssertJ is **community driven**, we listen to our users because AssertJ is built for them. 
 
 _Joel Costigliola  (AssertJ creator)_
