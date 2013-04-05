@@ -10,8 +10,10 @@ The examples below comes from [assertj-examples](https://github.com/joel-costigl
 Let's define _**jedi**_ and _**jediPower**_ conditions (actually the same but with different name to show is/has condition usage) :
 
 ```java
+// newLinkedHashSet comes from : import static org.assertj.core.util.Sets.newLinkedHashSet;
+
 private final Condition<String> jedi = new Condition<String>("jedi") {
-  private final Set<String> jedis = set("Luke", "Yoda", "Obiwan");
+  private final Set<String> jedis = newLinkedHashSet("Luke", "Yoda", "Obiwan");
   @Override
   public boolean matches(String value) {
     return jedis.contains(value);
@@ -53,20 +55,20 @@ try {
 
 ```java
 // import static org.assertj.util.Collections.set;
-assertThat(set("Luke", "Yoda")).are(jedi);
-assertThat(set("Leia", "Solo")).areNot(jedi);
+assertThat(newLinkedHashSet("Luke", "Yoda")).are(jedi);
+assertThat(newLinkedHashSet("Leia", "Solo")).areNot(jedi);
 
-assertThat(set("Luke", "Yoda")).have(jediPower);
-assertThat(set("Leia", "Solo")).doNotHave(jediPower);
+assertThat(newLinkedHashSet("Luke", "Yoda")).have(jediPower);
+assertThat(newLinkedHashSet("Leia", "Solo")).doNotHave(jediPower);
 
-assertThat(set("Luke", "Yoda", "Leia")).areAtLeast(2, jedi);
-assertThat(set("Luke", "Yoda", "Leia")).haveAtLeast(2, jediPower);
+assertThat(newLinkedHashSet("Luke", "Yoda", "Leia")).areAtLeast(2, jedi);
+assertThat(newLinkedHashSet("Luke", "Yoda", "Leia")).haveAtLeast(2, jediPower);
 
-assertThat(set("Luke", "Yoda", "Leia")).areAtMost(2, jedi);
-assertThat(set("Luke", "Yoda", "Leia")).haveAtMost(2, jediPower);
+assertThat(newLinkedHashSet("Luke", "Yoda", "Leia")).areAtMost(2, jedi);
+assertThat(newLinkedHashSet("Luke", "Yoda", "Leia")).haveAtMost(2, jediPower);
 
-assertThat(set("Luke", "Yoda", "Leia")).areExactly(2, jedi);
-assertThat(set("Luke", "Yoda", "Leia")).haveExactly(2, jediPower);
+assertThat(newLinkedHashSet("Luke", "Yoda", "Leia")).areExactly(2, jedi);
+assertThat(newLinkedHashSet("Luke", "Yoda", "Leia")).haveExactly(2, jediPower);
 ```
 
 ####Combining conditions
@@ -80,7 +82,7 @@ where _sith_ condition is defined as :
 
 ```java
 private final Condition<String> sith = new Condition<String>("sith") {
-  private final Set<String> siths = set("Sidious", "Vader", "Plagueis");
+  private final Set<String> siths = newLinkedHashSet("Sidious", "Vader", "Plagueis");
   @Override
   public boolean matches(String value) {
     return siths.contains(value);
