@@ -6,7 +6,7 @@ The most up to date source for release notes is [release-notes.txt](https://gith
 
 Release date : 2013-03-26
 
-1.0.0 the first AssertJ release after the fork from FEST, here the changes compared to FEST 2.0M10 :
+**1.0.0** version is the first AssertJ release after the fork from FEST, here the changes compared to FEST 2.0M10 :
  
 **New features**
 * github #5 Add StringAssert.containsSequence 
