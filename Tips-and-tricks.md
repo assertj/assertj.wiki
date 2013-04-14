@@ -7,7 +7,7 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 * [IDE configuration to directly get `asserThat` in code completion](#ide-automatic-static-import)
 * [Exception assertions best practices](#exception-assertion)
-* [Assertions on extracted properties of an iterable/array](#extracted-properties-assertion)
+* [Assertions on extracted properties/fields of an iterable/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
 * [filtering a group of objects before making assertions](#filters)
 * [Using String assertions on the content of a file](#file-content-string-assertions)
@@ -72,39 +72,63 @@ try {
 
 ***
 
-### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties of an iterable/array
+### <a name="wiki-extracted-properties-assertion"/>Assertions on extracted properties/fields of an iterable/array
 
-When you are persisting objects, your persistent objects usually have ids.
-When writing a DAO/repository tests querying datastore, you only want to check that the returned objects have the expected ids.
-
-You would write something like :
+Let's say you have queried some service/dao and got a list (or an array) of TolkienCharacter, to check the results, you have to build the expected TolkienCharacters, which can be a lot of work !  
 
 ```java
 List<TolkienCharacter> fellowshipOfTheRing = tolkienDao.findHeroes();  // frodo, sam, aragorn ... 
 
-// extract the ids ...
-List<Long> ids = new ArrayList<Long>();
-for (TolkienCharacter tolkienCharacter : fellowshipOfTheRing) {
-  ids.add(tolkienCharacter.hashCode());
-}
-// ... and finally assert something
-assertThat(ids).contains(1L, 2L, 3L);
+// need to build expected frodo and aragorn expected TolkienCharacter.
+assertThat(fellowshipOfTheRing).contains(frodo, aragorn)
 ```
 
-It is too much work to have to extract ids, so we are taking care of that for you of extracting the properties, see below :
+Instead, it would be nice if you could only check one or several fields/properties of TolkienCharacter list elements.
+
+Well you can do it but you need to extract the fields/properties before performing your assertions, something like :
 
 ```java
-// no more manual ids extraction !
+// extract the names ...
+List<String> names = new ArrayList<String>();
+for (TolkienCharacter tolkienCharacter : fellowshipOfTheRing) {
+  names.add(tolkienCharacter.getName());
+}
+// ... and finally assert something
+assertThat(names).contains("Boromir", "Gandalf", "Frodo", "Legolas");
+```
+
+It is too much work to have to extract fields or properties, so we are taking care of that for you, see below :
+
+Simple example showing how to check the names of TolkienCharacter elements in fellowshipOfTheRing list : 
+
+```java
+// "name" need to be either a property or a public field of TolkienCharacter class.
+assertThat(fellowshipOfTheRing).extracting("name")
+                               .contains("Boromir", "Gandalf", "Frodo", "Legolas")
+                               .doesNotContain("Sauron", "Elrond");
+```
+
+But there is more ! You can extract several values, see below how to check the name, age and race's name of each TolkienCharacter elements : 
+(the extracted name, age and race's name values corresponding to the same element are grouped in a tuple, thus you need to use tuples for expected values)
+
+```java
+// tuple comes from : import static org.assertj.core.api.Assertions.tuple;
+// race.name is a nested property
+assertThat(fellowshipOfTheRing).extracting("name", "age", "race.name")
+                               .contains(tuple("Boromir", 37, "Man"),
+                                         tuple("Sam", 38, "Hobbit"),
+                                         tuple("Legolas", 1000, "Elf"));
+```
+
+See more examples in test method `iterable_assertions_on_extracted_property_values_example` in [IterableAssertionsExamples.java](https://github.com/joel-costigliola/assertj-examples/blob/master/src/test/java/org/assertj/examples/IterableAssertionsExamples.java) from [assertj-examples](https://github.com/joel-costigliola/assertj-examples/) project.
+
+Note that `extracting` feature is similar to than `extractProperty`, the only advantage of `extractProperty` is strong typing
+
+```java
 assertThat(extractProperty("id").from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
 // to be more type safe, you can define the property type with extractProperty second parameter
 assertThat(extractProperty("id", Long.class).from(fellowshipOfTheRing)).contains(1L, 2L, 3L);
 ```
-You can even extract nested properties using the dot notation, for example :
-
-```java
-assertThat(extractProperty("race.name").from(fellowshipOfTheRing)).contains("Hobbit", "Elf")
-```
-See more examples in test method `iterable_assertions_on_extracted_property_values_example` in [IterableAssertionsExamples.java](https://github.com/joel-costigliola/assertj-examples/blob/master/src/test/java/org/assertj/examples/IterableAssertionsExamples.java) from [assertj-examples](https://github.com/joel-costigliola/assertj-examples/) project.
 
 ***
 

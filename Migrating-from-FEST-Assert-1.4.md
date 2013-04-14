@@ -7,7 +7,7 @@ As AssertJ is a fork of FEST Assert 2.0M10, migrating Fest Assert 1.4 should not
 ### Major changes
 
 * the package change, API is now in `org.assertj.core.api`
-* _onProperty_ feature is now _extractProperty_ followed by _from_
+* _onProperty_ feature has been renamed to _extracting_
 
 ### Minor changes
 
@@ -24,7 +24,7 @@ As AssertJ is a fork of FEST Assert 2.0M10, migrating Fest Assert 1.4 should not
 * [Migrating your own assertions](#migrating-custom-assertions)
 * [failure(String message)` replaced by `fail(String message)`](#failure-to-fail)
 * [`fail()` method removed](#fail-no-params-removed)
-* [Migrating `onProperty` usage to `extractProperty` followed by from](#onProperty-to-extractProperty)
+* [Migrating `onProperty` usage to `extracting`](#onProperty-to-extracting)
 
 ----
 
@@ -82,7 +82,7 @@ All `fail` methods are available from `Assertions` or `Fail` class.
 
 ----
 
-### <a name="onProperty-to-extractProperty"/> Migrating `onProperty` usage to`extractProperty` followed by `from(Class)`
+### <a name="onProperty-to-extracting"/> Migrating `onProperty` usage to`extracting`
 
 In FEST 1.x, you would write :
 
@@ -92,42 +92,10 @@ assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", 
 In AssertJ, it becomes :
 
 ```java
-// static import of assertThat and extractProperty
-import static org.assertj.core.api.Assertions.*;
-
-assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas");
-
-// more type safe version by specifying the extracted elements type (String)
-assertThat(extractProperty("name" , String.class).from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas");
-
-```
-We think it was more fluent and easier to read.
-
-**Easy replace with regexps**
-
-Search with regexp: 
-
-```
-assertThat\((.*?)\).onProperty\((.*?)\)
+assertThat(fellowshipOfTheRing).extracting("name").contains("Gandalf", "Frodo", "Legolas");
 ```
 
-... and replace by : 
-
-```
-assertThat(extractProperty(\2).from(\1))
-```
-
-Example :
-
-```java
-assertThat(fellowshipOfTheRing).onProperty("name").contains("Gandalf", "Frodo", "Legolas"); // AssertJ 1.4
-```
-
-... will be changed to :
-
-```java
-assertThat(extractProperty("name").from(fellowshipOfTheRing)).contains("Gandalf", "Frodo", "Legolas"); // AssertJ 2.0
-```
+In AssertJ, `extracting` is able to read both property and field with the given name (in Fest only property is supported).
 
 
 
