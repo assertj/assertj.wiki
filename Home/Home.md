@@ -55,6 +55,10 @@ If you feel that some assertion is missing, please [**fill a ticket**](https://g
 
 _Joel Costigliola  (AssertJ creator)_
 
+## <a name="doc"/>Mailing list
+
+You can ask questions and make suggestions on [**AssertJ google group**](https://groups.google.com/forum/?fromgroups=#!forum/assertj).  
+
 ## Contributing to AssertJ
 
 You are very welcome to contribute, we really want to offer the richer and easy to use assertions API, so ideas from our users are very appreciated.
