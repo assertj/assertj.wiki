@@ -62,10 +62,12 @@ You can ask questions and make suggestions on [**AssertJ google group**](https:/
 
 You are very welcome to contribute, we really want to offer the richer and easy to use assertions API, so ideas from our users are very appreciated.
 
-Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md).
+Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md) (these are the same guidelines shown when you create an new issue).
 
 ## Thanks
 
 AssertJ has its roots in FEST Assert, a project I have contributed on for 3 years, so thanks to Alex Ruiz FEST's creator !
 
+Many thanks to Cloudbees for their FOSS program that allows AssertJ to have a **[Jenkins CI server](https://assertj.ci.cloudbees.com/#)**!
 
+![cloudbees](src/site/resources/images/built-on-Dev@Cloud-Cloudbees.png)
