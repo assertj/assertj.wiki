@@ -1,4 +1,4 @@
-### Getting started 
+### Getting started
 
 - [[One minute starting guide | One-minute-starting-guide]]
 - [[Converting JUnit assertions to AssertJ Assertions | Converting-JUnit-assertions-to-AssertJ-assertions]]
@@ -13,6 +13,6 @@
 - [[Tips and tricks | Tips-and-tricks]]
 - [[Learn by examples | Assertions-examples]]
 
-### Contributing 
+### Contributing
 
-- [[Contributor guidelines | https://github.com/joel-costigliola/assertj-core/CONTRIBUTING.md]]
+- [[Contributing | /joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md]]
