@@ -35,11 +35,10 @@ If you have any questions, please use [AssertJ google group](https://groups.goog
 ## AssertJ modules 
 
 In addition to java core assertions, AssertJ modules provides assertions for :
-* **Joda Time** : see **[AssertJ assertions for Joda Time](https://github.com/joel-costigliola/assertj-joda-time)**  
-* **Guava** : see **[AssertJ assertions for Guava](https://github.com/joel-costigliola/assertj-guava)**
+* **Joda Time** : see **[AssertJ assertions for Joda Time](/joel-costigliola/assertj-joda-time)**  
+* **Guava** : see **[AssertJ assertions for Guava](/joel-costigliola/assertj-guava)**
 
-Although AssertJ core can be used with Android, I suggest to use [**Fest assertions for Android**](https://github.com/square/fest-android) (provided by [Square](
-https://github.com/square)), it's not an AssertJ module but it is very useful.
+Although AssertJ core can be used with Android, I suggest to use [**Fest assertions for Android**](/square/fest-android) (provided by [Square](/square)), it's not an AssertJ module but it is very useful.
 
 ## Why having forked Fest Assert ?
 
@@ -51,7 +50,7 @@ Well there are two main reasons :
 
 On the contrary **AssertJ goal is to provide a rich set of assertions** and any resonable requests to enrich AssertJ assertions is welcome as we know it will be useful to someone. Said otherwise, AssertJ is **community driven**, we listen to our users because AssertJ is built for them. 
 
-If you feel that some assertion is missing, please [**fill a ticket**](https://github.com/joel-costigliola/assertj-core/issues) or even better make a contribution ! 
+If you feel that some assertion is missing, please [**fill a ticket**](/joel-costigliola/assertj-core/issues) or even better make a contribution ! 
 
 _Joel Costigliola  (AssertJ creator)_
 
@@ -63,8 +62,7 @@ You can ask questions and make suggestions on [**AssertJ google group**](https:/
 
 You are very welcome to contribute, we really want to offer the richer and easy to use assertions API, so ideas from our users are very appreciated.
 
-Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](https://github.com/joel-costigliola/assertj-core/CONTRIBUTING.md).
-
+Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md).
 
 ## Thanks
 
