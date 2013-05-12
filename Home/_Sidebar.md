@@ -15,4 +15,4 @@
 
 ### Contributing
 
-- [[Contributing | /joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md]]
+- [[Contributing | https://github.com/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md]]
