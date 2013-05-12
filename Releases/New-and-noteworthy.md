@@ -1,8 +1,89 @@
 ([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
 
+* [AssertJ core 1.2.0 release](#assertj-core-1.2.0)
 * [AssertJ core 1.1.0 release](#assertj-core-1.1.0)
 * [AssertJ core 1.0.0 release](#assertj-core-1.0.0)
+
+## <a name="assertj-core-1.2.0"/>AssertJ core 1.2.0 release
+
+Release date : 2013-05-12  
+Special thanks to **William Delanoue** and **Mikhail Mazursky** for their contributions to assertj-core 1.2.0.
+
+### New and noteworthy in 1.2.0 :
+
+#### Improved Map assertions
+
+The First improvement is related to map entries, often testing map entries looks like :
+
+```java
+Map<String, String> address = ....
+assertThat(address).includes(
+                        MapAssert.entry("zip", "43865"),
+                        MapAssert.entry("lastName", "Frazier"),
+                        MapAssert.entry("state", "IA"),
+                        MapAssert.entry("city", "Culloden")
+                );
+```
+
+We can simplify this by getting rid of the repeated MapAssert.entry calls:
+
+```java
+ assertThat(address).containsEntry("zip", "43865")
+                    .containsEntry("lastName", "Frazier")
+                    .containsEntry("state", "IA")
+                    .containsEntry("city", "Culloden");
+```
+
+Same thing has been done with `doesNotContainEntry`.
+
+
+The second improvement is to allow checking that a Map contains multiple keys at once, so instead of :
+
+```java
+assertThat(elvesRingBearers).containsKey(nenya).containsKey(narya).containsKey(vilya);
+```
+
+you can now write :
+
+```java
+assertThat(elvesRingBearers).containsKeys(nenya, narya, vilya);
+```
+
+#### More flexible assertions
+
+Make `isEqualTo`, `isSameAs` and `isNotSameAs` assertions more flexible by not using generics in "expected" parameter.  
+It solves the following problem where an Employee class inherits from Person :
+```java
+Employee bill = new Employee("Bill", 50, "micro$oft");
+assertThat(bill).isEqualTo(bill); // OK
+// now let's view billou as a Person and not an Employee anymore
+Person billou = bill;
+// Before 1.2.0 version, the next line used led to a compile error as
+// parameter expected type is Employee (although bill and billou are identical).
+assertThat(bill).isEqualTo(billou); 
+```
+The only drawback is less strongly type checking but we think flexibility was more important that type checks.
+Note that this is the beginning of making AssertJ more flexible, there is still work to be done in this area.
+
+#### Complete release notes 
+ 
+**New features**
+* Introduce CharSequenceAssert to support StringBuffer, StringBuilder and all subtypes of CharSequence assertions *(Mikhail Mazursky)*
+* New Iterable assertion : `doesNotContainAnyElementsOf(Iterable)` *(William Delanoue)*
+* New Number assertions : `isBetween` and `isStrictlyBetween` *(William Delanoue)*
+
+**Improvements**
+* Code coverage improvements
+* Make `isEqualTo`, `isSameAs` and `isNotSameAs` assertions more flexible by not using generics in "expected" parameter *(William Delanoue, Mikhail Mazursky)*
+* IterableAssert `doesNotHaveDuplicates` performance enhancement (~500x faster)
+* Improve Map assertions related to entries *(William Delanoue)*
+* Improve Map assertions when checking several keys presence *(William Delanoue)*
+* Deprecate methods that are useless to avoid misleading users *(Mikhail Mazursky)*
+* Javadoc API improvements (still a lot to do ...)
+
+**Bugs**
+* Fix `containsSequence` assertion that stopped after first partial match
 
 
 ## <a name="assertj-core-1.1.0"/>AssertJ core 1.1.0 release

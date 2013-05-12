@@ -8,7 +8,7 @@ For Maven user, AssertJ artifacts are in Maven central repository
 <dependency>
    <groupId>org.assertj</groupId>
    <artifactId>assertj-core</artifactId>
-   <version>1.1.0</version>
+   <version>1.2.0</version>
    <scope>test</scope>
 </dependency>
 ```
