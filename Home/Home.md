@@ -65,7 +65,7 @@ You are very welcome to contribute, we really want to offer the richer and easy 
 
 Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md) (these are the same guidelines shown when you create a new issue).
 
-Special thanks to **William Telloue** and **Mikhail Mazursky** for their contributions to assertj-core 1.2.0.
+Special thanks to **William Delanoue** and **Mikhail Mazursky** for their contributions to assertj-core 1.2.0.
 
 ## Thanks
 
