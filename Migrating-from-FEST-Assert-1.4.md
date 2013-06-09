@@ -22,7 +22,7 @@ As AssertJ is a fork of FEST Assert 2.0M10, migrating Fest Assert 1.4 should not
 ## Migration detailed steps
 
 * [Migrating your own assertions](#migrating-custom-assertions)
-* [failure(String message)` replaced by `fail(String message)`](#failure-to-fail)
+* [`failure(String message)` replaced by `fail(String message)`](#failure-to-fail)
 * [`fail()` method removed](#fail-no-params-removed)
 * [Migrating `onProperty` usage to `extracting`](#onProperty-to-extracting)
 
