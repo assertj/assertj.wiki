@@ -46,12 +46,12 @@ AssertJ provides assertions for the following data types:
 * Date
 * Primitives (boolean, int, char, etc.)
 * BigDecimal
-* Iterable
+* Iterable (and all kind of collections)
 * Arrays of Object
 * Arrays of primitives
 * Map
 * Throwable
 * File and InputStream
-* BufferedImage
+* Class
 
 See our [Tips and tricks page](https://github.com/joel-costigliola/assertj-core/wiki/Tips-and-tricks) for best practices !

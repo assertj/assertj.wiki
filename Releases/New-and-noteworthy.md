@@ -1,9 +1,63 @@
 ([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
-
+* [AssertJ core 1.3.0 release](#assertj-core-1.3.0)
 * [AssertJ core 1.2.0 release](#assertj-core-1.2.0)
 * [AssertJ core 1.1.0 release](#assertj-core-1.1.0)
 * [AssertJ core 1.0.0 release](#assertj-core-1.0.0)
+
+## <a name="assertj-core-1.3.0"/>AssertJ core 1.3.0 release
+
+Release date : 2013-06-30  
+Special thanks to **William Delanoue**, **Jean Christophe Gay**, **Ted M. Young** and **Mikhail Mazursky** for their contributions.
+
+### New and noteworthy in 1.3.0 :
+
+#### Breaking changes
+
+The following assertions that were deprecated since the first version (and coming from Fest Assert) have been removed, we thought that they were very unclear : 
+* `areNotAtLeast`, `areNotAtMost`, `areNotExactly`
+* `haveNotAtLeast`, `haveNotAtMost`, `haveNotExactly`
+
+
+#### Class assertions
+
+Class assertions have been added, let's see that with some examples :
+
+```java
+assertThat(Magical.class).isAnnotation();
+assertThat(Ring.class).isNotAnnotation();
+assertThat(Ring.class).hasAnnotation(Magical.class);
+
+assertThat(TolkienCharacter.class).isNotInterface();
+assertThat(Person.class).isAssignableFrom(Employee.class);
+
+// You can check Class fields with :
+// - hasFields for public fields
+assertThat(TolkienCharacter.class).hasFields("age");
+// - hasDeclaredFields for all declared fields (whatever field's visibility)
+assertThat(TolkienCharacter.class).hasDeclaredFields("name", "race");
+```
+
+#### Complete release notes 
+
+**Breaking changes**
+* Removing assertions : `areNotAtLeast`, `areNotAtMost`, `areNotExactly`, `haveNotAtLeast`, `haveNotAtMost`, `haveNotExactly`
+ 
+**New features**
+* Introduce Class assertions *(William Delanoue)*
+* New Throwables assertions : `hasCauseInstanceOf`, `hasCauseExactlyInstanceOf`, `hasRootCauseInstanceOf` and `hasRootCauseExactlyInstanceOf` *(Jean Christophe Gay)*
+* Add `containsExactly` assertion for arrays (already existed for iterables) *(Jean Christophe Gay)*
+* Add `containsOnlyOnce` assertion for arrays and iterables *(William Delanoue)*
+
+**Improvements**
+* Javadoc API improvements
+* Provide a way to extend AssertJ existing assertions that does not break assertion chaining, see [issue 9](https://github.com/joel-costigliola/assertj-core/issues/9) for a detailed explanation *(Mikhail Mazursky)*
+* Make `isNotEqualTo`, `isIn` and `isNotIn` assertions more flexible by not using generics in "expected" parameter *(Mikhail Mazursky)*
+* Allow defining the extracted type of extracted values from array in `extracting` feature *(William Delanoue)*
+* `assertDoesNotMatch()` String assertion should not allow object to check to be null *(Mikhail Mazursky)*
+
+**Bugs**
+* Fix `IterableAssert.startsWith` infinite loop for inifinite iterables
 
 ## <a name="assertj-core-1.2.0"/>AssertJ core 1.2.0 release
 

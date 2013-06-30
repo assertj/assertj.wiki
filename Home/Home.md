@@ -6,6 +6,7 @@ AssertJ requires Java SE 6.0 or later and can be used with either [JUnit](http:/
 
 ## Latest news
 
+* 2013-06-30 : AssertJ core 1.3.0 release
 * 2013-05-12 : AssertJ core 1.2.0 release
 * 2013-04-15 : AssertJ core 1.1.0 release  
 * 2013-03-26 : AssertJ first train release (core, guava, joda-time and assertions generator)  
@@ -65,7 +66,7 @@ You are very welcome to contribute, we really want to offer the richer and easy 
 
 Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md) (these are the same guidelines shown when you create a new issue).
 
-Special thanks to **William Delanoue** and **Mikhail Mazursky** for their contributions to assertj-core 1.2.0.
+Special thanks to **William Delanoue**, **Mikhail Mazursky** and **Jean Christophe Gay** for their contributions to assertj-core.
 
 ## Thanks
 
