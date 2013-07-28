@@ -41,7 +41,9 @@ You can even configure your IDE, so that when you type _asse_ and trigger code c
 
 That's all !
 
-Here are some examples:
+If you want to bookmark AssertJ core javadoc, it is published [here](http://joel-costigliola.github.io/assertj/core/api/index.html).
+
+### Some assertions examples
 
 ```java
 import static org.assertj.core.api.Assertions.*;

@@ -6,11 +6,11 @@ AssertJ requires Java SE 6.0 or later and can be used with either [JUnit](http:/
 
 ## Latest news
 
-* 2013-06-30 : AssertJ core 1.3.0 release
+* 2013-06-30 : AssertJ core 1.3.0 release (with [AssertJ core javadoc](http://joel-costigliola.github.io/assertj/core/api/index.html)).
 * 2013-05-12 : AssertJ core 1.2.0 release
-* 2013-04-15 : AssertJ core 1.1.0 release  
-* 2013-03-26 : AssertJ first train release (core, guava, joda-time and assertions generator)  
-* 2013-03-13 : Fork from FEST Assert  
+* 2013-04-15 : AssertJ core 1.1.0 release
+* 2013-03-26 : AssertJ first train release (core, guava, joda-time and assertions generator)
+* 2013-03-13 : Fork from FEST Assert
 
 See **[[New and noteworthy in AssertJ | New-and-noteworthy]]** for details.
 
@@ -21,6 +21,8 @@ See **[[New and noteworthy in AssertJ | New-and-noteworthy]]** for details.
 **Replace JUnit assertions by AssertJ assertions** : we have a guide to easily convert JUnit assertions to AssertJ, check [this page](wiki/Converting-JUnit-assertions-to-AssertJ-Assertions) (note also that we plan to write an eclipse plugin to do this conversion task). 
 
 If you were using FEST 1.4, have a look at our [[migration guide | Migrating-from-fest-assert-1.4]], but don't worry, migration is not hard.
+
+**AssertJ core javadoc** : latest javadoc release is published [here](http://joel-costigliola.github.io/assertj/core/api/index.html).
 
 If you have any questions, please use [AssertJ google group](https://groups.google.com/forum/?fromgroups=#!forum/assertj).
 
@@ -37,7 +39,7 @@ If you have any questions, please use [AssertJ google group](https://groups.goog
 ## AssertJ modules 
 
 In addition to java core assertions, AssertJ modules provides assertions for :
-* **Joda Time** : see **[AssertJ assertions for Joda Time](/joel-costigliola/assertj-joda-time)**  
+* **Joda Time** : see **[AssertJ assertions for Joda Time](/joel-costigliola/assertj-joda-time)**
 * **Guava** : see **[AssertJ assertions for Guava](/joel-costigliola/assertj-guava)**
 
 Although AssertJ core can be used with Android, I suggest to use [**Fest assertions for Android**](/square/fest-android) (provided by [Square](/square)), it's not an AssertJ module but it is very useful.
