@@ -5,7 +5,7 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 ## Tips 
 
-* [IDE configuration to directly get `asserThat` in code completion](#ide-automatic-static-import)
+* [IDE configuration to directly get `assertThat` in code completion](#ide-automatic-static-import)
 * [Exception assertions best practices](#exception-assertion)
 * [Assertions on extracted properties/fields of an iterable/array](#extracted-properties-assertion)
 * [Using a custom comparison strategy in assertions](#custom-comparison-strategy)
