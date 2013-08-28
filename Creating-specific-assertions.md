@@ -1,6 +1,6 @@
 ([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
-Having custom assertions is great because they can be ssen as a DSL with domain assertions, it will make your test assertions reflect the domain, it's a way to use Domain Driven Design Ubiquitous language in your tests.  
+Having custom assertions is great because they can be seen as a DSL with domain assertions, it will make your test assertions reflect the domain, it's a way to use Domain Driven Design Ubiquitous language in your tests.  
 
 Creating its own assertions is simple : create a class inheriting from `AbstractAssert` and add your custom assertions method.  
 To be easy to use, you should also add a static method `assertThat` to provide an handy entry point to your new assertion class.
