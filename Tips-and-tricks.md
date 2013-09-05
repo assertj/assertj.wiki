@@ -14,9 +14,9 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 ***
 
-### <a name="ide-automatic-static-import"/>How to configure your IDE to directly get `asserThat` with code completion ?
+### <a name="ide-automatic-static-import"/>How to configure your IDE to directly get `assertThat` with code completion ?
 
-The idea is to start typing _asser_ and let code completion suggest you _asserThat_ from AssertJ (and not the one from Hamcrest !).
+The idea is to start typing _asser_ and let code completion suggest you _assertThat_ from AssertJ (and not the one from Hamcrest !).
 
 1. In Eclipse, go to : preferences > Java > Editor > Content assist > Favorites > New Type  
 1. Enter : org.assertj.core.api.Assertions  
