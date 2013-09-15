@@ -1,16 +1,130 @@
 ([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
+* [AssertJ core 1.4.0 release](#assertj-core-1.4.0)
 * [AssertJ core 1.3.0 release](#assertj-core-1.3.0)
 * [AssertJ core 1.2.0 release](#assertj-core-1.2.0)
 * [AssertJ core 1.1.0 release](#assertj-core-1.1.0)
 * [AssertJ core 1.0.0 release](#assertj-core-1.0.0)
 
+## <a name="assertj-core-1.4.0"/>AssertJ core 1.4.0 release
+
+Release date : 2013-09-15  
+Special thanks to **Brian Laframboise**, **William Delanoue**, **Marcus Klimstra**, **Ted Young**, **Piotr Betkier**, **Marcin Mikosik** and  **Jean Christophe Gay** for their contributions.
+
+### New and noteworthy in 1.4.0 :
+
+#### XML assertions
+
+String based XML assertions have been added, it allows you to compare a String representing an XML document with another one (whatever how formatted the XML is).
+
+Let's see that with some examples :
+
+```java
+String expectedXml = "<rings>\n" +
+                      "  <bearer>\n" +
+                      "    <name>Frodo</name>\n" +
+                      "    <ring>\n" +
+                      "      <name>one ring</name>\n" +
+                      "      <createdBy>Sauron</createdBy>\n" +
+                      "    </ring>\n" +
+                      "  </bearer>\n" +
+                      "</rings>";
+
+// XML String don't need to be formatted, AssertJ will format both actual and expected string before comparison.
+// Whatever how formatted your xml string is, isXmlEqualTo assertion is able to compare it with another xml String.
+String oneLineXml = "<rings><bearer><name>Frodo</name><ring><name>one ring</name><createdBy>Sauron</createdBy></ring></bearer></rings>";
+assertThat(oneLineXml).isXmlEqualTo(expectedXml);
+```
+
+Since both actual and expected XML String are formatted the same way, it's easy to see what was different in case of error. 
+
+You can also easily compare your XML String to the content of an XML file, e.g:
+
+```java
+assertThat(xmlString).isXmlEqualToContentOf(new File("expected.xml"));
+```
+
+#### Soft assertions
+
+Using soft assertions, AssertJ collects all assertion errors instead of stopping at the first one.
+
+So, assuming something goes awry at your dinner party, when using "standard" assertions, this test:
+```java
+  @Test
+  public void host_dinner_party_where_nobody_dies() {
+    Mansion mansion = new Mansion();
+    mansion.hostPotentiallyMurderousDinnerParty();
+    assertThat(mansion.guests()).as("Living Guests").isEqualTo(7);
+    assertThat(mansion.kitchen()).as("Kitchen").isEqualTo("clean");
+    assertThat(mansion.library()).as("Library").isEqualTo("clean");
+    assertThat(mansion.revolverAmmo()).as("Revolver Ammo").isEqualTo(6);
+    assertThat(mansion.candlestick()).as("Candlestick").isEqualTo("pristine");
+    assertThat(mansion.colonel()).as("Colonel").isEqualTo("well kempt");
+    assertThat(mansion.professor()).as("Professor").isEqualTo("well kempt");
+  }
+```
+
+will yield the less-than-ideal exception message of `org.junit.ComparisonFailure: [Living Guests] expected:<[7]> but was<[6]>`.
+
+Using soft assertions you can collect all the failed assertions together like so:
+
+```java
+  @Test
+  public void host_dinner_party_where_nobody_dies() {
+    Mansion mansion = new Mansion();
+    mansion.hostPotentiallyMurderousDinnerParty();
+    SoftAssertions softly = new SoftAssertions();
+    softly.assertThat(mansion.guests()).as("Living Guests").isEqualTo(7);
+    softly.assertThat(mansion.kitchen()).as("Kitchen").isEqualTo("clean");
+    softly.assertThat(mansion.library()).as("Library").isEqualTo("clean");
+    softly.assertThat(mansion.revolverAmmo()).as("Revolver Ammo").isEqualTo(6);
+    softly.assertThat(mansion.candlestick()).as("Candlestick").isEqualTo("pristine");
+    softly.assertThat(mansion.colonel()).as("Colonel").isEqualTo("well kempt");
+    softly.assertThat(mansion.professor()).as("Professor").isEqualTo("well kempt");
+    softly.assertAll();
+  }
+```
+
+When the collected assertions are all asserted together they yield a more descriptive error message:
+
+```java
+org.assertj.core.api.SoftAssertionError: 
+The following 4 assertions failed:
+ 1) [Living Guests] expected:<[7]> but was:<[6]>
+ 2) [Library] expected:<'[clean]'> but was:<'[messy]'>
+ 3) [Candlestick] expected:<'[pristine]'> but was:<'[bent]'>
+ 4) [Professor] expected:<'[well kempt]'> but was:<'[bloodied and disheveled]'>
+```
+
+Thanks to Brian Laframboise for this contribution.
+
+#### Complete release notes 
+
+**Breaking changes**
+* `isLenientEqualsToByIgnoringFields` renamed to `isEqualToIgnoringGivenFields`
+* `isLenientEqualsToByAcceptingFields` renamed to `isEqualToComparingOnlyGivenFields`
+* `isLenientEqualsToByIgnoringNullFields` renamed to `isEqualToIgnoringNullFields`
+* `isEqualsToByComparingFields` renamed to `isEqualToComparingFieldByField`
+ 
+**New features**
+* Introduce Class assertions *(William Delanoue)*
+* New Iterable assertion : `containsExactlyElementsOf` *(Jean Christophe Gay)*
+* New Iterable assertion : `containsSubsequence` *(Marcin Mikosik)*
+* Add `containsExactly` assertion for arrays (already existed for iterables) *(Jean Christophe Gay)*
+* Add `containsOnlyOnce` assertion for arrays and iterables *(William Delanoue)*
+* Assertion file template for IntelliJ *(Piotr Betkier)*
+
+**Improvements**
+* Test description (i.e. as() method) now supports String.format *(William Delanoue)*
+* Added Javadoc for String assertions and cleaned up English in Contributing.md *(Ted Young)*
+* Various Javadoc API improvements
+
+### New and noteworthy in 1.3.0 :
+
 ## <a name="assertj-core-1.3.0"/>AssertJ core 1.3.0 release
 
 Release date : 2013-06-30  
 Special thanks to **William Delanoue**, **Jean Christophe Gay**, **Ted M. Young** and **Mikhail Mazursky** for their contributions.
-
-### New and noteworthy in 1.3.0 :
 
 #### Breaking changes
 
