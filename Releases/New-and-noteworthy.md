@@ -107,11 +107,8 @@ Thanks to Brian Laframboise for this contribution.
 * `isEqualsToByComparingFields` renamed to `isEqualToComparingFieldByField`
  
 **New features**
-* Introduce Class assertions *(William Delanoue)*
 * New Iterable assertion : `containsExactlyElementsOf` *(Jean Christophe Gay)*
 * New Iterable assertion : `containsSubsequence` *(Marcin Mikosik)*
-* Add `containsExactly` assertion for arrays (already existed for iterables) *(Jean Christophe Gay)*
-* Add `containsOnlyOnce` assertion for arrays and iterables *(William Delanoue)*
 * Assertion file template for IntelliJ *(Piotr Betkier)*
 
 **Improvements**
