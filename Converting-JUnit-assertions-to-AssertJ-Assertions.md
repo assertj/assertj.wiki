@@ -1,9 +1,9 @@
 ([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
 This page will help converting all your JUnit assertions to AssertJ Assertions.  
-Note that FEST & JUnit assertions can coexist together, you don't have to migrate all in one time.
+Note that AssertJ & JUnit assertions can coexist together, you don't have to migrate all in one time.
 
-Here's a list of find/replace based on **regexp** that allow to change JUnit assertion into FEST assertion (don't forget to check regexp mode in your editor replace window).
+Here's a list of find/replace based on **regexp** that allow to change JUnit assertion into AssertJ assertion (don't forget to check regexp mode in your editor replace window).
 
 If you are using IntelliJ IDEA, you can use the Structured Search and Replace (SSR) feature.
 
