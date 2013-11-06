@@ -12,7 +12,7 @@
 Release date : 2013-11-06  
 Special thanks to **William Delanoue**, **Jean Christophe Gay**, **Tomasz Bartczak** and **Michał Ostruszka** for their contributions.
 
-### New and noteworthy in 1.5.0 :
+### New and noteworthy in 1.5.0
 
 #### Extracting feature for method calls
 
@@ -133,7 +133,7 @@ assertThat(characters).containsExactly(
 Release date : 2013-09-15  
 Special thanks to **Brian Laframboise**, **William Delanoue**, **Marcus Klimstra**, **Ted Young**, **Piotr Betkier**, **Marcin Mikosik** and  **Jean Christophe Gay** for their contributions.
 
-### New and noteworthy in 1.4.0 :
+### New and noteworthy in 1.4.0
 
 #### XML assertions
 
@@ -238,7 +238,7 @@ Thanks to Brian Laframboise for this contribution.
 * Added Javadoc for String assertions and cleaned up English in Contributing.md *(Ted Young)*
 * Various Javadoc API improvements
 
-### New and noteworthy in 1.3.0 :
+### New and noteworthy in 1.3.0
 
 ## <a name="assertj-core-1.3.0"/>AssertJ core 1.3.0 release
 
@@ -297,7 +297,7 @@ assertThat(TolkienCharacter.class).hasDeclaredFields("name", "race");
 Release date : 2013-05-12  
 Special thanks to **William Delanoue** and **Mikhail Mazursky** for their contributions to assertj-core 1.2.0.
 
-### New and noteworthy in 1.2.0 :
+### New and noteworthy in 1.2.0
 
 #### Improved Map assertions
 
@@ -377,7 +377,7 @@ Note that this is the beginning of making AssertJ more flexible, there is still 
 
 Release date : 2013-04-15
 
-### New and noteworthy in 1.1.0 :
+### New and noteworthy in 1.1.0
 
 #### Extracting feature
 
