@@ -6,6 +6,7 @@ AssertJ requires Java SE 6.0 or later and can be used with either [JUnit](http:/
 
 ## Latest news
 
+* 2013-11-06 : AssertJ core 1.5.0 release.
 * 2013-09-15 : AssertJ core 1.4.0 release.
 * 2013-06-30 : AssertJ core 1.3.0 release (with [AssertJ core javadoc](http://joel-costigliola.github.io/assertj/core/api/index.html)).
 * 2013-05-12 : AssertJ core 1.2.0 release
@@ -14,6 +15,9 @@ AssertJ requires Java SE 6.0 or later and can be used with either [JUnit](http:/
 * 2013-03-13 : Fork from FEST Assert
 
 See **[[New and noteworthy in AssertJ | New-and-noteworthy]]** for details.
+
+Latest javadoc is available here: [AssertJ core javadoc](http://joel-costigliola.github.io/assertj/core/api/index.html).
+
 
 ## Getting started
 
@@ -69,7 +73,7 @@ You are very welcome to contribute, we really want to offer the richer and easy 
 
 Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md) (these are the same guidelines shown when you create a new issue).
 
-Special thanks to **Brian Laframboise**, **William Delanoue**, **Marcus Klimstra**, **Ted Young**, **Piotr Betkier**, **Marcin Mikosik**, **Mikhail Mazursky** and **Jean Christophe Gay** for their contributions to assertj-core.
+Special thanks to **Brian Laframboise**, **William Delanoue**, **Marcus Klimstra**, **Ted Young**, **Piotr Betkier**, **Marcin Mikosik**, **Mikhail Mazursky**, **Tomasz Bartczak**, **Michał Ostruszka**, **Michaël Bitard** and **Jean Christophe Gay** for their contributions to assertj-core.
 
 ## Thanks
 

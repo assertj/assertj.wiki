@@ -4,6 +4,7 @@
 - [AssertJ core javadoc](http://joel-costigliola.github.io/assertj/core/api/index.html).
 - [[Converting JUnit assertions to AssertJ Assertions | Converting-JUnit-assertions-to-AssertJ-assertions]]
 - [[Migrating from FEST assert 1.4 | Migrating-from-Fest-assert-1.4]]
+- [[Migrating from FEST assert 2.0.x | Migrating-from-Fest-assert-2.0]]
 
 ### AssertJ Assertions
 

@@ -1,10 +1,132 @@
 ([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
+* [AssertJ core 1.5.0 release](#assertj-core-1.5.0)
 * [AssertJ core 1.4.0 release](#assertj-core-1.4.0)
 * [AssertJ core 1.3.0 release](#assertj-core-1.3.0)
 * [AssertJ core 1.2.0 release](#assertj-core-1.2.0)
 * [AssertJ core 1.1.0 release](#assertj-core-1.1.0)
 * [AssertJ core 1.0.0 release](#assertj-core-1.0.0)
+
+## <a name="assertj-core-1.5.0"/>AssertJ core 1.5.0 release
+
+Release date : 2013-11-06  
+Special thanks to **William Delanoue**, **Jean Christophe Gay**, **Tomasz Bartczak** and **Michał Ostruszka** for their contributions.
+
+### New and noteworthy in 1.5.0 :
+
+#### extracting feature for method calls
+
+Like extracting feature but instead of extracting properties/fields we extract the result of given method invocation on the Iterable's elements under test, put the results into a new Iterable which is becoming the Iterable under test.
+
+It allows you to test the method results of the Iterable's elements instead of testing the elements themselves, it is especially usefull for classes that does not conform to Java Bean's getter specification (i.e. public String toString() or public String status() instead of public String getStatus()).
+
+Let's take an example to make things clearer :
+
+```java
+ // Build a array of WesterosHouse, a WesterosHouse has a method: public String sayTheWords()
+
+ List<WesterosHouse> greatHouses = new ArrayList<WesterosHouse>();
+ greatHouses.add(new WesterosHouse("Stark", "Winter is Comming"));
+ greatHouses.add(new WesterosHouse("Lannister", "Hear Me Roar!"));
+ greatHouses.add(new WesterosHouse("Greyjoy", "We Do Not Sow"));
+ greatHouses.add(new WesterosHouse("Baratheon", "Our is the Fury"));
+ greatHouses.add(new WesterosHouse("Martell", "Unbowed, Unbent, Unbroken"));
+ greatHouses.add(new WesterosHouse("Tyrell", "Growing Strong"));
+
+ // let's verify the words of great houses in Westeros:
+
+ assertThat(greatHouses).extractingResultOf("sayTheWords").contains("Winter is Comming", "We Do Not Sow", "Hear Me Roar")
+                                                          .doesNotContain("Lannisters always pay their debts");
+```
+
+Thanks to Michał Ostruszka for this contribution.
+
+#### Better Date assertions 
+
+##### New Date assertions `isEqualToIgnoring<Millis/Seconds/Minutes/Hours>` to compare two dates ignoring some fields.
+
+For example, one can compare two dates without minutes, seconds and milliseconds: 
+```java
+Date date1 = parseDatetime("2003-04-26T13:01:35");
+Date date2 = parseDatetime("2003-04-26T13:02:00");
+
+// OK : all dates fields are the same if we leave minutesn seconds and milliseconds fields
+assertThat(date1).isEqualToIgnoringMinutes(date2); 
+
+// KO : fail as minute fields differ
+assertThat(date1).isEqualToIgnoringSeconds(date2); 
+```
+Thanks to William Delanoue for this contribution.
+
+##### New Date assertions `isInSame<Second/Minute/Hour>WindowAs` 
+
+We want to perform a true chronological comparison and not a field by field comparison like we do in `isInSame<Second/Minute/Hour>As`.
+
+Let's see that on an example : 
+
+```java
+Date date1 = parseDatetimeWithMs("2003-04-26T13:01:02.999");
+Date date2 = parseDatetimeWithMs("2003-04-26T13:01:03.000");
+
+// succeeds as time difference is 1ms < 1s
+assertThat(date1).isInSameSecondWindowAs(date2);
+
+// This assertion fails as seconds fields differ.
+assertThat(date1).isInSameSecondAs(date2); 
+```
+
+##### Ease using date assertions by accepting Date represented as String with various format accepted
+
+```java
+// You can use date String representation with various format (we take care of parsing String as Date):
+// - yyyy-MM-dd
+// - yyyy-MM-dd'T'HH:mm:ss,
+// - yyyy-MM-dd'T'HH:mm:ss.SSS,
+// Examples:
+assertThat(theTwoTowers.getReleaseDate()).isEqualTo("2002-12-18");
+assertThat(theTwoTowers.getReleaseDate()).isEqualTo("2002-12-18T00.00.00");
+assertThat(theTwoTowers.getReleaseDate()).isEqualTo("2002-12-18T00.00.00.000");
+```
+
+#### New Map assertions 
+
+Add `containsOnly` and `containsExactly` to Map assertions using the same semantics as the one in Iterable assertions:
+
+```java
+Map<String, TolkienCharacter> characters = new LinkedHashMap<>();
+characters.put(frodo.getName(), frodo);
+characters.put(galadriel.getName(), galadriel);
+characters.put(gandalf.getName(), gandalf);
+characters.put(sam.getName(), sam);
+
+assertThat(characters).containsOnly(
+        entry(sam.getName(), sam),
+        entry(frodo.getName(), frodo),
+        entry(gandalf.getName(), gandalf),
+        entry(galadriel.getName(), galadriel));
+
+assertThat(characters).containsExactly(
+        entry(frodo.getName(), frodo),
+        entry(galadriel.getName(), galadriel),
+        entry(gandalf.getName(), gandalf),
+        entry(sam.getName(), sam));
+```
+
+
+#### Complete release notes 
+
+**New features**
+* add `isInSame<Second/Minute/Hour>WindowAs assertions`
+* add `isEqualToIgnoring<Millis/Seconds/Minutes/Hours>` assertions *(William Delanoue)*
+* New Iterable assertion feature: `extractingResultOf` *(Michał Ostruszka)*
+* New Map assertions: `containsExactly` and `containsOnly` (already existed for iterables) *(Jean Christophe Gay)*
+
+**Improvements**
+* Various Javadoc API improvements (have a look at date assertions)
+
+**Bugs**
+* AbstractIterableAssert.containsOnlyOnce() should not require objects to implement Comparable *(Tomasz Bartczak)*
+* hasSameSizeAs() was not working with primitive arrays
 
 ## <a name="assertj-core-1.4.0"/>AssertJ core 1.4.0 release
 
