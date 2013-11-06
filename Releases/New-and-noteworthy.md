@@ -14,7 +14,7 @@ Special thanks to **William Delanoue**, **Jean Christophe Gay**, **Tomasz Bartcz
 
 ### New and noteworthy in 1.5.0 :
 
-#### extracting feature for method calls
+#### Extracting feature for method calls
 
 Like extracting feature but instead of extracting properties/fields we extract the result of given method invocation on the Iterable's elements under test, put the results into a new Iterable which is becoming the Iterable under test.
 
