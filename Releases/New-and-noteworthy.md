@@ -10,7 +10,7 @@
 ## <a name="assertj-core-1.5.0"/>AssertJ core 1.5.0 release
 
 Release date : 2013-11-06  
-Special thanks to **William Delanoue**, **Jean Christophe Gay**, **Tomasz Bartczak** and **Michał Ostruszka** for their contributions.
+Special thanks to **William Delanoue**, **Jean Christophe Gay**, **Tomasz Bartczak** and **Michał Piotrkowski** for their contributions.
 
 ### New and noteworthy in 1.5.0
 
@@ -39,7 +39,7 @@ Let's take an example to make things clearer :
                                                           .doesNotContain("Lannisters always pay their debts");
 ```
 
-Thanks to Michał Ostruszka for this contribution.
+Thanks to Michał Piotrkowski for this contribution.
 
 #### Better Date assertions 
 
