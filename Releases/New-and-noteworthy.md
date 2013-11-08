@@ -118,7 +118,7 @@ assertThat(characters).containsExactly(
 **New features**
 * add `isInSame<Second/Minute/Hour>WindowAs assertions`
 * add `isEqualToIgnoring<Millis/Seconds/Minutes/Hours>` assertions *(William Delanoue)*
-* New Iterable assertion feature: `extractingResultOf` *(Michał Ostruszka)*
+* New Iterable assertion feature: `extractingResultOf` *(Michał Piotrkowski)*
 * New Map assertions: `containsExactly` and `containsOnly` (already existed for iterables) *(Jean Christophe Gay)*
 
 **Improvements**
