@@ -1,11 +1,41 @@
 ([to main page](https://github.com/joel-costigliola/assertj-core/wiki))
 
+* [AssertJ core next release](#assertj-core-next)
 * [AssertJ core 1.5.0 release](#assertj-core-1.5.0)
 * [AssertJ core 1.4.0 release](#assertj-core-1.4.0)
 * [AssertJ core 1.3.0 release](#assertj-core-1.3.0)
 * [AssertJ core 1.2.0 release](#assertj-core-1.2.0)
 * [AssertJ core 1.1.0 release](#assertj-core-1.1.0)
 * [AssertJ core 1.0.0 release](#assertj-core-1.0.0)
+
+## <a name="assertj-core-next"/>AssertJ core next release
+
+Special thanks to **Mariusz Smykula** for its contributions.
+
+### New and noteworthy
+
+#### BDD assertions style 
+
+Instead of using `assertThat` use `then` to start assertions, example:
+
+```java
+@Test
+public void host_dinner_party_where_nobody_dies() {
+  //given
+  Mansion mansion = new Mansion();
+
+  //when
+  mansion.hostPotentiallyMurderousDinnerParty();
+
+  then(mansion.guests()).isEqualTo(6);
+  then(mansion.kitchen()).isEqualTo("clean");
+  then(mansion.library()).isEqualTo("messy");
+  then(mansion.revolverAmmo()).isEqualTo(6);
+  then(mansion.candlestick()).isEqualTo("bent");
+  then(mansion.colonel()).isEqualTo("well kempt");
+  then(mansion.professor()).isEqualTo("bloodied and disheveled");
+}
+```
 
 ## <a name="assertj-core-1.5.0"/>AssertJ core 1.5.0 release
 

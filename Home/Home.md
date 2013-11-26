@@ -73,7 +73,7 @@ You are very welcome to contribute, we really want to offer the richer and easy 
 
 Contributing is easy and we try to help people contributing, have a look at the [contributor guidelines](/joel-costigliola/assertj-core/blob/master/CONTRIBUTING.md) (these are the same guidelines shown when you create a new issue).
 
-Special thanks to **Brian Laframboise**, **William Delanoue**, **Marcus Klimstra**, **Ted Young**, **Piotr Betkier**, **Marcin Mikosik**, **Mikhail Mazursky**, **Tomasz Bartczak**, **Michał Ostruszka**, **Michaël Bitard** and **Jean Christophe Gay** for their contributions to assertj-core.
+Special thanks to **Brian Laframboise**, **William Delanoue**, **Marcus Klimstra**, **Ted Young**, **Piotr Betkier**, **Marcin Mikosik**, **Mikhail Mazursky**, **Tomasz Bartczak**, **Michał Ostruszka**, **Michaël Bitard**, **Mariusz Smykula** and **Jean Christophe Gay** for their contributions to assertj-core.
 
 ## Thanks
 
