@@ -13,6 +13,12 @@ For Maven user, AssertJ artifacts are in Maven central repository
 </dependency>
 ```
 
+For Gradle users (using Maven central repository):
+
+```groovy
+testCompile 'org.assertj:assertj-core:1.5.0'
+```
+
 ### 2 - Add Assertions.* static import
 
 ```java
