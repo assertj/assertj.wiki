@@ -2,7 +2,7 @@
 
 ### 1 - Get AssertJ assertions
 
-For Maven user, AssertJ artifacts are in Maven central repository
+For Maven user, AssertJ artifacts are in Maven Central Repository
 
 ```xml
 <dependency>
@@ -13,7 +13,7 @@ For Maven user, AssertJ artifacts are in Maven central repository
 </dependency>
 ```
 
-For Gradle users (using Maven central repository):
+For Gradle users (using Maven Central Repository)
 
 ```groovy
 testCompile 'org.assertj:assertj-core:1.5.0'
