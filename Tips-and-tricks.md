@@ -18,11 +18,17 @@ Here's some tips we are using to make writing tests easier and more elegant.
 
 The idea is to start typing _asser_ and let code completion suggest you _assertThat_ from AssertJ (and not the one from Hamcrest !).
 
+**Eclipse**
+
 1. In Eclipse, go to : preferences > Java > Editor > Content assist > Favorites > New Type  
 1. Enter : org.assertj.core.api.Assertions  
 1. You should see : org.assertj.core.api.Assertions.* in a the list.
 
-For Idea, I don't know, but I'm sure it's possible ;-)
+**IntelliJ**
+
+1. In IntelliJ, go to : File > Settings > Editor > Auto Import
+1. In Java, enable 'Add unambiguous imports on the fly'
+1. In excludes, add 'org.junit.Assert.assertThat'
 
 ***
 
