@@ -83,8 +83,8 @@ try {
 
 // map specific assertions (One ring and elves ring bearers initialized before)
 assertThat(ringBearers).hasSize(4)
-                       .includes(entry(Ring.oneRing, frodo), entry(Ring.nenya, galadriel))
-                       .excludes(entry(Ring.oneRing, aragorn));
+                       .contains(entry(Ring.oneRing, frodo), entry(Ring.nenya, galadriel))
+                       .doesNotContain(entry(Ring.oneRing, aragorn));
 ```
 
 ### 4 - Want to see more ?
