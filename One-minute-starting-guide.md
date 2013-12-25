@@ -68,7 +68,7 @@ assertThat(frodo.getName()).startsWith("Fro").endsWith("do")
 // collection specific assertions
 assertThat(fellowshipOfTheRing).hasSize(9)
                                .contains(frodo, sam)
-                               .excludes(sauron);
+                               .doesNotContain(sauron);
 // throwable specific assertions
 try {
   fellowshipOfTheRing.get(9); // argggl !
