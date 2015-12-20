@@ -42,7 +42,7 @@ The goal here is to assert that an exception has been thrown and that exception 
 
 Note that `fail` method can statically imported from Assertions class
 
-Example taken from [FailUsageExamples](https://github.com/joel-costigliola/assertj-examples/blob/master/src/test/java/org/assertj/examples/FailUsageExamples.java) in [assertj-example](https://github.com/joel-costigliola/assertj-examples) project :
+Example taken from [FailUsageExamples](https://github.com/joel-costigliola/assertj-examples/blob/master/assertions-examples/src/test/java/org/assertj/examples/FailUsageExamples.java) in [assertj-example](https://github.com/joel-costigliola/assertj-examples) project :
 
 ```java
 import static org.assertj.core.api.Assertions.assertThat;
