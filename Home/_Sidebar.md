@@ -1,1 +1,2 @@
-not maintained
+# Migration Guides
+[v3.25 → v4.0](https://github.com/assertj/assertj/wiki/AssertJ-4.0-Migration-Guide)
