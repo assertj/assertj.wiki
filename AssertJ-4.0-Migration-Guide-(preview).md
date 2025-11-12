@@ -7,18 +7,16 @@ This document is meant to help you migrate your application to AssertJ 4.0.
 
 ## Upgrade to the Latest `3.x` Version
 
-Before you start the upgrade, make sure to upgrade to the latest available `3.x` version. This will make sure that you are building against the most recent dependencies of that line.
+Before you start the upgrade, make sure to upgrade to the latest available `3.x` version.
 
-Please take time to review any calls you might be making to deprecated methods as these will be removed in AssertJ 4.0.
+Please take time to review any calls you might be making to deprecated methods, as these will be removed in version 4.0.
 
 ## Review System Requirements
 
-AssertJ 4.0 requires Java 17 or later.
+AssertJ 4.0 requires Java 17 or later, and can also be used with other JVM languages:
 
-AssertJ 4.0 can also be used with other JVM languages:
-
-* With Groovy, where v5.0 or later must be used.
-* With Kotlin, where v2.1 or later must be used.
+* With Groovy v5.0 or later
+* With Kotlin v2.1 or later
 
 ## Review Deprecations from AssertJ 3.x
 
@@ -27,3 +25,15 @@ Classes and methods that were deprecated in AssertJ 3.x have been removed in thi
 # Upgrade to AssertJ 4
 
 Once you have reviewed the state of your project, upgrade to the latest maintenance release of AssertJ 4.0.
+
+# Deprecated APIs
+
+The following APIs have been deprecated in version 4.0:
+
+*
+
+# Removed APIs
+
+The following APIs were deprecated in previous versions and have been removed in version 4.0:
+
+* 
