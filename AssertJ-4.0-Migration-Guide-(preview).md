@@ -26,4 +26,4 @@ Classes and methods that were deprecated in AssertJ 3.x have been removed in thi
 
 # Upgrade to AssertJ 4
 
-Once you have reviewed the state of your project and its dependencies, upgrade to the latest maintenance release of AssertJ 4.0.
+Once you have reviewed the state of your project, upgrade to the latest maintenance release of AssertJ 4.0.
