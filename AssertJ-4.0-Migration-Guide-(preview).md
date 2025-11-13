@@ -1,4 +1,7 @@
-This document is meant to help you migrate your application to AssertJ 4.0.
+This document is meant to help you migrate your application to AssertJ 4.0, specifically for the modules:
+
+* AssertJ Core
+* AssertJ Guava
 
 > [!NOTE]  
 > This is a preview draft of the migration guide. It will be completed when AssertJ 4.0.0 is released.
@@ -26,14 +29,14 @@ Classes and methods that were deprecated in AssertJ 3.x have been removed in thi
 
 Once you have reviewed the state of your project, upgrade to the latest maintenance release of AssertJ 4.0.
 
-# Deprecated APIs
+## Deprecated APIs
 
-The following APIs have been deprecated in version 4.0:
+The following APIs have been deprecated:
 
 *
 
-# Removed APIs
+## Removed APIs
 
-The following APIs were deprecated in previous versions and have been removed in version 4.0:
+The following APIs were deprecated in version 3.x and have been removed in version 4.0:
 
 * 
