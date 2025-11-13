@@ -4,13 +4,13 @@ This page is meant to help you migrate to AssertJ 4.0, specifically for the modu
 * AssertJ Guava
 
 > [!NOTE]  
-> This is a preview draft of the migration guide. It will be completed when AssertJ 4.0.0 is released.
+> This is a draft of the migration guide. It will be completed when AssertJ 4.0.0 is released.
 
 # Before You Start
 
-## Upgrade to the Latest `3.x` Version
+## Upgrade to the Latest 3.x Version
 
-Before you start the upgrade, make sure to upgrade to the latest available `3.x` version.
+Before you start the upgrade, make sure to upgrade to the latest available 3.x version.
 
 Please take time to review any calls you might be making to deprecated methods, as these will be removed in version 4.0.
 
