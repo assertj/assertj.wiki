@@ -4,7 +4,7 @@ This page is meant to help you migrate to AssertJ 4.0, specifically for the modu
 * AssertJ Guava
 
 > [!NOTE]  
-> This is a draft of the migration guide. It will be completed when AssertJ 4.0.0 is released.
+> This is a preview of the migration guide. It will be completed when AssertJ 4.0.0 is released.
 
 # Before You Start
 
